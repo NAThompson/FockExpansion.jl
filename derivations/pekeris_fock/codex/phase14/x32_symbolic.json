@@ -1,0 +1,19 @@
+{
+  "q_equation": true,
+  "b_equation": true,
+  "K_equation": true,
+  "K_second_derivative": true,
+  "q_regular_minus": true,
+  "q_regular_plus": true,
+  "b_regular_minus": true,
+  "b_regular_plus": true,
+  "Y0_decomposition": true,
+  "Y2_decomposition": true,
+  "transverse_H_eigenvalue": true,
+  "transverse_operator": true,
+  "norm_Y0": true,
+  "norm_Y2": true,
+  "orthogonality": true,
+  "psi42_projection_Y0": true,
+  "psi42_projection_Y2": true
+}

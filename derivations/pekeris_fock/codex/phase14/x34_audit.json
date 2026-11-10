@@ -1,0 +1,14 @@
+{
+  "COLLAB_initial_prefix_preserved": true,
+  "own_entry_count": 1,
+  "own_append_preserved": true,
+  "authored_inventory_files": 44,
+  "elapsed_seconds": 1144.42995095253,
+  "changed_existing_outside_own_prefix": [
+    "codex_34.log"
+  ],
+  "missing_baseline_files": [],
+  "new_outside_own_prefix_excluding_claude16": [],
+  "classification": "Outside-prefix changes are concurrent/runner observations, not edits performed by this task. All task-authored outputs are inventoried x34_* files and the one COLLAB append.",
+  "main_requirement": "OPEN"
+}

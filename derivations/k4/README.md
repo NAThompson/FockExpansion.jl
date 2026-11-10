@@ -19,8 +19,12 @@ if h₄ₚ ⊥ Y₄ₗ (l = 0, 2 for singlets; l = 1 is odd under α → π-α).
       plus Z[(3π-8)E/(540π) - (5π-14)a₂₁/(90π)] (Y₄₀ + 4Y₄₂),
       Y₄₀ = 4cos²α-1, Y₄₂ = sin²α P₂(cosθ), Y₄₀ + 4Y₄₂ = 3(1 - 2sin²α sin²θ).
 
-  The E and a₂₁ coefficients are exact (PSLQ, then confirmed to 13 digits);
-  the pure-Z ones involve ψ₃₀'s transcendental parts.
+  The E and a₂₁ coefficients are exact (PSLQ, then confirmed to 13 digits).
+  The six pure-Z ones are closed forms in π, log 2, Catalan's G and ζ(3)
+  (`psi41_harmonic_coefficients` in `src/fourth_order.jl`), e.g. the Z coefficient of c₀ is
+  (206-71π-2π²)/(8640π) and the Z³ one (88-84π+3π³+48πG-42ζ(3))/(2160π): PSLQ on the
+  self-adjoint reduction ⟨VYₗ,ψ₃₀⟩ = ⟨L₃⁻¹(VYₗ),h₃₀⟩, checked to 295 digits
+  (`derivations/pekeris_fock/codex/phase14/x32_report.md`); no analytic proof yet.
 * Only the Y₄ₗ part of ψ₄₀ is free (set by the global wavefunction).
 
 ## ψ₄₂ and ψ₄₁
@@ -203,10 +207,42 @@ added to ψ_k0. Results:
 - `fock_chain_pde.jl`: an independent check. Λ² is applied in (α, θ) by automatic
   differentiation of the interpolant at off-grid points, and the recurrence residual is
   ≤ 3e-10 for all k ≤ 6.
-- `fock_spectral.jl` is precision-generic. Float64 eigenpairs are refined by
-  fixed-shift inverse iteration with generic LU. `fock_spectral_big.jl` (256-bit) gives
-  |ψ₃₀ − closed form| = 7e-26, 3e-38 and 1e-50 for n = 32, 48 and 64, about 0.75 digits
-  per grid point, in seconds.
+- `fock_spectral_cheb.jl` (the first precision-generic version) refines Float64 eigenpairs
+  of the non-symmetric Chebyshev collocation matrices. `fock_spectral_big.jl` (256-bit)
+  gave |ψ₃₀ − closed form| = 7e-26, 3e-38 and 1e-50 for n = 32, 48 and 64, about 0.75
+  digits per grid point, in seconds.
 - Resonances: at every n tested (16-64) the Sylvester operator has exactly k/2+1
   resonant pairs for even k and none for odd k, with the next gap ≥ 0.4. `resonant_mask`
-  drops those pairs and errors if they are not cleanly separated.
+  in the Chebyshev version drops those pairs and errors if they are not cleanly separated.
+
+### Symmetric version (`fock_spectral.jl`, `fock_spectral_check.jl`)
+
+`fock_spectral.jl` keeps the interface (`SGrid`, `sfock`, `interp`, `HBasis`) and uses the
+structure of M_X = ∂_X cos X ∂_X + μ cos X:
+
+- M_X is self-adjoint in L²(dX): a symmetric Galerkin matrix in orthonormal Legendre
+  functions on Gauss–Legendre nodes, so the eigenvectors are orthogonal and no inverse is
+  taken. They are refined in the working precision by the Ogita–Aishima iteration.
+- M_Y = −M_X on the grid, and M_X commutes with X → −X: two eigenproblems of size n/2
+  per order instead of two of size n.
+- For k = 2m the resonant eigenvalues are those of an (m+1)×(m+1) tridiagonal matrix,
+  so resonant pairs are found by index and checked against exact values. The products of
+  the resonant eigenvectors are the harmonics; projections are done in the eigenbasis.
+
+Measured against the Chebyshev version (Z = 2, exact E, relative error of ψ_kp, max over p
+and 20 points; `fock_spectral_check.jl accuracy`, Double64):
+
+| n | version | k = 12 | k = 24 | k = 40 | k = 60 | time to k = 60 |
+|---|---|---|---|---|---|---|
+| 48 | Chebyshev | 6e-29 | 4e-18 | 1e-9 | 6e-6 | 6.8 s |
+| 48 | symmetric | 3e-31 | 2e-30 | 2e-20 | 4e-13 | 0.9 s |
+| 64 | Chebyshev | 1e-28 | 6e-29 | 8e-18 | 9e-10 | 12.3 s |
+| 64 | symmetric | 2e-31 | 3e-31 | 2e-31 | 1e-23 | 1.3 s |
+| 128 | Chebyshev | 1e-28 | 6e-29 | 4e-29 | 3e-29 | 72.0 s |
+| 128 | symmetric | 3e-31 | 5e-31 | 1e-31 | 5e-32 | 7.1 s |
+
+Roundoff alone in Float64 (against Double64, same n): 1e-12 to 1e-11 for the Chebyshev
+version, growing with n; 1e-15 to 3e-15 for the symmetric one at n = 64–128. In
+BigFloat(256) the two agree to 1e-49 (n = 64) and 5e-62 (n = 80) for k ≤ 12, and
+`fock_spectral_ref.jl` reproduces the reference values used in `test/fourth_order.jl`.
+The index rule for resonant pairs holds to k = 75, 103 and ≥ 120 at n = 48, 64 and 96.

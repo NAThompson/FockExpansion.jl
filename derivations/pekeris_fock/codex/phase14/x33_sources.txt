@@ -1,0 +1,2 @@
+18-state exact rows exported for D1,D2 and all four Coulomb products.
+Source symbol letters: 16 additional coefficient-pole letters: 2 nonzero wedges: 101

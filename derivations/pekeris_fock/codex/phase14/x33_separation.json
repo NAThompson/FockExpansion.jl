@@ -1,0 +1,390 @@
+{
+  "A1_source": {
+    "L(w+ -pi/4)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "-sqrt(2)*H**6*R**4/(32*pi) + sqrt(2)*I*H**6*R**4/(32*pi) + H**6*R**2/(24*pi) + sqrt(2)*H**6/(36*pi) + sqrt(2)*I*H**6/(36*pi) + I*H**6/(72*pi*R**2) - sqrt(2)*H**4*R**6/(32*pi) + sqrt(2)*I*H**4*R**6/(32*pi) + 17*sqrt(2)*H**4*R**2/(288*pi) + 17*sqrt(2)*I*H**4*R**2/(288*pi) + 5*I*H**4/(72*pi) - sqrt(2)*H**4/(36*pi*R**2) + sqrt(2)*I*H**4/(36*pi*R**2) - H**2*R**6/(24*pi) + 17*sqrt(2)*H**2*R**4/(288*pi) + 17*sqrt(2)*I*H**2*R**4/(288*pi) + I*H**2*R**2/(9*pi) - sqrt(2)*H**2/(36*pi) + sqrt(2)*I*H**2/(36*pi) - sqrt(2)*H**2/(36*pi*R**4) - sqrt(2)*I*H**2/(36*pi*R**4) - I*H**2/(72*pi*R**6) + sqrt(2)*R**6/(36*pi) + sqrt(2)*I*R**6/(36*pi) + 5*I*R**4/(72*pi) - sqrt(2)*R**2/(36*pi) + sqrt(2)*I*R**2/(36*pi) - sqrt(2)/(36*pi*R**2) - sqrt(2)*I/(36*pi*R**2) - 5*I/(72*pi*R**4) + sqrt(2)/(36*pi*R**6) - sqrt(2)*I/(36*pi*R**6) + I*R**6/(72*pi*H**2) - sqrt(2)*R**4/(36*pi*H**2) + sqrt(2)*I*R**4/(36*pi*H**2) - sqrt(2)/(36*pi*H**2) - sqrt(2)*I/(36*pi*H**2) - I/(9*pi*H**2*R**2) + 17*sqrt(2)/(288*pi*H**2*R**4) - 17*sqrt(2)*I/(288*pi*H**2*R**4) - 1/(24*pi*H**2*R**6) - sqrt(2)*R**2/(36*pi*H**4) - sqrt(2)*I*R**2/(36*pi*H**4) - 5*I/(72*pi*H**4) + 17*sqrt(2)/(288*pi*H**4*R**2) - 17*sqrt(2)*I/(288*pi*H**4*R**2) - sqrt(2)/(32*pi*H**4*R**6) - sqrt(2)*I/(32*pi*H**4*R**6) - I*R**2/(72*pi*H**6) + sqrt(2)/(36*pi*H**6) - sqrt(2)*I/(36*pi*H**6) + 1/(24*pi*H**6*R**2) - sqrt(2)/(32*pi*H**6*R**4) - sqrt(2)*I/(32*pi*H**6*R**4)"
+    },
+    "L(w+)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "sqrt(2)*H**6*R**4/(32*pi) + sqrt(2)*I*H**6*R**4/(32*pi) - H**6*R**2/(24*pi) - sqrt(2)*H**6/(36*pi) + sqrt(2)*I*H**6/(36*pi) + I*H**6/(72*pi*R**2) + sqrt(2)*H**4*R**6/(32*pi) + sqrt(2)*I*H**4*R**6/(32*pi) - 17*sqrt(2)*H**4*R**2/(288*pi) + 17*sqrt(2)*I*H**4*R**2/(288*pi) + 5*I*H**4/(72*pi) + sqrt(2)*H**4/(36*pi*R**2) + sqrt(2)*I*H**4/(36*pi*R**2) + H**2*R**6/(24*pi) - 17*sqrt(2)*H**2*R**4/(288*pi) + 17*sqrt(2)*I*H**2*R**4/(288*pi) + I*H**2*R**2/(9*pi) + sqrt(2)*H**2/(36*pi) + sqrt(2)*I*H**2/(36*pi) + sqrt(2)*H**2/(36*pi*R**4) - sqrt(2)*I*H**2/(36*pi*R**4) - I*H**2/(72*pi*R**6) - sqrt(2)*R**6/(36*pi) + sqrt(2)*I*R**6/(36*pi) + 5*I*R**4/(72*pi) + sqrt(2)*R**2/(36*pi) + sqrt(2)*I*R**2/(36*pi) + sqrt(2)/(36*pi*R**2) - sqrt(2)*I/(36*pi*R**2) - 5*I/(72*pi*R**4) - sqrt(2)/(36*pi*R**6) - sqrt(2)*I/(36*pi*R**6) + I*R**6/(72*pi*H**2) + sqrt(2)*R**4/(36*pi*H**2) + sqrt(2)*I*R**4/(36*pi*H**2) + sqrt(2)/(36*pi*H**2) - sqrt(2)*I/(36*pi*H**2) - I/(9*pi*H**2*R**2) - 17*sqrt(2)/(288*pi*H**2*R**4) - 17*sqrt(2)*I/(288*pi*H**2*R**4) + 1/(24*pi*H**2*R**6) + sqrt(2)*R**2/(36*pi*H**4) - sqrt(2)*I*R**2/(36*pi*H**4) - 5*I/(72*pi*H**4) - 17*sqrt(2)/(288*pi*H**4*R**2) - 17*sqrt(2)*I/(288*pi*H**4*R**2) + sqrt(2)/(32*pi*H**4*R**6) - sqrt(2)*I/(32*pi*H**4*R**6) - I*R**2/(72*pi*H**6) - sqrt(2)/(36*pi*H**6) - sqrt(2)*I/(36*pi*H**6) - 1/(24*pi*H**6*R**2) + sqrt(2)/(32*pi*H**6*R**4) - sqrt(2)*I/(32*pi*H**6*R**4)"
+    },
+    "L(w+ +pi/4)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "sqrt(2)*H**6*R**4/(32*pi) - sqrt(2)*I*H**6*R**4/(32*pi) + H**6*R**2/(24*pi) - sqrt(2)*H**6/(36*pi) - sqrt(2)*I*H**6/(36*pi) + I*H**6/(72*pi*R**2) + sqrt(2)*H**4*R**6/(32*pi) - sqrt(2)*I*H**4*R**6/(32*pi) - 17*sqrt(2)*H**4*R**2/(288*pi) - 17*sqrt(2)*I*H**4*R**2/(288*pi) + 5*I*H**4/(72*pi) + sqrt(2)*H**4/(36*pi*R**2) - sqrt(2)*I*H**4/(36*pi*R**2) - H**2*R**6/(24*pi) - 17*sqrt(2)*H**2*R**4/(288*pi) - 17*sqrt(2)*I*H**2*R**4/(288*pi) + I*H**2*R**2/(9*pi) + sqrt(2)*H**2/(36*pi) - sqrt(2)*I*H**2/(36*pi) + sqrt(2)*H**2/(36*pi*R**4) + sqrt(2)*I*H**2/(36*pi*R**4) - I*H**2/(72*pi*R**6) - sqrt(2)*R**6/(36*pi) - sqrt(2)*I*R**6/(36*pi) + 5*I*R**4/(72*pi) + sqrt(2)*R**2/(36*pi) - sqrt(2)*I*R**2/(36*pi) + sqrt(2)/(36*pi*R**2) + sqrt(2)*I/(36*pi*R**2) - 5*I/(72*pi*R**4) - sqrt(2)/(36*pi*R**6) + sqrt(2)*I/(36*pi*R**6) + I*R**6/(72*pi*H**2) + sqrt(2)*R**4/(36*pi*H**2) - sqrt(2)*I*R**4/(36*pi*H**2) + sqrt(2)/(36*pi*H**2) + sqrt(2)*I/(36*pi*H**2) - I/(9*pi*H**2*R**2) - 17*sqrt(2)/(288*pi*H**2*R**4) + 17*sqrt(2)*I/(288*pi*H**2*R**4) - 1/(24*pi*H**2*R**6) + sqrt(2)*R**2/(36*pi*H**4) + sqrt(2)*I*R**2/(36*pi*H**4) - 5*I/(72*pi*H**4) - 17*sqrt(2)/(288*pi*H**4*R**2) + 17*sqrt(2)*I/(288*pi*H**4*R**2) + sqrt(2)/(32*pi*H**4*R**6) + sqrt(2)*I/(32*pi*H**4*R**6) - I*R**2/(72*pi*H**6) - sqrt(2)/(36*pi*H**6) + sqrt(2)*I/(36*pi*H**6) + 1/(24*pi*H**6*R**2) + sqrt(2)/(32*pi*H**6*R**4) + sqrt(2)*I/(32*pi*H**6*R**4)"
+    },
+    "T(w+)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "sqrt(2)*H**6*R**4/(32*pi) + sqrt(2)*I*H**6*R**4/(32*pi) + H**6*R**2/(24*pi) - sqrt(2)*H**6/(36*pi) + sqrt(2)*I*H**6/(36*pi) - I*H**6/(72*pi*R**2) + sqrt(2)*H**4*R**6/(32*pi) + sqrt(2)*I*H**4*R**6/(32*pi) - 17*sqrt(2)*H**4*R**2/(288*pi) + 17*sqrt(2)*I*H**4*R**2/(288*pi) - 5*I*H**4/(72*pi) + sqrt(2)*H**4/(36*pi*R**2) + sqrt(2)*I*H**4/(36*pi*R**2) - H**2*R**6/(24*pi) - 17*sqrt(2)*H**2*R**4/(288*pi) + 17*sqrt(2)*I*H**2*R**4/(288*pi) - I*H**2*R**2/(9*pi) + sqrt(2)*H**2/(36*pi) + sqrt(2)*I*H**2/(36*pi) + sqrt(2)*H**2/(36*pi*R**4) - sqrt(2)*I*H**2/(36*pi*R**4) + I*H**2/(72*pi*R**6) - sqrt(2)*R**6/(36*pi) + sqrt(2)*I*R**6/(36*pi) - 5*I*R**4/(72*pi) + sqrt(2)*R**2/(36*pi) + sqrt(2)*I*R**2/(36*pi) + sqrt(2)/(36*pi*R**2) - sqrt(2)*I/(36*pi*R**2) + 5*I/(72*pi*R**4) - sqrt(2)/(36*pi*R**6) - sqrt(2)*I/(36*pi*R**6) - I*R**6/(72*pi*H**2) + sqrt(2)*R**4/(36*pi*H**2) + sqrt(2)*I*R**4/(36*pi*H**2) + sqrt(2)/(36*pi*H**2) - sqrt(2)*I/(36*pi*H**2) + I/(9*pi*H**2*R**2) - 17*sqrt(2)/(288*pi*H**2*R**4) - 17*sqrt(2)*I/(288*pi*H**2*R**4) - 1/(24*pi*H**2*R**6) + sqrt(2)*R**2/(36*pi*H**4) - sqrt(2)*I*R**2/(36*pi*H**4) + 5*I/(72*pi*H**4) - 17*sqrt(2)/(288*pi*H**4*R**2) - 17*sqrt(2)*I/(288*pi*H**4*R**2) + sqrt(2)/(32*pi*H**4*R**6) - sqrt(2)*I/(32*pi*H**4*R**6) + I*R**2/(72*pi*H**6) - sqrt(2)/(36*pi*H**6) - sqrt(2)*I/(36*pi*H**6) + 1/(24*pi*H**6*R**2) + sqrt(2)/(32*pi*H**6*R**4) - sqrt(2)*I/(32*pi*H**6*R**4)"
+    },
+    "L(w- -pi/4)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "-sqrt(2)*H**6*R**4/(32*pi) + sqrt(2)*I*H**6*R**4/(32*pi) + H**6*R**2/(24*pi) + sqrt(2)*H**6/(36*pi) + sqrt(2)*I*H**6/(36*pi) - I*H**6/(72*pi*R**2) - sqrt(2)*H**4*R**6/(32*pi) + sqrt(2)*I*H**4*R**6/(32*pi) + 17*sqrt(2)*H**4*R**2/(288*pi) + 17*sqrt(2)*I*H**4*R**2/(288*pi) - 5*I*H**4/(72*pi) - sqrt(2)*H**4/(36*pi*R**2) + sqrt(2)*I*H**4/(36*pi*R**2) - H**2*R**6/(24*pi) + 17*sqrt(2)*H**2*R**4/(288*pi) + 17*sqrt(2)*I*H**2*R**4/(288*pi) - I*H**2*R**2/(9*pi) - sqrt(2)*H**2/(36*pi) + sqrt(2)*I*H**2/(36*pi) - sqrt(2)*H**2/(36*pi*R**4) - sqrt(2)*I*H**2/(36*pi*R**4) + I*H**2/(72*pi*R**6) + sqrt(2)*R**6/(36*pi) + sqrt(2)*I*R**6/(36*pi) - 5*I*R**4/(72*pi) - sqrt(2)*R**2/(36*pi) + sqrt(2)*I*R**2/(36*pi) - sqrt(2)/(36*pi*R**2) - sqrt(2)*I/(36*pi*R**2) + 5*I/(72*pi*R**4) + sqrt(2)/(36*pi*R**6) - sqrt(2)*I/(36*pi*R**6) - I*R**6/(72*pi*H**2) - sqrt(2)*R**4/(36*pi*H**2) + sqrt(2)*I*R**4/(36*pi*H**2) - sqrt(2)/(36*pi*H**2) - sqrt(2)*I/(36*pi*H**2) + I/(9*pi*H**2*R**2) + 17*sqrt(2)/(288*pi*H**2*R**4) - 17*sqrt(2)*I/(288*pi*H**2*R**4) - 1/(24*pi*H**2*R**6) - sqrt(2)*R**2/(36*pi*H**4) - sqrt(2)*I*R**2/(36*pi*H**4) + 5*I/(72*pi*H**4) + 17*sqrt(2)/(288*pi*H**4*R**2) - 17*sqrt(2)*I/(288*pi*H**4*R**2) - sqrt(2)/(32*pi*H**4*R**6) - sqrt(2)*I/(32*pi*H**4*R**6) + I*R**2/(72*pi*H**6) + sqrt(2)/(36*pi*H**6) - sqrt(2)*I/(36*pi*H**6) + 1/(24*pi*H**6*R**2) - sqrt(2)/(32*pi*H**6*R**4) - sqrt(2)*I/(32*pi*H**6*R**4)"
+    },
+    "L(w-)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "sqrt(2)*H**6*R**4/(32*pi) + sqrt(2)*I*H**6*R**4/(32*pi) - H**6*R**2/(24*pi) - sqrt(2)*H**6/(36*pi) + sqrt(2)*I*H**6/(36*pi) - I*H**6/(72*pi*R**2) + sqrt(2)*H**4*R**6/(32*pi) + sqrt(2)*I*H**4*R**6/(32*pi) - 17*sqrt(2)*H**4*R**2/(288*pi) + 17*sqrt(2)*I*H**4*R**2/(288*pi) - 5*I*H**4/(72*pi) + sqrt(2)*H**4/(36*pi*R**2) + sqrt(2)*I*H**4/(36*pi*R**2) + H**2*R**6/(24*pi) - 17*sqrt(2)*H**2*R**4/(288*pi) + 17*sqrt(2)*I*H**2*R**4/(288*pi) - I*H**2*R**2/(9*pi) + sqrt(2)*H**2/(36*pi) + sqrt(2)*I*H**2/(36*pi) + sqrt(2)*H**2/(36*pi*R**4) - sqrt(2)*I*H**2/(36*pi*R**4) + I*H**2/(72*pi*R**6) - sqrt(2)*R**6/(36*pi) + sqrt(2)*I*R**6/(36*pi) - 5*I*R**4/(72*pi) + sqrt(2)*R**2/(36*pi) + sqrt(2)*I*R**2/(36*pi) + sqrt(2)/(36*pi*R**2) - sqrt(2)*I/(36*pi*R**2) + 5*I/(72*pi*R**4) - sqrt(2)/(36*pi*R**6) - sqrt(2)*I/(36*pi*R**6) - I*R**6/(72*pi*H**2) + sqrt(2)*R**4/(36*pi*H**2) + sqrt(2)*I*R**4/(36*pi*H**2) + sqrt(2)/(36*pi*H**2) - sqrt(2)*I/(36*pi*H**2) + I/(9*pi*H**2*R**2) - 17*sqrt(2)/(288*pi*H**2*R**4) - 17*sqrt(2)*I/(288*pi*H**2*R**4) + 1/(24*pi*H**2*R**6) + sqrt(2)*R**2/(36*pi*H**4) - sqrt(2)*I*R**2/(36*pi*H**4) + 5*I/(72*pi*H**4) - 17*sqrt(2)/(288*pi*H**4*R**2) - 17*sqrt(2)*I/(288*pi*H**4*R**2) + sqrt(2)/(32*pi*H**4*R**6) - sqrt(2)*I/(32*pi*H**4*R**6) + I*R**2/(72*pi*H**6) - sqrt(2)/(36*pi*H**6) - sqrt(2)*I/(36*pi*H**6) - 1/(24*pi*H**6*R**2) + sqrt(2)/(32*pi*H**6*R**4) - sqrt(2)*I/(32*pi*H**6*R**4)"
+    },
+    "L(w- +pi/4)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "sqrt(2)*H**6*R**4/(32*pi) - sqrt(2)*I*H**6*R**4/(32*pi) + H**6*R**2/(24*pi) - sqrt(2)*H**6/(36*pi) - sqrt(2)*I*H**6/(36*pi) - I*H**6/(72*pi*R**2) + sqrt(2)*H**4*R**6/(32*pi) - sqrt(2)*I*H**4*R**6/(32*pi) - 17*sqrt(2)*H**4*R**2/(288*pi) - 17*sqrt(2)*I*H**4*R**2/(288*pi) - 5*I*H**4/(72*pi) + sqrt(2)*H**4/(36*pi*R**2) - sqrt(2)*I*H**4/(36*pi*R**2) - H**2*R**6/(24*pi) - 17*sqrt(2)*H**2*R**4/(288*pi) - 17*sqrt(2)*I*H**2*R**4/(288*pi) - I*H**2*R**2/(9*pi) + sqrt(2)*H**2/(36*pi) - sqrt(2)*I*H**2/(36*pi) + sqrt(2)*H**2/(36*pi*R**4) + sqrt(2)*I*H**2/(36*pi*R**4) + I*H**2/(72*pi*R**6) - sqrt(2)*R**6/(36*pi) - sqrt(2)*I*R**6/(36*pi) - 5*I*R**4/(72*pi) + sqrt(2)*R**2/(36*pi) - sqrt(2)*I*R**2/(36*pi) + sqrt(2)/(36*pi*R**2) + sqrt(2)*I/(36*pi*R**2) + 5*I/(72*pi*R**4) - sqrt(2)/(36*pi*R**6) + sqrt(2)*I/(36*pi*R**6) - I*R**6/(72*pi*H**2) + sqrt(2)*R**4/(36*pi*H**2) - sqrt(2)*I*R**4/(36*pi*H**2) + sqrt(2)/(36*pi*H**2) + sqrt(2)*I/(36*pi*H**2) + I/(9*pi*H**2*R**2) - 17*sqrt(2)/(288*pi*H**2*R**4) + 17*sqrt(2)*I/(288*pi*H**2*R**4) - 1/(24*pi*H**2*R**6) + sqrt(2)*R**2/(36*pi*H**4) + sqrt(2)*I*R**2/(36*pi*H**4) + 5*I/(72*pi*H**4) - 17*sqrt(2)/(288*pi*H**4*R**2) + 17*sqrt(2)*I/(288*pi*H**4*R**2) + sqrt(2)/(32*pi*H**4*R**6) + sqrt(2)*I/(32*pi*H**4*R**6) + I*R**2/(72*pi*H**6) - sqrt(2)/(36*pi*H**6) + sqrt(2)*I/(36*pi*H**6) + 1/(24*pi*H**6*R**2) + sqrt(2)/(32*pi*H**6*R**4) + sqrt(2)*I/(32*pi*H**6*R**4)"
+    },
+    "T(w-)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "sqrt(2)*H**6*R**4/(32*pi) + sqrt(2)*I*H**6*R**4/(32*pi) + H**6*R**2/(24*pi) - sqrt(2)*H**6/(36*pi) + sqrt(2)*I*H**6/(36*pi) + I*H**6/(72*pi*R**2) + sqrt(2)*H**4*R**6/(32*pi) + sqrt(2)*I*H**4*R**6/(32*pi) - 17*sqrt(2)*H**4*R**2/(288*pi) + 17*sqrt(2)*I*H**4*R**2/(288*pi) + 5*I*H**4/(72*pi) + sqrt(2)*H**4/(36*pi*R**2) + sqrt(2)*I*H**4/(36*pi*R**2) - H**2*R**6/(24*pi) - 17*sqrt(2)*H**2*R**4/(288*pi) + 17*sqrt(2)*I*H**2*R**4/(288*pi) + I*H**2*R**2/(9*pi) + sqrt(2)*H**2/(36*pi) + sqrt(2)*I*H**2/(36*pi) + sqrt(2)*H**2/(36*pi*R**4) - sqrt(2)*I*H**2/(36*pi*R**4) - I*H**2/(72*pi*R**6) - sqrt(2)*R**6/(36*pi) + sqrt(2)*I*R**6/(36*pi) + 5*I*R**4/(72*pi) + sqrt(2)*R**2/(36*pi) + sqrt(2)*I*R**2/(36*pi) + sqrt(2)/(36*pi*R**2) - sqrt(2)*I/(36*pi*R**2) - 5*I/(72*pi*R**4) - sqrt(2)/(36*pi*R**6) - sqrt(2)*I/(36*pi*R**6) + I*R**6/(72*pi*H**2) + sqrt(2)*R**4/(36*pi*H**2) + sqrt(2)*I*R**4/(36*pi*H**2) + sqrt(2)/(36*pi*H**2) - sqrt(2)*I/(36*pi*H**2) - I/(9*pi*H**2*R**2) - 17*sqrt(2)/(288*pi*H**2*R**4) - 17*sqrt(2)*I/(288*pi*H**2*R**4) - 1/(24*pi*H**2*R**6) + sqrt(2)*R**2/(36*pi*H**4) - sqrt(2)*I*R**2/(36*pi*H**4) - 5*I/(72*pi*H**4) - 17*sqrt(2)/(288*pi*H**4*R**2) - 17*sqrt(2)*I/(288*pi*H**4*R**2) + sqrt(2)/(32*pi*H**4*R**6) - sqrt(2)*I/(32*pi*H**4*R**6) - I*R**2/(72*pi*H**6) - sqrt(2)/(36*pi*H**6) - sqrt(2)*I/(36*pi*H**6) + 1/(24*pi*H**6*R**2) + sqrt(2)/(32*pi*H**6*R**4) - sqrt(2)*I/(32*pi*H**6*R**4)"
+    }
+  },
+  "A2_source": {
+    "L(w+ -pi/4)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "I*H**6*R**2/(8*pi) + sqrt(2)*H**6/(24*pi) - sqrt(2)*I*H**6/(24*pi) + H**6/(9*pi*R**2) + sqrt(2)*H**6/(72*pi*R**4) + sqrt(2)*I*H**6/(72*pi*R**4) - sqrt(2)*H**4*R**2/(24*pi) + sqrt(2)*I*H**4*R**2/(24*pi) + 7*sqrt(2)*H**4/(72*pi*R**2) + 7*sqrt(2)*I*H**4/(72*pi*R**2) + 2*I*H**4/(9*pi*R**4) - sqrt(2)*H**4/(72*pi*R**6) + sqrt(2)*I*H**4/(72*pi*R**6) - I*H**2*R**6/(8*pi) - sqrt(2)*H**2*R**4/(24*pi) + sqrt(2)*I*H**2*R**4/(24*pi) + I*H**2/(4*pi*R**2) - sqrt(2)*H**2/(72*pi*R**4) + sqrt(2)*I*H**2/(72*pi*R**4) - H**2/(9*pi*R**6) + sqrt(2)*R**6/(24*pi) - sqrt(2)*I*R**6/(24*pi) - sqrt(2)*R**2/(12*pi) - sqrt(2)*I*R**2/(12*pi) - sqrt(2)/(12*pi*R**2) + sqrt(2)*I/(12*pi*R**2) + sqrt(2)/(24*pi*R**6) + sqrt(2)*I/(24*pi*R**6) - R**6/(9*pi*H**2) - sqrt(2)*R**4/(72*pi*H**2) - sqrt(2)*I*R**4/(72*pi*H**2) - I*R**2/(4*pi*H**2) - sqrt(2)/(24*pi*H**2*R**4) - sqrt(2)*I/(24*pi*H**2*R**4) + I/(8*pi*H**2*R**6) - sqrt(2)*R**6/(72*pi*H**4) - sqrt(2)*I*R**6/(72*pi*H**4) - 2*I*R**4/(9*pi*H**4) + 7*sqrt(2)*R**2/(72*pi*H**4) - 7*sqrt(2)*I*R**2/(72*pi*H**4) - sqrt(2)/(24*pi*H**4*R**2) - sqrt(2)*I/(24*pi*H**4*R**2) + sqrt(2)*R**4/(72*pi*H**6) - sqrt(2)*I*R**4/(72*pi*H**6) + R**2/(9*pi*H**6) + sqrt(2)/(24*pi*H**6) + sqrt(2)*I/(24*pi*H**6) - I/(8*pi*H**6*R**2)"
+    },
+    "L(w+)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "H**6*R**2/(8*pi) - sqrt(2)*H**6/(24*pi) + sqrt(2)*I*H**6/(24*pi) + I*H**6/(9*pi*R**2) + sqrt(2)*H**6/(72*pi*R**4) + sqrt(2)*I*H**6/(72*pi*R**4) + sqrt(2)*H**4*R**2/(24*pi) - sqrt(2)*I*H**4*R**2/(24*pi) + I*H**4/(4*pi) + sqrt(2)*H**4/(72*pi*R**2) + sqrt(2)*I*H**4/(72*pi*R**2) - sqrt(2)*H**4/(72*pi*R**6) + sqrt(2)*I*H**4/(72*pi*R**6) - H**2*R**6/(8*pi) + sqrt(2)*H**2*R**4/(24*pi) - sqrt(2)*I*H**2*R**4/(24*pi) + sqrt(2)*H**2/(12*pi) + sqrt(2)*I*H**2/(12*pi) - 7*sqrt(2)*H**2/(72*pi*R**4) + 7*sqrt(2)*I*H**2/(72*pi*R**4) + I*H**2/(9*pi*R**6) - sqrt(2)*R**6/(24*pi) + sqrt(2)*I*R**6/(24*pi) - I*R**4/(4*pi) + I/(4*pi*R**4) - sqrt(2)/(24*pi*R**6) - sqrt(2)*I/(24*pi*R**6) - I*R**6/(9*pi*H**2) - 7*sqrt(2)*R**4/(72*pi*H**2) - 7*sqrt(2)*I*R**4/(72*pi*H**2) + sqrt(2)/(12*pi*H**2) - sqrt(2)*I/(12*pi*H**2) + sqrt(2)/(24*pi*H**2*R**4) + sqrt(2)*I/(24*pi*H**2*R**4) - 1/(8*pi*H**2*R**6) - sqrt(2)*R**6/(72*pi*H**4) - sqrt(2)*I*R**6/(72*pi*H**4) + sqrt(2)*R**2/(72*pi*H**4) - sqrt(2)*I*R**2/(72*pi*H**4) - I/(4*pi*H**4) + sqrt(2)/(24*pi*H**4*R**2) + sqrt(2)*I/(24*pi*H**4*R**2) + sqrt(2)*R**4/(72*pi*H**6) - sqrt(2)*I*R**4/(72*pi*H**6) - I*R**2/(9*pi*H**6) - sqrt(2)/(24*pi*H**6) - sqrt(2)*I/(24*pi*H**6) + 1/(8*pi*H**6*R**2)"
+    },
+    "L(w+ +pi/4)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "-I*H**6*R**2/(8*pi) + sqrt(2)*H**6/(24*pi) - sqrt(2)*I*H**6/(24*pi) - H**6/(9*pi*R**2) + sqrt(2)*H**6/(72*pi*R**4) + sqrt(2)*I*H**6/(72*pi*R**4) - sqrt(2)*H**4*R**2/(24*pi) + sqrt(2)*I*H**4*R**2/(24*pi) + 7*sqrt(2)*H**4/(72*pi*R**2) + 7*sqrt(2)*I*H**4/(72*pi*R**2) - 2*I*H**4/(9*pi*R**4) - sqrt(2)*H**4/(72*pi*R**6) + sqrt(2)*I*H**4/(72*pi*R**6) + I*H**2*R**6/(8*pi) - sqrt(2)*H**2*R**4/(24*pi) + sqrt(2)*I*H**2*R**4/(24*pi) - I*H**2/(4*pi*R**2) - sqrt(2)*H**2/(72*pi*R**4) + sqrt(2)*I*H**2/(72*pi*R**4) + H**2/(9*pi*R**6) + sqrt(2)*R**6/(24*pi) - sqrt(2)*I*R**6/(24*pi) - sqrt(2)*R**2/(12*pi) - sqrt(2)*I*R**2/(12*pi) - sqrt(2)/(12*pi*R**2) + sqrt(2)*I/(12*pi*R**2) + sqrt(2)/(24*pi*R**6) + sqrt(2)*I/(24*pi*R**6) + R**6/(9*pi*H**2) - sqrt(2)*R**4/(72*pi*H**2) - sqrt(2)*I*R**4/(72*pi*H**2) + I*R**2/(4*pi*H**2) - sqrt(2)/(24*pi*H**2*R**4) - sqrt(2)*I/(24*pi*H**2*R**4) - I/(8*pi*H**2*R**6) - sqrt(2)*R**6/(72*pi*H**4) - sqrt(2)*I*R**6/(72*pi*H**4) + 2*I*R**4/(9*pi*H**4) + 7*sqrt(2)*R**2/(72*pi*H**4) - 7*sqrt(2)*I*R**2/(72*pi*H**4) - sqrt(2)/(24*pi*H**4*R**2) - sqrt(2)*I/(24*pi*H**4*R**2) + sqrt(2)*R**4/(72*pi*H**6) - sqrt(2)*I*R**4/(72*pi*H**6) - R**2/(9*pi*H**6) + sqrt(2)/(24*pi*H**6) + sqrt(2)*I/(24*pi*H**6) + I/(8*pi*H**6*R**2)"
+    },
+    "T(w+)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "H**6*R**2/(8*pi) + sqrt(2)*H**6/(24*pi) - sqrt(2)*I*H**6/(24*pi) + I*H**6/(9*pi*R**2) - sqrt(2)*H**6/(72*pi*R**4) - sqrt(2)*I*H**6/(72*pi*R**4) - sqrt(2)*H**4*R**2/(24*pi) + sqrt(2)*I*H**4*R**2/(24*pi) + I*H**4/(4*pi) - sqrt(2)*H**4/(72*pi*R**2) - sqrt(2)*I*H**4/(72*pi*R**2) + sqrt(2)*H**4/(72*pi*R**6) - sqrt(2)*I*H**4/(72*pi*R**6) - H**2*R**6/(8*pi) - sqrt(2)*H**2*R**4/(24*pi) + sqrt(2)*I*H**2*R**4/(24*pi) - sqrt(2)*H**2/(12*pi) - sqrt(2)*I*H**2/(12*pi) + 7*sqrt(2)*H**2/(72*pi*R**4) - 7*sqrt(2)*I*H**2/(72*pi*R**4) + I*H**2/(9*pi*R**6) + sqrt(2)*R**6/(24*pi) - sqrt(2)*I*R**6/(24*pi) - I*R**4/(4*pi) + I/(4*pi*R**4) + sqrt(2)/(24*pi*R**6) + sqrt(2)*I/(24*pi*R**6) - I*R**6/(9*pi*H**2) + 7*sqrt(2)*R**4/(72*pi*H**2) + 7*sqrt(2)*I*R**4/(72*pi*H**2) - sqrt(2)/(12*pi*H**2) + sqrt(2)*I/(12*pi*H**2) - sqrt(2)/(24*pi*H**2*R**4) - sqrt(2)*I/(24*pi*H**2*R**4) - 1/(8*pi*H**2*R**6) + sqrt(2)*R**6/(72*pi*H**4) + sqrt(2)*I*R**6/(72*pi*H**4) - sqrt(2)*R**2/(72*pi*H**4) + sqrt(2)*I*R**2/(72*pi*H**4) - I/(4*pi*H**4) - sqrt(2)/(24*pi*H**4*R**2) - sqrt(2)*I/(24*pi*H**4*R**2) - sqrt(2)*R**4/(72*pi*H**6) + sqrt(2)*I*R**4/(72*pi*H**6) - I*R**2/(9*pi*H**6) + sqrt(2)/(24*pi*H**6) + sqrt(2)*I/(24*pi*H**6) + 1/(8*pi*H**6*R**2)"
+    },
+    "L(w- -pi/4)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "I*H**6*R**2/(8*pi) + sqrt(2)*H**6/(24*pi) - sqrt(2)*I*H**6/(24*pi) + H**6/(9*pi*R**2) - sqrt(2)*H**6/(72*pi*R**4) - sqrt(2)*I*H**6/(72*pi*R**4) - sqrt(2)*H**4*R**2/(24*pi) + sqrt(2)*I*H**4*R**2/(24*pi) - sqrt(2)*H**4/(72*pi*R**2) - sqrt(2)*I*H**4/(72*pi*R**2) + 2*I*H**4/(9*pi*R**4) + sqrt(2)*H**4/(72*pi*R**6) - sqrt(2)*I*H**4/(72*pi*R**6) - I*H**2*R**6/(8*pi) - sqrt(2)*H**2*R**4/(24*pi) + sqrt(2)*I*H**2*R**4/(24*pi) - sqrt(2)*H**2/(12*pi) - sqrt(2)*I*H**2/(12*pi) + I*H**2/(4*pi*R**2) + 7*sqrt(2)*H**2/(72*pi*R**4) - 7*sqrt(2)*I*H**2/(72*pi*R**4) - H**2/(9*pi*R**6) + sqrt(2)*R**6/(24*pi) - sqrt(2)*I*R**6/(24*pi) + sqrt(2)/(24*pi*R**6) + sqrt(2)*I/(24*pi*R**6) - R**6/(9*pi*H**2) + 7*sqrt(2)*R**4/(72*pi*H**2) + 7*sqrt(2)*I*R**4/(72*pi*H**2) - I*R**2/(4*pi*H**2) - sqrt(2)/(12*pi*H**2) + sqrt(2)*I/(12*pi*H**2) - sqrt(2)/(24*pi*H**2*R**4) - sqrt(2)*I/(24*pi*H**2*R**4) + I/(8*pi*H**2*R**6) + sqrt(2)*R**6/(72*pi*H**4) + sqrt(2)*I*R**6/(72*pi*H**4) - 2*I*R**4/(9*pi*H**4) - sqrt(2)*R**2/(72*pi*H**4) + sqrt(2)*I*R**2/(72*pi*H**4) - sqrt(2)/(24*pi*H**4*R**2) - sqrt(2)*I/(24*pi*H**4*R**2) - sqrt(2)*R**4/(72*pi*H**6) + sqrt(2)*I*R**4/(72*pi*H**6) + R**2/(9*pi*H**6) + sqrt(2)/(24*pi*H**6) + sqrt(2)*I/(24*pi*H**6) - I/(8*pi*H**6*R**2)"
+    },
+    "L(w-)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "H**6*R**2/(8*pi) - sqrt(2)*H**6/(24*pi) + sqrt(2)*I*H**6/(24*pi) + I*H**6/(9*pi*R**2) - sqrt(2)*H**6/(72*pi*R**4) - sqrt(2)*I*H**6/(72*pi*R**4) + sqrt(2)*H**4*R**2/(24*pi) - sqrt(2)*I*H**4*R**2/(24*pi) + I*H**4/(4*pi) - 7*sqrt(2)*H**4/(72*pi*R**2) - 7*sqrt(2)*I*H**4/(72*pi*R**2) + sqrt(2)*H**4/(72*pi*R**6) - sqrt(2)*I*H**4/(72*pi*R**6) - H**2*R**6/(8*pi) + sqrt(2)*H**2*R**4/(24*pi) - sqrt(2)*I*H**2*R**4/(24*pi) + sqrt(2)*H**2/(72*pi*R**4) - sqrt(2)*I*H**2/(72*pi*R**4) + I*H**2/(9*pi*R**6) - sqrt(2)*R**6/(24*pi) + sqrt(2)*I*R**6/(24*pi) - I*R**4/(4*pi) + sqrt(2)*R**2/(12*pi) + sqrt(2)*I*R**2/(12*pi) + sqrt(2)/(12*pi*R**2) - sqrt(2)*I/(12*pi*R**2) + I/(4*pi*R**4) - sqrt(2)/(24*pi*R**6) - sqrt(2)*I/(24*pi*R**6) - I*R**6/(9*pi*H**2) + sqrt(2)*R**4/(72*pi*H**2) + sqrt(2)*I*R**4/(72*pi*H**2) + sqrt(2)/(24*pi*H**2*R**4) + sqrt(2)*I/(24*pi*H**2*R**4) - 1/(8*pi*H**2*R**6) + sqrt(2)*R**6/(72*pi*H**4) + sqrt(2)*I*R**6/(72*pi*H**4) - 7*sqrt(2)*R**2/(72*pi*H**4) + 7*sqrt(2)*I*R**2/(72*pi*H**4) - I/(4*pi*H**4) + sqrt(2)/(24*pi*H**4*R**2) + sqrt(2)*I/(24*pi*H**4*R**2) - sqrt(2)*R**4/(72*pi*H**6) + sqrt(2)*I*R**4/(72*pi*H**6) - I*R**2/(9*pi*H**6) - sqrt(2)/(24*pi*H**6) - sqrt(2)*I/(24*pi*H**6) + 1/(8*pi*H**6*R**2)"
+    },
+    "L(w- +pi/4)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "-I*H**6*R**2/(8*pi) + sqrt(2)*H**6/(24*pi) - sqrt(2)*I*H**6/(24*pi) - H**6/(9*pi*R**2) - sqrt(2)*H**6/(72*pi*R**4) - sqrt(2)*I*H**6/(72*pi*R**4) - sqrt(2)*H**4*R**2/(24*pi) + sqrt(2)*I*H**4*R**2/(24*pi) - sqrt(2)*H**4/(72*pi*R**2) - sqrt(2)*I*H**4/(72*pi*R**2) - 2*I*H**4/(9*pi*R**4) + sqrt(2)*H**4/(72*pi*R**6) - sqrt(2)*I*H**4/(72*pi*R**6) + I*H**2*R**6/(8*pi) - sqrt(2)*H**2*R**4/(24*pi) + sqrt(2)*I*H**2*R**4/(24*pi) - sqrt(2)*H**2/(12*pi) - sqrt(2)*I*H**2/(12*pi) - I*H**2/(4*pi*R**2) + 7*sqrt(2)*H**2/(72*pi*R**4) - 7*sqrt(2)*I*H**2/(72*pi*R**4) + H**2/(9*pi*R**6) + sqrt(2)*R**6/(24*pi) - sqrt(2)*I*R**6/(24*pi) + sqrt(2)/(24*pi*R**6) + sqrt(2)*I/(24*pi*R**6) + R**6/(9*pi*H**2) + 7*sqrt(2)*R**4/(72*pi*H**2) + 7*sqrt(2)*I*R**4/(72*pi*H**2) + I*R**2/(4*pi*H**2) - sqrt(2)/(12*pi*H**2) + sqrt(2)*I/(12*pi*H**2) - sqrt(2)/(24*pi*H**2*R**4) - sqrt(2)*I/(24*pi*H**2*R**4) - I/(8*pi*H**2*R**6) + sqrt(2)*R**6/(72*pi*H**4) + sqrt(2)*I*R**6/(72*pi*H**4) + 2*I*R**4/(9*pi*H**4) - sqrt(2)*R**2/(72*pi*H**4) + sqrt(2)*I*R**2/(72*pi*H**4) - sqrt(2)/(24*pi*H**4*R**2) - sqrt(2)*I/(24*pi*H**4*R**2) - sqrt(2)*R**4/(72*pi*H**6) + sqrt(2)*I*R**4/(72*pi*H**6) - R**2/(9*pi*H**6) + sqrt(2)/(24*pi*H**6) + sqrt(2)*I/(24*pi*H**6) + I/(8*pi*H**6*R**2)"
+    },
+    "T(w-)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "H**6*R**2/(8*pi) + sqrt(2)*H**6/(24*pi) - sqrt(2)*I*H**6/(24*pi) + I*H**6/(9*pi*R**2) + sqrt(2)*H**6/(72*pi*R**4) + sqrt(2)*I*H**6/(72*pi*R**4) - sqrt(2)*H**4*R**2/(24*pi) + sqrt(2)*I*H**4*R**2/(24*pi) + I*H**4/(4*pi) + 7*sqrt(2)*H**4/(72*pi*R**2) + 7*sqrt(2)*I*H**4/(72*pi*R**2) - sqrt(2)*H**4/(72*pi*R**6) + sqrt(2)*I*H**4/(72*pi*R**6) - H**2*R**6/(8*pi) - sqrt(2)*H**2*R**4/(24*pi) + sqrt(2)*I*H**2*R**4/(24*pi) - sqrt(2)*H**2/(72*pi*R**4) + sqrt(2)*I*H**2/(72*pi*R**4) + I*H**2/(9*pi*R**6) + sqrt(2)*R**6/(24*pi) - sqrt(2)*I*R**6/(24*pi) - I*R**4/(4*pi) - sqrt(2)*R**2/(12*pi) - sqrt(2)*I*R**2/(12*pi) - sqrt(2)/(12*pi*R**2) + sqrt(2)*I/(12*pi*R**2) + I/(4*pi*R**4) + sqrt(2)/(24*pi*R**6) + sqrt(2)*I/(24*pi*R**6) - I*R**6/(9*pi*H**2) - sqrt(2)*R**4/(72*pi*H**2) - sqrt(2)*I*R**4/(72*pi*H**2) - sqrt(2)/(24*pi*H**2*R**4) - sqrt(2)*I/(24*pi*H**2*R**4) - 1/(8*pi*H**2*R**6) - sqrt(2)*R**6/(72*pi*H**4) - sqrt(2)*I*R**6/(72*pi*H**4) + 7*sqrt(2)*R**2/(72*pi*H**4) - 7*sqrt(2)*I*R**2/(72*pi*H**4) - I/(4*pi*H**4) - sqrt(2)/(24*pi*H**4*R**2) - sqrt(2)*I/(24*pi*H**4*R**2) + sqrt(2)*R**4/(72*pi*H**6) - sqrt(2)*I*R**4/(72*pi*H**6) - I*R**2/(9*pi*H**6) + sqrt(2)/(24*pi*H**6) + sqrt(2)*I/(24*pi*H**6) + 1/(8*pi*H**6*R**2)"
+    }
+  },
+  "A3_source": {
+    "L(w+ -pi/4)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "-sqrt(2)*H**6*R**4/(8*pi) - sqrt(2)*I*H**6*R**4/(8*pi) - 2*I*H**6*R**2/(9*pi) - 53*sqrt(2)*H**6/(576*pi) - 37*sqrt(2)*I*H**6/(576*pi) - 5*I*H**6/(32*pi*R**2) - sqrt(2)*H**4*R**6/(8*pi) - sqrt(2)*I*H**4*R**6/(8*pi) - 4*I*H**4*R**4/(9*pi) + sqrt(2)*H**4*R**2/(192*pi) - 31*sqrt(2)*I*H**4*R**2/(192*pi) - 5*I*H**4/(16*pi) + 53*sqrt(2)*H**4/(576*pi*R**2) - 37*sqrt(2)*I*H**4/(576*pi*R**2) - 2*I*H**2*R**6/(9*pi) + sqrt(2)*H**2*R**4/(192*pi) - 31*sqrt(2)*I*H**2*R**4/(192*pi) - 5*I*H**2*R**2/(16*pi) + 23*sqrt(2)*H**2/(192*pi) - 7*sqrt(2)*I*H**2/(192*pi) + 53*sqrt(2)*H**2/(576*pi*R**4) + 37*sqrt(2)*I*H**2/(576*pi*R**4) + 5*I*H**2/(32*pi*R**6) - 53*sqrt(2)*R**6/(576*pi) - 37*sqrt(2)*I*R**6/(576*pi) - 5*I*R**4/(16*pi) + 23*sqrt(2)*R**2/(192*pi) - 7*sqrt(2)*I*R**2/(192*pi) + 23*sqrt(2)/(192*pi*R**2) + 7*sqrt(2)*I/(192*pi*R**2) + 5*I/(16*pi*R**4) - 53*sqrt(2)/(576*pi*R**6) + 37*sqrt(2)*I/(576*pi*R**6) - 5*I*R**6/(32*pi*H**2) + 53*sqrt(2)*R**4/(576*pi*H**2) - 37*sqrt(2)*I*R**4/(576*pi*H**2) + 23*sqrt(2)/(192*pi*H**2) + 7*sqrt(2)*I/(192*pi*H**2) + 5*I/(16*pi*H**2*R**2) + sqrt(2)/(192*pi*H**2*R**4) + 31*sqrt(2)*I/(192*pi*H**2*R**4) + 2*I/(9*pi*H**2*R**6) + 53*sqrt(2)*R**2/(576*pi*H**4) + 37*sqrt(2)*I*R**2/(576*pi*H**4) + 5*I/(16*pi*H**4) + sqrt(2)/(192*pi*H**4*R**2) + 31*sqrt(2)*I/(192*pi*H**4*R**2) + 4*I/(9*pi*H**4*R**4) - sqrt(2)/(8*pi*H**4*R**6) + sqrt(2)*I/(8*pi*H**4*R**6) + 5*I*R**2/(32*pi*H**6) - 53*sqrt(2)/(576*pi*H**6) + 37*sqrt(2)*I/(576*pi*H**6) + 2*I/(9*pi*H**6*R**2) - sqrt(2)/(8*pi*H**6*R**4) + sqrt(2)*I/(8*pi*H**6*R**4)"
+    },
+    "L(w+)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "sqrt(2)*H**6*R**4/(72*pi) + sqrt(2)*I*H**6*R**4/(72*pi) + 37*sqrt(2)*H**6/(576*pi) - 37*sqrt(2)*I*H**6/(576*pi) - 5*I*H**6/(32*pi*R**2) + sqrt(2)*H**4*R**6/(72*pi) + sqrt(2)*I*H**4*R**6/(72*pi) + 5*sqrt(2)*H**4*R**2/(64*pi) - 5*sqrt(2)*I*H**4*R**2/(64*pi) - 5*I*H**4/(16*pi) - 37*sqrt(2)*H**4/(576*pi*R**2) - 37*sqrt(2)*I*H**4/(576*pi*R**2) + 5*sqrt(2)*H**2*R**4/(64*pi) - 5*sqrt(2)*I*H**2*R**4/(64*pi) - 5*I*H**2*R**2/(16*pi) - 53*sqrt(2)*H**2/(576*pi) - 53*sqrt(2)*I*H**2/(576*pi) - 37*sqrt(2)*H**2/(576*pi*R**4) + 37*sqrt(2)*I*H**2/(576*pi*R**4) + 5*I*H**2/(32*pi*R**6) + 37*sqrt(2)*R**6/(576*pi) - 37*sqrt(2)*I*R**6/(576*pi) - 5*I*R**4/(16*pi) - 53*sqrt(2)*R**2/(576*pi) - 53*sqrt(2)*I*R**2/(576*pi) - 53*sqrt(2)/(576*pi*R**2) + 53*sqrt(2)*I/(576*pi*R**2) + 5*I/(16*pi*R**4) + 37*sqrt(2)/(576*pi*R**6) + 37*sqrt(2)*I/(576*pi*R**6) - 5*I*R**6/(32*pi*H**2) - 37*sqrt(2)*R**4/(576*pi*H**2) - 37*sqrt(2)*I*R**4/(576*pi*H**2) - 53*sqrt(2)/(576*pi*H**2) + 53*sqrt(2)*I/(576*pi*H**2) + 5*I/(16*pi*H**2*R**2) + 5*sqrt(2)/(64*pi*H**2*R**4) + 5*sqrt(2)*I/(64*pi*H**2*R**4) - 37*sqrt(2)*R**2/(576*pi*H**4) + 37*sqrt(2)*I*R**2/(576*pi*H**4) + 5*I/(16*pi*H**4) + 5*sqrt(2)/(64*pi*H**4*R**2) + 5*sqrt(2)*I/(64*pi*H**4*R**2) + sqrt(2)/(72*pi*H**4*R**6) - sqrt(2)*I/(72*pi*H**4*R**6) + 5*I*R**2/(32*pi*H**6) + 37*sqrt(2)/(576*pi*H**6) + 37*sqrt(2)*I/(576*pi*H**6) + sqrt(2)/(72*pi*H**6*R**4) - sqrt(2)*I/(72*pi*H**6*R**4)"
+    },
+    "L(w+ +pi/4)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "-sqrt(2)*H**6*R**4/(8*pi) - sqrt(2)*I*H**6*R**4/(8*pi) + 2*I*H**6*R**2/(9*pi) + 37*sqrt(2)*H**6/(576*pi) + 53*sqrt(2)*I*H**6/(576*pi) - 5*I*H**6/(32*pi*R**2) - sqrt(2)*H**4*R**6/(8*pi) - sqrt(2)*I*H**4*R**6/(8*pi) + 4*I*H**4*R**4/(9*pi) + 31*sqrt(2)*H**4*R**2/(192*pi) - sqrt(2)*I*H**4*R**2/(192*pi) - 5*I*H**4/(16*pi) - 37*sqrt(2)*H**4/(576*pi*R**2) + 53*sqrt(2)*I*H**4/(576*pi*R**2) + 2*I*H**2*R**6/(9*pi) + 31*sqrt(2)*H**2*R**4/(192*pi) - sqrt(2)*I*H**2*R**4/(192*pi) - 5*I*H**2*R**2/(16*pi) - 7*sqrt(2)*H**2/(192*pi) + 23*sqrt(2)*I*H**2/(192*pi) - 37*sqrt(2)*H**2/(576*pi*R**4) - 53*sqrt(2)*I*H**2/(576*pi*R**4) + 5*I*H**2/(32*pi*R**6) + 37*sqrt(2)*R**6/(576*pi) + 53*sqrt(2)*I*R**6/(576*pi) - 5*I*R**4/(16*pi) - 7*sqrt(2)*R**2/(192*pi) + 23*sqrt(2)*I*R**2/(192*pi) - 7*sqrt(2)/(192*pi*R**2) - 23*sqrt(2)*I/(192*pi*R**2) + 5*I/(16*pi*R**4) + 37*sqrt(2)/(576*pi*R**6) - 53*sqrt(2)*I/(576*pi*R**6) - 5*I*R**6/(32*pi*H**2) - 37*sqrt(2)*R**4/(576*pi*H**2) + 53*sqrt(2)*I*R**4/(576*pi*H**2) - 7*sqrt(2)/(192*pi*H**2) - 23*sqrt(2)*I/(192*pi*H**2) + 5*I/(16*pi*H**2*R**2) + 31*sqrt(2)/(192*pi*H**2*R**4) + sqrt(2)*I/(192*pi*H**2*R**4) - 2*I/(9*pi*H**2*R**6) - 37*sqrt(2)*R**2/(576*pi*H**4) - 53*sqrt(2)*I*R**2/(576*pi*H**4) + 5*I/(16*pi*H**4) + 31*sqrt(2)/(192*pi*H**4*R**2) + sqrt(2)*I/(192*pi*H**4*R**2) - 4*I/(9*pi*H**4*R**4) - sqrt(2)/(8*pi*H**4*R**6) + sqrt(2)*I/(8*pi*H**4*R**6) + 5*I*R**2/(32*pi*H**6) + 37*sqrt(2)/(576*pi*H**6) - 53*sqrt(2)*I/(576*pi*H**6) - 2*I/(9*pi*H**6*R**2) - sqrt(2)/(8*pi*H**6*R**4) + sqrt(2)*I/(8*pi*H**6*R**4)"
+    },
+    "T(w+)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "-sqrt(2)*H**6*R**4/(72*pi) - sqrt(2)*I*H**6*R**4/(72*pi) + 53*sqrt(2)*H**6/(576*pi) - 53*sqrt(2)*I*H**6/(576*pi) + 5*I*H**6/(32*pi*R**2) - sqrt(2)*H**4*R**6/(72*pi) - sqrt(2)*I*H**4*R**6/(72*pi) + 5*sqrt(2)*H**4*R**2/(64*pi) - 5*sqrt(2)*I*H**4*R**2/(64*pi) + 5*I*H**4/(16*pi) - 53*sqrt(2)*H**4/(576*pi*R**2) - 53*sqrt(2)*I*H**4/(576*pi*R**2) + 5*sqrt(2)*H**2*R**4/(64*pi) - 5*sqrt(2)*I*H**2*R**4/(64*pi) + 5*I*H**2*R**2/(16*pi) - 37*sqrt(2)*H**2/(576*pi) - 37*sqrt(2)*I*H**2/(576*pi) - 53*sqrt(2)*H**2/(576*pi*R**4) + 53*sqrt(2)*I*H**2/(576*pi*R**4) - 5*I*H**2/(32*pi*R**6) + 53*sqrt(2)*R**6/(576*pi) - 53*sqrt(2)*I*R**6/(576*pi) + 5*I*R**4/(16*pi) - 37*sqrt(2)*R**2/(576*pi) - 37*sqrt(2)*I*R**2/(576*pi) - 37*sqrt(2)/(576*pi*R**2) + 37*sqrt(2)*I/(576*pi*R**2) - 5*I/(16*pi*R**4) + 53*sqrt(2)/(576*pi*R**6) + 53*sqrt(2)*I/(576*pi*R**6) + 5*I*R**6/(32*pi*H**2) - 53*sqrt(2)*R**4/(576*pi*H**2) - 53*sqrt(2)*I*R**4/(576*pi*H**2) - 37*sqrt(2)/(576*pi*H**2) + 37*sqrt(2)*I/(576*pi*H**2) - 5*I/(16*pi*H**2*R**2) + 5*sqrt(2)/(64*pi*H**2*R**4) + 5*sqrt(2)*I/(64*pi*H**2*R**4) - 53*sqrt(2)*R**2/(576*pi*H**4) + 53*sqrt(2)*I*R**2/(576*pi*H**4) - 5*I/(16*pi*H**4) + 5*sqrt(2)/(64*pi*H**4*R**2) + 5*sqrt(2)*I/(64*pi*H**4*R**2) - sqrt(2)/(72*pi*H**4*R**6) + sqrt(2)*I/(72*pi*H**4*R**6) - 5*I*R**2/(32*pi*H**6) + 53*sqrt(2)/(576*pi*H**6) + 53*sqrt(2)*I/(576*pi*H**6) - sqrt(2)/(72*pi*H**6*R**4) + sqrt(2)*I/(72*pi*H**6*R**4)"
+    },
+    "L(w- -pi/4)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "-sqrt(2)*H**6*R**4/(8*pi) - sqrt(2)*I*H**6*R**4/(8*pi) + 2*I*H**6*R**2/(9*pi) - 53*sqrt(2)*H**6/(576*pi) - 37*sqrt(2)*I*H**6/(576*pi) + 5*I*H**6/(32*pi*R**2) - sqrt(2)*H**4*R**6/(8*pi) - sqrt(2)*I*H**4*R**6/(8*pi) + 4*I*H**4*R**4/(9*pi) + sqrt(2)*H**4*R**2/(192*pi) - 31*sqrt(2)*I*H**4*R**2/(192*pi) + 5*I*H**4/(16*pi) + 53*sqrt(2)*H**4/(576*pi*R**2) - 37*sqrt(2)*I*H**4/(576*pi*R**2) + 2*I*H**2*R**6/(9*pi) + sqrt(2)*H**2*R**4/(192*pi) - 31*sqrt(2)*I*H**2*R**4/(192*pi) + 5*I*H**2*R**2/(16*pi) + 23*sqrt(2)*H**2/(192*pi) - 7*sqrt(2)*I*H**2/(192*pi) + 53*sqrt(2)*H**2/(576*pi*R**4) + 37*sqrt(2)*I*H**2/(576*pi*R**4) - 5*I*H**2/(32*pi*R**6) - 53*sqrt(2)*R**6/(576*pi) - 37*sqrt(2)*I*R**6/(576*pi) + 5*I*R**4/(16*pi) + 23*sqrt(2)*R**2/(192*pi) - 7*sqrt(2)*I*R**2/(192*pi) + 23*sqrt(2)/(192*pi*R**2) + 7*sqrt(2)*I/(192*pi*R**2) - 5*I/(16*pi*R**4) - 53*sqrt(2)/(576*pi*R**6) + 37*sqrt(2)*I/(576*pi*R**6) + 5*I*R**6/(32*pi*H**2) + 53*sqrt(2)*R**4/(576*pi*H**2) - 37*sqrt(2)*I*R**4/(576*pi*H**2) + 23*sqrt(2)/(192*pi*H**2) + 7*sqrt(2)*I/(192*pi*H**2) - 5*I/(16*pi*H**2*R**2) + sqrt(2)/(192*pi*H**2*R**4) + 31*sqrt(2)*I/(192*pi*H**2*R**4) - 2*I/(9*pi*H**2*R**6) + 53*sqrt(2)*R**2/(576*pi*H**4) + 37*sqrt(2)*I*R**2/(576*pi*H**4) - 5*I/(16*pi*H**4) + sqrt(2)/(192*pi*H**4*R**2) + 31*sqrt(2)*I/(192*pi*H**4*R**2) - 4*I/(9*pi*H**4*R**4) - sqrt(2)/(8*pi*H**4*R**6) + sqrt(2)*I/(8*pi*H**4*R**6) - 5*I*R**2/(32*pi*H**6) - 53*sqrt(2)/(576*pi*H**6) + 37*sqrt(2)*I/(576*pi*H**6) - 2*I/(9*pi*H**6*R**2) - sqrt(2)/(8*pi*H**6*R**4) + sqrt(2)*I/(8*pi*H**6*R**4)"
+    },
+    "L(w-)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "sqrt(2)*H**6*R**4/(72*pi) + sqrt(2)*I*H**6*R**4/(72*pi) + 37*sqrt(2)*H**6/(576*pi) - 37*sqrt(2)*I*H**6/(576*pi) + 5*I*H**6/(32*pi*R**2) + sqrt(2)*H**4*R**6/(72*pi) + sqrt(2)*I*H**4*R**6/(72*pi) + 5*sqrt(2)*H**4*R**2/(64*pi) - 5*sqrt(2)*I*H**4*R**2/(64*pi) + 5*I*H**4/(16*pi) - 37*sqrt(2)*H**4/(576*pi*R**2) - 37*sqrt(2)*I*H**4/(576*pi*R**2) + 5*sqrt(2)*H**2*R**4/(64*pi) - 5*sqrt(2)*I*H**2*R**4/(64*pi) + 5*I*H**2*R**2/(16*pi) - 53*sqrt(2)*H**2/(576*pi) - 53*sqrt(2)*I*H**2/(576*pi) - 37*sqrt(2)*H**2/(576*pi*R**4) + 37*sqrt(2)*I*H**2/(576*pi*R**4) - 5*I*H**2/(32*pi*R**6) + 37*sqrt(2)*R**6/(576*pi) - 37*sqrt(2)*I*R**6/(576*pi) + 5*I*R**4/(16*pi) - 53*sqrt(2)*R**2/(576*pi) - 53*sqrt(2)*I*R**2/(576*pi) - 53*sqrt(2)/(576*pi*R**2) + 53*sqrt(2)*I/(576*pi*R**2) - 5*I/(16*pi*R**4) + 37*sqrt(2)/(576*pi*R**6) + 37*sqrt(2)*I/(576*pi*R**6) + 5*I*R**6/(32*pi*H**2) - 37*sqrt(2)*R**4/(576*pi*H**2) - 37*sqrt(2)*I*R**4/(576*pi*H**2) - 53*sqrt(2)/(576*pi*H**2) + 53*sqrt(2)*I/(576*pi*H**2) - 5*I/(16*pi*H**2*R**2) + 5*sqrt(2)/(64*pi*H**2*R**4) + 5*sqrt(2)*I/(64*pi*H**2*R**4) - 37*sqrt(2)*R**2/(576*pi*H**4) + 37*sqrt(2)*I*R**2/(576*pi*H**4) - 5*I/(16*pi*H**4) + 5*sqrt(2)/(64*pi*H**4*R**2) + 5*sqrt(2)*I/(64*pi*H**4*R**2) + sqrt(2)/(72*pi*H**4*R**6) - sqrt(2)*I/(72*pi*H**4*R**6) - 5*I*R**2/(32*pi*H**6) + 37*sqrt(2)/(576*pi*H**6) + 37*sqrt(2)*I/(576*pi*H**6) + sqrt(2)/(72*pi*H**6*R**4) - sqrt(2)*I/(72*pi*H**6*R**4)"
+    },
+    "L(w- +pi/4)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "-sqrt(2)*H**6*R**4/(8*pi) - sqrt(2)*I*H**6*R**4/(8*pi) - 2*I*H**6*R**2/(9*pi) + 37*sqrt(2)*H**6/(576*pi) + 53*sqrt(2)*I*H**6/(576*pi) + 5*I*H**6/(32*pi*R**2) - sqrt(2)*H**4*R**6/(8*pi) - sqrt(2)*I*H**4*R**6/(8*pi) - 4*I*H**4*R**4/(9*pi) + 31*sqrt(2)*H**4*R**2/(192*pi) - sqrt(2)*I*H**4*R**2/(192*pi) + 5*I*H**4/(16*pi) - 37*sqrt(2)*H**4/(576*pi*R**2) + 53*sqrt(2)*I*H**4/(576*pi*R**2) - 2*I*H**2*R**6/(9*pi) + 31*sqrt(2)*H**2*R**4/(192*pi) - sqrt(2)*I*H**2*R**4/(192*pi) + 5*I*H**2*R**2/(16*pi) - 7*sqrt(2)*H**2/(192*pi) + 23*sqrt(2)*I*H**2/(192*pi) - 37*sqrt(2)*H**2/(576*pi*R**4) - 53*sqrt(2)*I*H**2/(576*pi*R**4) - 5*I*H**2/(32*pi*R**6) + 37*sqrt(2)*R**6/(576*pi) + 53*sqrt(2)*I*R**6/(576*pi) + 5*I*R**4/(16*pi) - 7*sqrt(2)*R**2/(192*pi) + 23*sqrt(2)*I*R**2/(192*pi) - 7*sqrt(2)/(192*pi*R**2) - 23*sqrt(2)*I/(192*pi*R**2) - 5*I/(16*pi*R**4) + 37*sqrt(2)/(576*pi*R**6) - 53*sqrt(2)*I/(576*pi*R**6) + 5*I*R**6/(32*pi*H**2) - 37*sqrt(2)*R**4/(576*pi*H**2) + 53*sqrt(2)*I*R**4/(576*pi*H**2) - 7*sqrt(2)/(192*pi*H**2) - 23*sqrt(2)*I/(192*pi*H**2) - 5*I/(16*pi*H**2*R**2) + 31*sqrt(2)/(192*pi*H**2*R**4) + sqrt(2)*I/(192*pi*H**2*R**4) + 2*I/(9*pi*H**2*R**6) - 37*sqrt(2)*R**2/(576*pi*H**4) - 53*sqrt(2)*I*R**2/(576*pi*H**4) - 5*I/(16*pi*H**4) + 31*sqrt(2)/(192*pi*H**4*R**2) + sqrt(2)*I/(192*pi*H**4*R**2) + 4*I/(9*pi*H**4*R**4) - sqrt(2)/(8*pi*H**4*R**6) + sqrt(2)*I/(8*pi*H**4*R**6) - 5*I*R**2/(32*pi*H**6) + 37*sqrt(2)/(576*pi*H**6) - 53*sqrt(2)*I/(576*pi*H**6) + 2*I/(9*pi*H**6*R**2) - sqrt(2)/(8*pi*H**6*R**4) + sqrt(2)*I/(8*pi*H**6*R**4)"
+    },
+    "T(w-)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "-sqrt(2)*H**6*R**4/(72*pi) - sqrt(2)*I*H**6*R**4/(72*pi) + 53*sqrt(2)*H**6/(576*pi) - 53*sqrt(2)*I*H**6/(576*pi) - 5*I*H**6/(32*pi*R**2) - sqrt(2)*H**4*R**6/(72*pi) - sqrt(2)*I*H**4*R**6/(72*pi) + 5*sqrt(2)*H**4*R**2/(64*pi) - 5*sqrt(2)*I*H**4*R**2/(64*pi) - 5*I*H**4/(16*pi) - 53*sqrt(2)*H**4/(576*pi*R**2) - 53*sqrt(2)*I*H**4/(576*pi*R**2) + 5*sqrt(2)*H**2*R**4/(64*pi) - 5*sqrt(2)*I*H**2*R**4/(64*pi) - 5*I*H**2*R**2/(16*pi) - 37*sqrt(2)*H**2/(576*pi) - 37*sqrt(2)*I*H**2/(576*pi) - 53*sqrt(2)*H**2/(576*pi*R**4) + 53*sqrt(2)*I*H**2/(576*pi*R**4) + 5*I*H**2/(32*pi*R**6) + 53*sqrt(2)*R**6/(576*pi) - 53*sqrt(2)*I*R**6/(576*pi) - 5*I*R**4/(16*pi) - 37*sqrt(2)*R**2/(576*pi) - 37*sqrt(2)*I*R**2/(576*pi) - 37*sqrt(2)/(576*pi*R**2) + 37*sqrt(2)*I/(576*pi*R**2) + 5*I/(16*pi*R**4) + 53*sqrt(2)/(576*pi*R**6) + 53*sqrt(2)*I/(576*pi*R**6) - 5*I*R**6/(32*pi*H**2) - 53*sqrt(2)*R**4/(576*pi*H**2) - 53*sqrt(2)*I*R**4/(576*pi*H**2) - 37*sqrt(2)/(576*pi*H**2) + 37*sqrt(2)*I/(576*pi*H**2) + 5*I/(16*pi*H**2*R**2) + 5*sqrt(2)/(64*pi*H**2*R**4) + 5*sqrt(2)*I/(64*pi*H**2*R**4) - 53*sqrt(2)*R**2/(576*pi*H**4) + 53*sqrt(2)*I*R**2/(576*pi*H**4) + 5*I/(16*pi*H**4) + 5*sqrt(2)/(64*pi*H**4*R**2) + 5*sqrt(2)*I/(64*pi*H**4*R**2) - sqrt(2)/(72*pi*H**4*R**6) + sqrt(2)*I/(72*pi*H**4*R**6) + 5*I*R**2/(32*pi*H**6) + 53*sqrt(2)/(576*pi*H**6) + 53*sqrt(2)*I/(576*pi*H**6) - sqrt(2)/(72*pi*H**6*R**4) + sqrt(2)*I/(72*pi*H**6*R**4)"
+    }
+  },
+  "A4_source": {
+    "L(w+ -pi/4)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "-H**6*R**2/(2*pi) - 2*sqrt(2)*H**6/(9*pi) - 2*sqrt(2)*I*H**6/(9*pi) - 5*H**6/(16*pi*R**2) + I*H**6/(18*pi*R**2) - 5*sqrt(2)*H**6/(32*pi*R**4) - 5*sqrt(2)*I*H**6/(32*pi*R**4) - 2*sqrt(2)*H**4*R**2/(9*pi) - 2*sqrt(2)*I*H**4*R**2/(9*pi) - 8*I*H**4/(9*pi) + 19*sqrt(2)*H**4/(288*pi*R**2) - 109*sqrt(2)*I*H**4/(288*pi*R**2) - 5*I*H**4/(8*pi*R**4) + 5*sqrt(2)*H**4/(32*pi*R**6) - 5*sqrt(2)*I*H**4/(32*pi*R**6) + H**2*R**6/(2*pi) + 2*sqrt(2)*H**2*R**4/(9*pi) + 2*sqrt(2)*I*H**2*R**4/(9*pi) + 2*sqrt(2)*H**2/(9*pi) - 2*sqrt(2)*I*H**2/(9*pi) - 19*sqrt(2)*H**2/(288*pi*R**4) - 109*sqrt(2)*I*H**2/(288*pi*R**4) + 5*H**2/(16*pi*R**6) + I*H**2/(18*pi*R**6) + 2*sqrt(2)*R**6/(9*pi) + 2*sqrt(2)*I*R**6/(9*pi) + 8*I*R**4/(9*pi) - 2*sqrt(2)*R**2/(9*pi) + 2*sqrt(2)*I*R**2/(9*pi) - 2*sqrt(2)/(9*pi*R**2) - 2*sqrt(2)*I/(9*pi*R**2) - 8*I/(9*pi*R**4) + 2*sqrt(2)/(9*pi*R**6) - 2*sqrt(2)*I/(9*pi*R**6) + 5*R**6/(16*pi*H**2) - I*R**6/(18*pi*H**2) - 19*sqrt(2)*R**4/(288*pi*H**2) + 109*sqrt(2)*I*R**4/(288*pi*H**2) + 2*sqrt(2)/(9*pi*H**2) + 2*sqrt(2)*I/(9*pi*H**2) + 2*sqrt(2)/(9*pi*H**2*R**4) - 2*sqrt(2)*I/(9*pi*H**2*R**4) + 1/(2*pi*H**2*R**6) + 5*sqrt(2)*R**6/(32*pi*H**4) + 5*sqrt(2)*I*R**6/(32*pi*H**4) + 5*I*R**4/(8*pi*H**4) + 19*sqrt(2)*R**2/(288*pi*H**4) + 109*sqrt(2)*I*R**2/(288*pi*H**4) + 8*I/(9*pi*H**4) - 2*sqrt(2)/(9*pi*H**4*R**2) + 2*sqrt(2)*I/(9*pi*H**4*R**2) - 5*sqrt(2)*R**4/(32*pi*H**6) + 5*sqrt(2)*I*R**4/(32*pi*H**6) - 5*R**2/(16*pi*H**6) - I*R**2/(18*pi*H**6) - 2*sqrt(2)/(9*pi*H**6) + 2*sqrt(2)*I/(9*pi*H**6) - 1/(2*pi*H**6*R**2)"
+    },
+    "L(w+)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "H**6*R**2/(18*pi) - 37*I*H**6/(144*pi*R**2) - 5*sqrt(2)*H**6/(32*pi*R**4) - 5*sqrt(2)*I*H**6/(32*pi*R**4) - 5*sqrt(2)*H**4/(32*pi*R**2) - 5*sqrt(2)*I*H**4/(32*pi*R**2) + 5*sqrt(2)*H**4/(32*pi*R**6) - 5*sqrt(2)*I*H**4/(32*pi*R**6) - H**2*R**6/(18*pi) + 5*sqrt(2)*H**2/(32*pi*R**4) - 5*sqrt(2)*I*H**2/(32*pi*R**4) - 37*I*H**2/(144*pi*R**6) + 37*I*R**6/(144*pi*H**2) + 5*sqrt(2)*R**4/(32*pi*H**2) + 5*sqrt(2)*I*R**4/(32*pi*H**2) - 1/(18*pi*H**2*R**6) + 5*sqrt(2)*R**6/(32*pi*H**4) + 5*sqrt(2)*I*R**6/(32*pi*H**4) - 5*sqrt(2)*R**2/(32*pi*H**4) + 5*sqrt(2)*I*R**2/(32*pi*H**4) - 5*sqrt(2)*R**4/(32*pi*H**6) + 5*sqrt(2)*I*R**4/(32*pi*H**6) + 37*I*R**2/(144*pi*H**6) + 1/(18*pi*H**6*R**2)"
+    },
+    "L(w+ +pi/4)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "-H**6*R**2/(2*pi) + 2*sqrt(2)*H**6/(9*pi) + 2*sqrt(2)*I*H**6/(9*pi) + 5*H**6/(16*pi*R**2) + I*H**6/(18*pi*R**2) - 5*sqrt(2)*H**6/(32*pi*R**4) - 5*sqrt(2)*I*H**6/(32*pi*R**4) + 2*sqrt(2)*H**4*R**2/(9*pi) + 2*sqrt(2)*I*H**4*R**2/(9*pi) - 8*I*H**4/(9*pi) - 109*sqrt(2)*H**4/(288*pi*R**2) + 19*sqrt(2)*I*H**4/(288*pi*R**2) + 5*I*H**4/(8*pi*R**4) + 5*sqrt(2)*H**4/(32*pi*R**6) - 5*sqrt(2)*I*H**4/(32*pi*R**6) + H**2*R**6/(2*pi) - 2*sqrt(2)*H**2*R**4/(9*pi) - 2*sqrt(2)*I*H**2*R**4/(9*pi) - 2*sqrt(2)*H**2/(9*pi) + 2*sqrt(2)*I*H**2/(9*pi) + 109*sqrt(2)*H**2/(288*pi*R**4) + 19*sqrt(2)*I*H**2/(288*pi*R**4) - 5*H**2/(16*pi*R**6) + I*H**2/(18*pi*R**6) - 2*sqrt(2)*R**6/(9*pi) - 2*sqrt(2)*I*R**6/(9*pi) + 8*I*R**4/(9*pi) + 2*sqrt(2)*R**2/(9*pi) - 2*sqrt(2)*I*R**2/(9*pi) + 2*sqrt(2)/(9*pi*R**2) + 2*sqrt(2)*I/(9*pi*R**2) - 8*I/(9*pi*R**4) - 2*sqrt(2)/(9*pi*R**6) + 2*sqrt(2)*I/(9*pi*R**6) - 5*R**6/(16*pi*H**2) - I*R**6/(18*pi*H**2) + 109*sqrt(2)*R**4/(288*pi*H**2) - 19*sqrt(2)*I*R**4/(288*pi*H**2) - 2*sqrt(2)/(9*pi*H**2) - 2*sqrt(2)*I/(9*pi*H**2) - 2*sqrt(2)/(9*pi*H**2*R**4) + 2*sqrt(2)*I/(9*pi*H**2*R**4) + 1/(2*pi*H**2*R**6) + 5*sqrt(2)*R**6/(32*pi*H**4) + 5*sqrt(2)*I*R**6/(32*pi*H**4) - 5*I*R**4/(8*pi*H**4) - 109*sqrt(2)*R**2/(288*pi*H**4) - 19*sqrt(2)*I*R**2/(288*pi*H**4) + 8*I/(9*pi*H**4) + 2*sqrt(2)/(9*pi*H**4*R**2) - 2*sqrt(2)*I/(9*pi*H**4*R**2) - 5*sqrt(2)*R**4/(32*pi*H**6) + 5*sqrt(2)*I*R**4/(32*pi*H**6) + 5*R**2/(16*pi*H**6) - I*R**2/(18*pi*H**6) + 2*sqrt(2)/(9*pi*H**6) - 2*sqrt(2)*I/(9*pi*H**6) - 1/(2*pi*H**6*R**2)"
+    },
+    "T(w+)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "-H**6*R**2/(18*pi) - 53*I*H**6/(144*pi*R**2) + 5*sqrt(2)*H**6/(32*pi*R**4) + 5*sqrt(2)*I*H**6/(32*pi*R**4) + 5*sqrt(2)*H**4/(32*pi*R**2) + 5*sqrt(2)*I*H**4/(32*pi*R**2) - 5*sqrt(2)*H**4/(32*pi*R**6) + 5*sqrt(2)*I*H**4/(32*pi*R**6) + H**2*R**6/(18*pi) - 5*sqrt(2)*H**2/(32*pi*R**4) + 5*sqrt(2)*I*H**2/(32*pi*R**4) - 53*I*H**2/(144*pi*R**6) + 53*I*R**6/(144*pi*H**2) - 5*sqrt(2)*R**4/(32*pi*H**2) - 5*sqrt(2)*I*R**4/(32*pi*H**2) + 1/(18*pi*H**2*R**6) - 5*sqrt(2)*R**6/(32*pi*H**4) - 5*sqrt(2)*I*R**6/(32*pi*H**4) + 5*sqrt(2)*R**2/(32*pi*H**4) - 5*sqrt(2)*I*R**2/(32*pi*H**4) + 5*sqrt(2)*R**4/(32*pi*H**6) - 5*sqrt(2)*I*R**4/(32*pi*H**6) + 53*I*R**2/(144*pi*H**6) - 1/(18*pi*H**6*R**2)"
+    },
+    "L(w- -pi/4)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "-H**6*R**2/(2*pi) + 2*sqrt(2)*H**6/(9*pi) + 2*sqrt(2)*I*H**6/(9*pi) - 5*H**6/(16*pi*R**2) + I*H**6/(18*pi*R**2) + 5*sqrt(2)*H**6/(32*pi*R**4) + 5*sqrt(2)*I*H**6/(32*pi*R**4) + 2*sqrt(2)*H**4*R**2/(9*pi) + 2*sqrt(2)*I*H**4*R**2/(9*pi) - 8*I*H**4/(9*pi) - 19*sqrt(2)*H**4/(288*pi*R**2) + 109*sqrt(2)*I*H**4/(288*pi*R**2) - 5*I*H**4/(8*pi*R**4) - 5*sqrt(2)*H**4/(32*pi*R**6) + 5*sqrt(2)*I*H**4/(32*pi*R**6) + H**2*R**6/(2*pi) - 2*sqrt(2)*H**2*R**4/(9*pi) - 2*sqrt(2)*I*H**2*R**4/(9*pi) - 2*sqrt(2)*H**2/(9*pi) + 2*sqrt(2)*I*H**2/(9*pi) + 19*sqrt(2)*H**2/(288*pi*R**4) + 109*sqrt(2)*I*H**2/(288*pi*R**4) + 5*H**2/(16*pi*R**6) + I*H**2/(18*pi*R**6) - 2*sqrt(2)*R**6/(9*pi) - 2*sqrt(2)*I*R**6/(9*pi) + 8*I*R**4/(9*pi) + 2*sqrt(2)*R**2/(9*pi) - 2*sqrt(2)*I*R**2/(9*pi) + 2*sqrt(2)/(9*pi*R**2) + 2*sqrt(2)*I/(9*pi*R**2) - 8*I/(9*pi*R**4) - 2*sqrt(2)/(9*pi*R**6) + 2*sqrt(2)*I/(9*pi*R**6) + 5*R**6/(16*pi*H**2) - I*R**6/(18*pi*H**2) + 19*sqrt(2)*R**4/(288*pi*H**2) - 109*sqrt(2)*I*R**4/(288*pi*H**2) - 2*sqrt(2)/(9*pi*H**2) - 2*sqrt(2)*I/(9*pi*H**2) - 2*sqrt(2)/(9*pi*H**2*R**4) + 2*sqrt(2)*I/(9*pi*H**2*R**4) + 1/(2*pi*H**2*R**6) - 5*sqrt(2)*R**6/(32*pi*H**4) - 5*sqrt(2)*I*R**6/(32*pi*H**4) + 5*I*R**4/(8*pi*H**4) - 19*sqrt(2)*R**2/(288*pi*H**4) - 109*sqrt(2)*I*R**2/(288*pi*H**4) + 8*I/(9*pi*H**4) + 2*sqrt(2)/(9*pi*H**4*R**2) - 2*sqrt(2)*I/(9*pi*H**4*R**2) + 5*sqrt(2)*R**4/(32*pi*H**6) - 5*sqrt(2)*I*R**4/(32*pi*H**6) - 5*R**2/(16*pi*H**6) - I*R**2/(18*pi*H**6) + 2*sqrt(2)/(9*pi*H**6) - 2*sqrt(2)*I/(9*pi*H**6) - 1/(2*pi*H**6*R**2)"
+    },
+    "L(w-)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "H**6*R**2/(18*pi) - 37*I*H**6/(144*pi*R**2) + 5*sqrt(2)*H**6/(32*pi*R**4) + 5*sqrt(2)*I*H**6/(32*pi*R**4) + 5*sqrt(2)*H**4/(32*pi*R**2) + 5*sqrt(2)*I*H**4/(32*pi*R**2) - 5*sqrt(2)*H**4/(32*pi*R**6) + 5*sqrt(2)*I*H**4/(32*pi*R**6) - H**2*R**6/(18*pi) - 5*sqrt(2)*H**2/(32*pi*R**4) + 5*sqrt(2)*I*H**2/(32*pi*R**4) - 37*I*H**2/(144*pi*R**6) + 37*I*R**6/(144*pi*H**2) - 5*sqrt(2)*R**4/(32*pi*H**2) - 5*sqrt(2)*I*R**4/(32*pi*H**2) - 1/(18*pi*H**2*R**6) - 5*sqrt(2)*R**6/(32*pi*H**4) - 5*sqrt(2)*I*R**6/(32*pi*H**4) + 5*sqrt(2)*R**2/(32*pi*H**4) - 5*sqrt(2)*I*R**2/(32*pi*H**4) + 5*sqrt(2)*R**4/(32*pi*H**6) - 5*sqrt(2)*I*R**4/(32*pi*H**6) + 37*I*R**2/(144*pi*H**6) + 1/(18*pi*H**6*R**2)"
+    },
+    "L(w- +pi/4)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "-H**6*R**2/(2*pi) - 2*sqrt(2)*H**6/(9*pi) - 2*sqrt(2)*I*H**6/(9*pi) + 5*H**6/(16*pi*R**2) + I*H**6/(18*pi*R**2) + 5*sqrt(2)*H**6/(32*pi*R**4) + 5*sqrt(2)*I*H**6/(32*pi*R**4) - 2*sqrt(2)*H**4*R**2/(9*pi) - 2*sqrt(2)*I*H**4*R**2/(9*pi) - 8*I*H**4/(9*pi) + 109*sqrt(2)*H**4/(288*pi*R**2) - 19*sqrt(2)*I*H**4/(288*pi*R**2) + 5*I*H**4/(8*pi*R**4) - 5*sqrt(2)*H**4/(32*pi*R**6) + 5*sqrt(2)*I*H**4/(32*pi*R**6) + H**2*R**6/(2*pi) + 2*sqrt(2)*H**2*R**4/(9*pi) + 2*sqrt(2)*I*H**2*R**4/(9*pi) + 2*sqrt(2)*H**2/(9*pi) - 2*sqrt(2)*I*H**2/(9*pi) - 109*sqrt(2)*H**2/(288*pi*R**4) - 19*sqrt(2)*I*H**2/(288*pi*R**4) - 5*H**2/(16*pi*R**6) + I*H**2/(18*pi*R**6) + 2*sqrt(2)*R**6/(9*pi) + 2*sqrt(2)*I*R**6/(9*pi) + 8*I*R**4/(9*pi) - 2*sqrt(2)*R**2/(9*pi) + 2*sqrt(2)*I*R**2/(9*pi) - 2*sqrt(2)/(9*pi*R**2) - 2*sqrt(2)*I/(9*pi*R**2) - 8*I/(9*pi*R**4) + 2*sqrt(2)/(9*pi*R**6) - 2*sqrt(2)*I/(9*pi*R**6) - 5*R**6/(16*pi*H**2) - I*R**6/(18*pi*H**2) - 109*sqrt(2)*R**4/(288*pi*H**2) + 19*sqrt(2)*I*R**4/(288*pi*H**2) + 2*sqrt(2)/(9*pi*H**2) + 2*sqrt(2)*I/(9*pi*H**2) + 2*sqrt(2)/(9*pi*H**2*R**4) - 2*sqrt(2)*I/(9*pi*H**2*R**4) + 1/(2*pi*H**2*R**6) - 5*sqrt(2)*R**6/(32*pi*H**4) - 5*sqrt(2)*I*R**6/(32*pi*H**4) - 5*I*R**4/(8*pi*H**4) + 109*sqrt(2)*R**2/(288*pi*H**4) + 19*sqrt(2)*I*R**2/(288*pi*H**4) + 8*I/(9*pi*H**4) - 2*sqrt(2)/(9*pi*H**4*R**2) + 2*sqrt(2)*I/(9*pi*H**4*R**2) + 5*sqrt(2)*R**4/(32*pi*H**6) - 5*sqrt(2)*I*R**4/(32*pi*H**6) + 5*R**2/(16*pi*H**6) - I*R**2/(18*pi*H**6) - 2*sqrt(2)/(9*pi*H**6) + 2*sqrt(2)*I/(9*pi*H**6) - 1/(2*pi*H**6*R**2)"
+    },
+    "T(w-)": {
+      "other_coordinate_exponents_quarter": [
+        "-6",
+        "-4",
+        "-2",
+        "2",
+        "4",
+        "6"
+      ],
+      "coefficient": "-H**6*R**2/(18*pi) - 53*I*H**6/(144*pi*R**2) - 5*sqrt(2)*H**6/(32*pi*R**4) - 5*sqrt(2)*I*H**6/(32*pi*R**4) - 5*sqrt(2)*H**4/(32*pi*R**2) - 5*sqrt(2)*I*H**4/(32*pi*R**2) + 5*sqrt(2)*H**4/(32*pi*R**6) - 5*sqrt(2)*I*H**4/(32*pi*R**6) + H**2*R**6/(18*pi) + 5*sqrt(2)*H**2/(32*pi*R**4) - 5*sqrt(2)*I*H**2/(32*pi*R**4) - 53*I*H**2/(144*pi*R**6) + 53*I*R**6/(144*pi*H**2) + 5*sqrt(2)*R**4/(32*pi*H**2) + 5*sqrt(2)*I*R**4/(32*pi*H**2) + 1/(18*pi*H**2*R**6) + 5*sqrt(2)*R**6/(32*pi*H**4) + 5*sqrt(2)*I*R**6/(32*pi*H**4) - 5*sqrt(2)*R**2/(32*pi*H**4) + 5*sqrt(2)*I*R**2/(32*pi*H**4) - 5*sqrt(2)*R**4/(32*pi*H**6) + 5*sqrt(2)*I*R**4/(32*pi*H**6) + 53*I*R**2/(144*pi*H**6) - 1/(18*pi*H**6*R**2)"
+    }
+  }
+}

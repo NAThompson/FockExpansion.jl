@@ -1,0 +1,77 @@
+{
+  "certificates": [
+    {
+      "identity": "Y40",
+      "exact_residual": 0
+    },
+    {
+      "identity": "Y42",
+      "exact_residual": 0
+    },
+    {
+      "identity": "v/s",
+      "exact_residual": 0
+    },
+    {
+      "identity": "sv",
+      "exact_residual": 0
+    },
+    {
+      "identity": "v",
+      "exact_residual": 0
+    },
+    {
+      "identity": "1",
+      "exact_residual": 0
+    },
+    {
+      "identity": "F1",
+      "exact_residual": 0,
+      "seconds": 0.4570150375366211
+    },
+    {
+      "identity": "F2",
+      "exact_residual": 0,
+      "seconds": 0.5076987743377686
+    },
+    {
+      "identity": "F3",
+      "exact_residual": 0,
+      "seconds": 0.4715571403503418
+    },
+    {
+      "identity": "F4",
+      "exact_residual": 0,
+      "seconds": 0.4360659122467041
+    },
+    {
+      "identity": "F5",
+      "exact_residual": 0,
+      "seconds": 0.06211495399475098
+    },
+    {
+      "identity": "F6",
+      "exact_residual": 0,
+      "seconds": 0.4607691764831543
+    },
+    {
+      "identity": "1/s",
+      "exact_residual": 0
+    },
+    {
+      "identity": "1/s purity",
+      "exact_residual": 0
+    },
+    {
+      "identity": "s",
+      "exact_residual": 0
+    },
+    {
+      "identity": "s purity",
+      "exact_residual": 0
+    }
+  ],
+  "count": 16,
+  "seconds": 24.223167896270752,
+  "peak_rss_bytes": 117653504
+}

@@ -1,0 +1,70 @@
+{
+  "comparison_time": "2026-11-09 21:28:57 PST",
+  "freeze_sha256": "a3d4edfd8958041ab83a28b92c9c53d50f21ce5f6a4530d4884afda15d93b416",
+  "alg_py_sha256": "c6935a218b925bd707f2e942b95782af9c03806078c0ab6597c9a218d1bfacb6",
+  "mode": "Only alg.py symbolic prefix before import pickle was executed. Claude files never written.",
+  "status": "CO-SIGN all twelve algebraic constant-source rows. No completed A1..A4 integral artifact or NOTES existed on first post-freeze inspection.",
+  "rows": [
+    {
+      "target": "A1",
+      "sector": "log2",
+      "exact_residual": 0
+    },
+    {
+      "target": "A1",
+      "sector": "G/pi",
+      "exact_residual": 0
+    },
+    {
+      "target": "A1",
+      "sector": "pi",
+      "exact_residual": 0
+    },
+    {
+      "target": "A2",
+      "sector": "log2",
+      "exact_residual": 0
+    },
+    {
+      "target": "A2",
+      "sector": "G/pi",
+      "exact_residual": 0
+    },
+    {
+      "target": "A2",
+      "sector": "pi",
+      "exact_residual": 0
+    },
+    {
+      "target": "A3",
+      "sector": "log2",
+      "exact_residual": 0
+    },
+    {
+      "target": "A3",
+      "sector": "G/pi",
+      "exact_residual": 0
+    },
+    {
+      "target": "A3",
+      "sector": "pi",
+      "exact_residual": 0
+    },
+    {
+      "target": "A4",
+      "sector": "log2",
+      "exact_residual": 0
+    },
+    {
+      "target": "A4",
+      "sector": "G/pi",
+      "exact_residual": 0
+    },
+    {
+      "target": "A4",
+      "sector": "pi",
+      "exact_residual": 0
+    }
+  ],
+  "not_cosigned": "vs.py/vs.wl contain variation-of-parameters/DSolve probes, without a saved completed verification. The v/s inverse is independently proved in x34_pde.py."
+}

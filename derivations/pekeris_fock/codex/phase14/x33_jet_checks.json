@@ -1,0 +1,14 @@
+[
+  {
+    "kind": "inv",
+    "max_second_jet_error": "4.147571766e-72"
+  },
+  {
+    "kind": "log",
+    "max_second_jet_error": "8.478644841e-73"
+  },
+  {
+    "kind": "xlog",
+    "max_second_jet_error": "1.304406899e-73"
+  }
+]

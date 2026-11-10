@@ -103,6 +103,24 @@ where
  \widehat A(t;b,y)=\frac2\pi\arctan\frac{\sqrt{P(t;b,y)}}{-2yt}.
 \]
 Only the weights $1$ and $t^2$ occur in the formula.
+
+These integrands have a simple geometric form.
+Scale to $R=1$, let $\mathbf r_1,\mathbf r_2$ be the electron position vectors, $r_{12}=|\mathbf r_1-\mathbf r_2|$, and write
+$\mathcal C(\mathbf a,\lambda)=(2/\pi)\arctan(|\mathbf a|/\lambda)/|\mathbf a|$
+for the Coulomb potential $1/|\mathbf a|$ smoothed at scale $\lambda$ (its Fourier transform is that of $1/|\mathbf a|$ times $e^{-\lambda k}$).
+For the four pairs in \eqref{eq:answer}, $P$ is a squared distance between dilated positions:
+\begin{equation}\label{eq:geometric}
+\begin{aligned}
+ F_{\rm a}:&\quad P=2\,|\mathbf r_i+t^2\mathbf r_j|^2,&
+ \frac{\widehat A}{\sqrt P}&=\frac1{\sqrt2}\,\mathcal C\bigl(\mathbf r_i+t^2\mathbf r_j,\;t\,r_{12}\bigr),
+ &&(i,j)=(1,2),(2,1),\\
+ F_{\rm r}:&\quad P=|\mathbf a_j|^2,&
+ \frac{\widehat A}{\sqrt P}&=\mathcal C\bigl(\mathbf a_j,\;2t\,r_j\bigr),
+ &&\mathbf a_{1,2}=(\mathbf r_1-\mathbf r_2)\mp t^2(\mathbf r_1+\mathbf r_2),
+\end{aligned}
+\end{equation}
+in the order of \eqref{eq:answer}.
+Thus each elliptic term is an integral over the dilation $t$ of a smoothed Coulomb interaction, with weight $(c_0+c_2t^2)\log\frac{1+t}{1-t}$.
 The dilogarithmic term $\mathcal D$ is specified below.
 
 \subsection*{The dilogarithmic term}

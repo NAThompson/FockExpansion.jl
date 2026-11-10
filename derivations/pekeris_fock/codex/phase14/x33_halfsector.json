@@ -1,0 +1,170 @@
+{
+  "A1_source": {
+    "L(w+ -pi/4)": {
+      "plus_residual": "(-1/23040 - I/23040)*(149*sqrt(2)*R**8 + R**6*(116 + 116*I) + 184*sqrt(2)*I*R**4 + 105*sqrt(2))/(pi*R**4)",
+      "minus_residual": "(-1/23040 + I/23040)*(105*sqrt(2)*R**8 - 184*sqrt(2)*I*R**4 + R**2*(116 - 116*I) + 149*sqrt(2))/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "L(w+)": {
+      "plus_residual": "(1/23040 - I/23040)*(149*sqrt(2)*R**8 + R**6*(116 - 116*I) - 184*sqrt(2)*I*R**4 + 105*sqrt(2))/(pi*R**4)",
+      "minus_residual": "(1/23040 + I/23040)*(105*sqrt(2)*R**8 + 184*sqrt(2)*I*R**4 + R**2*(116 + 116*I) + 149*sqrt(2))/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "L(w+ +pi/4)": {
+      "plus_residual": "(1/23040 + I/23040)*(149*sqrt(2)*R**8 + R**6*(-116 - 116*I) + 184*sqrt(2)*I*R**4 + 105*sqrt(2))/(pi*R**4)",
+      "minus_residual": "(1/23040 - I/23040)*(105*sqrt(2)*R**8 - 184*sqrt(2)*I*R**4 + R**2*(-116 + 116*I) + 149*sqrt(2))/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "T(w+)": {
+      "plus_residual": "(1/23040 - I/23040)*(149*sqrt(2)*R**8 + R**6*(-116 + 116*I) - 184*sqrt(2)*I*R**4 + 105*sqrt(2))/(pi*R**4)",
+      "minus_residual": "(1/23040 + I/23040)*(105*sqrt(2)*R**8 + 184*sqrt(2)*I*R**4 + R**2*(-116 - 116*I) + 149*sqrt(2))/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "L(w- -pi/4)": {
+      "plus_residual": "(1/23040 + I/23040)*(149*sqrt(2)*R**8 + R**6*(-116 - 116*I) + 184*sqrt(2)*I*R**4 + 105*sqrt(2))/(pi*R**4)",
+      "minus_residual": "(1/23040 - I/23040)*(105*sqrt(2)*R**8 - 184*sqrt(2)*I*R**4 + R**2*(-116 + 116*I) + 149*sqrt(2))/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "L(w-)": {
+      "plus_residual": "(-1/23040 + I/23040)*(149*sqrt(2)*R**8 + R**6*(-116 + 116*I) - 184*sqrt(2)*I*R**4 + 105*sqrt(2))/(pi*R**4)",
+      "minus_residual": "(-1/23040 - I/23040)*(105*sqrt(2)*R**8 + 184*sqrt(2)*I*R**4 + R**2*(-116 - 116*I) + 149*sqrt(2))/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "L(w- +pi/4)": {
+      "plus_residual": "(-1/23040 - I/23040)*(149*sqrt(2)*R**8 + R**6*(116 + 116*I) + 184*sqrt(2)*I*R**4 + 105*sqrt(2))/(pi*R**4)",
+      "minus_residual": "(-1/23040 + I/23040)*(105*sqrt(2)*R**8 - 184*sqrt(2)*I*R**4 + R**2*(116 - 116*I) + 149*sqrt(2))/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "T(w-)": {
+      "plus_residual": "(-1/23040 + I/23040)*(149*sqrt(2)*R**8 + R**6*(116 - 116*I) - 184*sqrt(2)*I*R**4 + 105*sqrt(2))/(pi*R**4)",
+      "minus_residual": "(-1/23040 - I/23040)*(105*sqrt(2)*R**8 + 184*sqrt(2)*I*R**4 + R**2*(116 + 116*I) + 149*sqrt(2))/(pi*R**4)",
+      "finite_halfsector": false
+    }
+  },
+  "A2_source": {
+    "L(w+ -pi/4)": {
+      "plus_residual": "(-1/5760 + I/5760)*(18*sqrt(2)*R**8 - 65*sqrt(2)*I*R**4 + R**2*(126 - 126*I) + 59*sqrt(2))/(pi*R**4)",
+      "minus_residual": "(-1/5760 - I/5760)*(59*sqrt(2)*R**8 + R**6*(126 + 126*I) + 65*sqrt(2)*I*R**4 + 18*sqrt(2))/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "L(w+)": {
+      "plus_residual": "(-1/5760 + I/5760)*(R**8*(72 - 72*I) + 19*sqrt(2)*I*R**6 - 19*sqrt(2)*R**2 + 40 - 40*I)/(pi*R**6)",
+      "minus_residual": "(1/5760 - I/5760)*(R**8*(40 - 40*I) + 19*sqrt(2)*I*R**6 - 19*sqrt(2)*R**2 + 72 - 72*I)/(pi*R**2)",
+      "finite_halfsector": false
+    },
+    "L(w+ +pi/4)": {
+      "plus_residual": "(-1/5760 + I/5760)*(18*sqrt(2)*R**8 - 65*sqrt(2)*I*R**4 + R**2*(-126 + 126*I) + 59*sqrt(2))/(pi*R**4)",
+      "minus_residual": "(-1/5760 - I/5760)*(59*sqrt(2)*R**8 + R**6*(-126 - 126*I) + 65*sqrt(2)*I*R**4 + 18*sqrt(2))/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "T(w+)": {
+      "plus_residual": "(-1/5760 + I/5760)*(R**8*(72 - 72*I) - 19*sqrt(2)*I*R**6 + 19*sqrt(2)*R**2 + 40 - 40*I)/(pi*R**6)",
+      "minus_residual": "(1/5760 - I/5760)*(R**8*(40 - 40*I) - 19*sqrt(2)*I*R**6 + 19*sqrt(2)*R**2 + 72 - 72*I)/(pi*R**2)",
+      "finite_halfsector": false
+    },
+    "L(w- -pi/4)": {
+      "plus_residual": "(1/5760 - I/5760)*(18*sqrt(2)*R**8 - 65*sqrt(2)*I*R**4 + R**2*(-126 + 126*I) + 59*sqrt(2))/(pi*R**4)",
+      "minus_residual": "(1/5760 + I/5760)*(59*sqrt(2)*R**8 + R**6*(-126 - 126*I) + 65*sqrt(2)*I*R**4 + 18*sqrt(2))/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "L(w-)": {
+      "plus_residual": "(-1/5760 + I/5760)*(R**8*(72 - 72*I) - 19*sqrt(2)*I*R**6 + 19*sqrt(2)*R**2 + 40 - 40*I)/(pi*R**6)",
+      "minus_residual": "(1/5760 - I/5760)*(R**8*(40 - 40*I) - 19*sqrt(2)*I*R**6 + 19*sqrt(2)*R**2 + 72 - 72*I)/(pi*R**2)",
+      "finite_halfsector": false
+    },
+    "L(w- +pi/4)": {
+      "plus_residual": "(1/5760 - I/5760)*(18*sqrt(2)*R**8 - 65*sqrt(2)*I*R**4 + R**2*(126 - 126*I) + 59*sqrt(2))/(pi*R**4)",
+      "minus_residual": "(1/5760 + I/5760)*(59*sqrt(2)*R**8 + R**6*(126 + 126*I) + 65*sqrt(2)*I*R**4 + 18*sqrt(2))/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "T(w-)": {
+      "plus_residual": "(-1/5760 + I/5760)*(R**8*(72 - 72*I) + 19*sqrt(2)*I*R**6 - 19*sqrt(2)*R**2 + 40 - 40*I)/(pi*R**6)",
+      "minus_residual": "(1/5760 - I/5760)*(R**8*(40 - 40*I) + 19*sqrt(2)*I*R**6 - 19*sqrt(2)*R**2 + 72 - 72*I)/(pi*R**2)",
+      "finite_halfsector": false
+    }
+  },
+  "A3_source": {
+    "L(w+ -pi/4)": {
+      "plus_residual": "(-1/46080 + I/46080)*(R**10*(640 - 640*I) + sqrt(2)*R**8*(176 - 585*I) + R**6*(1260 - 1260*I) + sqrt(2)*R**4*(630 - 384*I) + R**2*(1152 - 1152*I) + sqrt(2)*(624 - 135*I))/(pi*R**4)",
+      "minus_residual": "(1/46080 - I/46080)*(sqrt(2)*R**10*(135 - 624*I) + R**8*(1152 - 1152*I) + sqrt(2)*R**6*(384 - 630*I) + R**4*(1260 - 1260*I) + sqrt(2)*R**2*(585 - 176*I) + 640 - 640*I)/(pi*R**6)",
+      "finite_halfsector": false
+    },
+    "L(w+)": {
+      "plus_residual": "(-1/46080 + I/46080)*(521*sqrt(2)*R**8 + R**6*(1260 - 1260*I) - 534*sqrt(2)*I*R**4 + 39*sqrt(2))/(pi*R**4)",
+      "minus_residual": "(-1/46080 - I/46080)*(39*sqrt(2)*R**8 + 534*sqrt(2)*I*R**4 + R**2*(1260 + 1260*I) + 521*sqrt(2))/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "L(w+ +pi/4)": {
+      "plus_residual": "(1/46080 - I/46080)*(R**10*(640 - 640*I) + sqrt(2)*R**8*(-176 - 585*I) + R**6*(-1260 + 1260*I) + sqrt(2)*R**4*(630 + 384*I) + R**2*(1152 - 1152*I) + sqrt(2)*(-624 - 135*I))/(pi*R**4)",
+      "minus_residual": "(-1/46080 - I/46080)*(sqrt(2)*R**10*(624 - 135*I) + R**8*(-1152 - 1152*I) + sqrt(2)*R**6*(-630 + 384*I) + R**4*(1260 + 1260*I) + sqrt(2)*R**2*(176 - 585*I) - 640 - 640*I)/(pi*R**6)",
+      "finite_halfsector": false
+    },
+    "T(w+)": {
+      "plus_residual": "(-1/46080 + I/46080)*(649*sqrt(2)*R**8 + R**6*(-1260 + 1260*I) - 726*sqrt(2)*I*R**4 + 231*sqrt(2))/(pi*R**4)",
+      "minus_residual": "(-1/46080 - I/46080)*(231*sqrt(2)*R**8 + 726*sqrt(2)*I*R**4 + R**2*(-1260 - 1260*I) + 649*sqrt(2))/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "L(w- -pi/4)": {
+      "plus_residual": "(-1/46080 + I/46080)*(R**10*(640 - 640*I) + sqrt(2)*R**8*(-176 + 585*I) + R**6*(1260 - 1260*I) + sqrt(2)*R**4*(-630 + 384*I) + R**2*(1152 - 1152*I) + sqrt(2)*(-624 + 135*I))/(pi*R**4)",
+      "minus_residual": "(-1/46080 + I/46080)*(sqrt(2)*R**10*(135 - 624*I) + R**8*(-1152 + 1152*I) + sqrt(2)*R**6*(384 - 630*I) + R**4*(-1260 + 1260*I) + sqrt(2)*R**2*(585 - 176*I) - 640 + 640*I)/(pi*R**6)",
+      "finite_halfsector": false
+    },
+    "L(w-)": {
+      "plus_residual": "(1/46080 - I/46080)*(521*sqrt(2)*R**8 + R**6*(-1260 + 1260*I) - 534*sqrt(2)*I*R**4 + 39*sqrt(2))/(pi*R**4)",
+      "minus_residual": "(1/46080 + I/46080)*(39*sqrt(2)*R**8 + 534*sqrt(2)*I*R**4 + R**2*(-1260 - 1260*I) + 521*sqrt(2))/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "L(w- +pi/4)": {
+      "plus_residual": "(1/46080 - I/46080)*(R**10*(640 - 640*I) + sqrt(2)*R**8*(176 + 585*I) + R**6*(-1260 + 1260*I) + sqrt(2)*R**4*(-630 - 384*I) + R**2*(1152 - 1152*I) + sqrt(2)*(624 + 135*I))/(pi*R**4)",
+      "minus_residual": "(1/46080 + I/46080)*(sqrt(2)*R**10*(624 - 135*I) + R**8*(1152 + 1152*I) + sqrt(2)*R**6*(-630 + 384*I) + R**4*(-1260 - 1260*I) + sqrt(2)*R**2*(176 - 585*I) + 640 + 640*I)/(pi*R**6)",
+      "finite_halfsector": false
+    },
+    "T(w-)": {
+      "plus_residual": "(1/46080 - I/46080)*(649*sqrt(2)*R**8 + R**6*(1260 - 1260*I) - 726*sqrt(2)*I*R**4 + 231*sqrt(2))/(pi*R**4)",
+      "minus_residual": "(1/46080 + I/46080)*(231*sqrt(2)*R**8 + 726*sqrt(2)*I*R**4 + R**2*(1260 + 1260*I) + 649*sqrt(2))/(pi*R**4)",
+      "finite_halfsector": false
+    }
+  },
+  "A4_source": {
+    "L(w+ -pi/4)": {
+      "plus_residual": "(1/23040 - I/23040)*(sqrt(2)*R**10*(405 - 192*I) + R**8*(-144 + 144*I) + sqrt(2)*R**6*(896 - 360*I) + sqrt(2)*R**2*(225 - 832*I) - 80 + 80*I)/(pi*R**6)",
+      "minus_residual": "(1/23040 - I/23040)*(R**10*(80 - 80*I) + sqrt(2)*R**8*(-832 + 225*I) + sqrt(2)*R**4*(-360 + 896*I) + R**2*(144 - 144*I) + sqrt(2)*(-192 + 405*I))/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "L(w+)": {
+      "plus_residual": "(1/23040 - I/23040)*(405*sqrt(2)*R**10 + R**8*(666 - 666*I) - 360*sqrt(2)*I*R**6 + 225*sqrt(2)*R**2 + 370 - 370*I)/(pi*R**6)",
+      "minus_residual": "(-1/23040 + I/23040)*(R**10*(370 - 370*I) - 225*sqrt(2)*I*R**8 + 360*sqrt(2)*R**4 + R**2*(666 - 666*I) - 405*sqrt(2)*I)/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "L(w+ +pi/4)": {
+      "plus_residual": "(1/23040 + I/23040)*(sqrt(2)*R**10*(192 - 405*I) + R**8*(144 + 144*I) + sqrt(2)*R**6*(-360 + 896*I) + sqrt(2)*R**2*(832 - 225*I) + 80 + 80*I)/(pi*R**6)",
+      "minus_residual": "(1/23040 - I/23040)*(R**10*(80 - 80*I) + sqrt(2)*R**8*(832 + 225*I) + sqrt(2)*R**4*(-360 - 896*I) + R**2*(144 - 144*I) + sqrt(2)*(192 + 405*I))/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "T(w+)": {
+      "plus_residual": "(-1/23040 + I/23040)*(405*sqrt(2)*R**10 + R**8*(-954 + 954*I) - 360*sqrt(2)*I*R**6 + 225*sqrt(2)*R**2 - 530 + 530*I)/(pi*R**6)",
+      "minus_residual": "(-1/23040 + I/23040)*(R**10*(530 - 530*I) + 225*sqrt(2)*I*R**8 - 360*sqrt(2)*R**4 + R**2*(954 - 954*I) + 405*sqrt(2)*I)/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "L(w- -pi/4)": {
+      "plus_residual": "(-1/23040 + I/23040)*(sqrt(2)*R**10*(405 - 192*I) + R**8*(144 - 144*I) + sqrt(2)*R**6*(896 - 360*I) + sqrt(2)*R**2*(225 - 832*I) + 80 - 80*I)/(pi*R**6)",
+      "minus_residual": "(1/23040 - I/23040)*(R**10*(80 - 80*I) + sqrt(2)*R**8*(832 - 225*I) + sqrt(2)*R**4*(360 - 896*I) + R**2*(144 - 144*I) + sqrt(2)*(192 - 405*I))/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "L(w-)": {
+      "plus_residual": "(-1/23040 + I/23040)*(405*sqrt(2)*R**10 + R**8*(-666 + 666*I) - 360*sqrt(2)*I*R**6 + 225*sqrt(2)*R**2 - 370 + 370*I)/(pi*R**6)",
+      "minus_residual": "(-1/23040 + I/23040)*(R**10*(370 - 370*I) + 225*sqrt(2)*I*R**8 - 360*sqrt(2)*R**4 + R**2*(666 - 666*I) + 405*sqrt(2)*I)/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "L(w- +pi/4)": {
+      "plus_residual": "(-1/23040 - I/23040)*(sqrt(2)*R**10*(192 - 405*I) + R**8*(-144 - 144*I) + sqrt(2)*R**6*(-360 + 896*I) + sqrt(2)*R**2*(832 - 225*I) - 80 - 80*I)/(pi*R**6)",
+      "minus_residual": "(1/23040 - I/23040)*(R**10*(80 - 80*I) + sqrt(2)*R**8*(-832 - 225*I) + sqrt(2)*R**4*(360 + 896*I) + R**2*(144 - 144*I) + sqrt(2)*(-192 - 405*I))/(pi*R**4)",
+      "finite_halfsector": false
+    },
+    "T(w-)": {
+      "plus_residual": "(1/23040 - I/23040)*(405*sqrt(2)*R**10 + R**8*(954 - 954*I) - 360*sqrt(2)*I*R**6 + 225*sqrt(2)*R**2 + 530 - 530*I)/(pi*R**6)",
+      "minus_residual": "(-1/23040 + I/23040)*(R**10*(530 - 530*I) - 225*sqrt(2)*I*R**8 + 360*sqrt(2)*R**4 + R**2*(954 - 954*I) - 405*sqrt(2)*I)/(pi*R**4)",
+      "finite_halfsector": false
+    }
+  }
+}

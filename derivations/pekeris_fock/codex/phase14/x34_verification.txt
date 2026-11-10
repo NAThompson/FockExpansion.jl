@@ -1,0 +1,8 @@
+x34_constants exit 0
+x34_moments exit 0
+x34_pde exit 0
+x34_check exit 0
+x34_compare exit 0
+report table: 12/12 exact matches
+independence freeze: 9/9 hashes unchanged
+PASS final verification; complete A1..A4 integral requirement remains OPEN.

@@ -1,0 +1,130 @@
+{
+  "measure": "du dv=4(sin(4r)+sin(4z)) dr dz; r,z in (0,pi/4)",
+  "area": "pi",
+  "norms": [
+    "pi",
+    "pi/8"
+  ],
+  "W_certificates": [
+    {
+      "F": {
+        "-6": "I/2",
+        "6": "-I/2",
+        "-4": "-pi/4",
+        "4": "-pi/4",
+        "-2": "-I/6",
+        "2": "I/6"
+      },
+      "primitive": "-(z - 1)*(z + 1)*(z - I)*(z + I)*(z**2 - I)*(z**2 + I)*(4*z**4 - 3*I*pi*z**2 - 4)/(96*z**6)",
+      "R0": "-I*(z**2 - I)*(z**2 + I)*(4*z**4 - 3*I*pi*z**2 - 4)/(3*z**4)",
+      "R1": "pi*(z - 1)*(z + 1)*(z**2 - I)*(z**2 + I)*(4*z**4 - 3*I*pi*z**2 - 4)/(24*z**5)",
+      "linear": "7*pi/36",
+      "moment": "pi*(-11 + 15*pi)/180"
+    },
+    {
+      "F": {
+        "6": "-I/4",
+        "-4": "-pi/8",
+        "4": "-pi/8",
+        "-2": "-I/12",
+        "-6": "I/4",
+        "2": "I/12"
+      },
+      "primitive": "-(z - 1)*(z + 1)*(z - I)*(z + I)*(z**2 - I)*(z**2 + I)*(4*z**4 - 3*I*pi*z**2 - 4)/(192*z**6)",
+      "R0": "-I*(z**2 - I)*(z**2 + I)*(4*z**4 - 3*I*pi*z**2 - 4)/(6*z**4)",
+      "R1": "pi*(z - 1)*(z + 1)*(z**2 - I)*(z**2 + I)*(4*z**4 - 3*I*pi*z**2 - 4)/(48*z**5)",
+      "linear": "7*pi/72",
+      "moment": "pi*(-11 + 15*pi)/360"
+    }
+  ],
+  "L_moments": [
+    [
+      "pi/12 + 4/9 + 2*Catalan",
+      "1/18 - pi/80"
+    ],
+    [
+      "1/18 - pi/80",
+      "7*pi/960 + 5/72 + Catalan/4"
+    ]
+  ],
+  "F_constants": [
+    {
+      "k": 1,
+      "raw_moments": [
+        "pi/288 + 5/432",
+        "-Catalan/24 + pi/128 + 23/864"
+      ],
+      "a": "(-10 - 3*pi)/(864*pi)",
+      "b": "(-92 - 27*pi + 144*Catalan)/(432*pi)",
+      "expected_identity": [
+        true,
+        true
+      ]
+    },
+    {
+      "k": 2,
+      "raw_moments": [
+        "11/216 + 5*pi/288",
+        "-7*Catalan/120 + 41/1080 + 39*pi/3200"
+      ],
+      "a": "(-15*pi - 44)/(864*pi)",
+      "b": "(-1053*pi - 3280 + 5040*Catalan)/(10800*pi)",
+      "expected_identity": [
+        true,
+        true
+      ]
+    },
+    {
+      "k": 3,
+      "raw_moments": [
+        "-2*Catalan/9 + 17*pi/432 + 29/216",
+        "-Catalan/36 + 13*pi/1728 + 11/432"
+      ],
+      "a": "(-58 - 17*pi + 96*Catalan)/(432*pi)",
+      "b": "(-44 - 13*pi + 48*Catalan)/(216*pi)",
+      "expected_identity": [
+        true,
+        true
+      ]
+    },
+    {
+      "k": 4,
+      "raw_moments": [
+        "-2*Catalan/15 + 91*pi/3600 + 1/10",
+        "-Catalan/60 - 67*pi/14400 - 1/120"
+      ],
+      "a": "(-360 - 91*pi + 480*Catalan)/(3600*pi)",
+      "b": "(120 + 67*pi + 240*Catalan)/(1800*pi)",
+      "expected_identity": [
+        true,
+        true
+      ]
+    },
+    {
+      "k": 5,
+      "raw_moments": [
+        "37/10800 + pi/720",
+        "37/21600 + pi/1440"
+      ],
+      "a": "(-15*pi - 37)/(10800*pi)",
+      "b": "(-15*pi - 37)/(2700*pi)",
+      "expected_identity": [
+        true,
+        true
+      ]
+    },
+    {
+      "k": 6,
+      "raw_moments": [
+        "-Catalan/3 + 11/54 + pi/12",
+        "-Catalan/6 + 11/108 + pi/24"
+      ],
+      "a": "(-9*pi - 22 + 36*Catalan)/(108*pi)",
+      "b": "(-9*pi - 22 + 36*Catalan)/(27*pi)",
+      "expected_identity": [
+        true,
+        true
+      ]
+    }
+  ]
+}

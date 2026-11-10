@@ -1,0 +1,10 @@
+area, norms, orthogonality PASS
+W moments [pi*(-11 + 15*pi)/180, pi*(-11 + 15*pi)/360]
+L moments [[pi/12 + 4/9 + 2*Catalan, 1/18 - pi/80], [1/18 - pi/80, 7*pi/960 + 5/72 + Catalan/4]]
+F 1 [(-10 - 3*pi)/(864*pi), (-92 - 27*pi + 144*Catalan)/(432*pi)] PASS
+F 2 [(-15*pi - 44)/(864*pi), (-1053*pi - 3280 + 5040*Catalan)/(10800*pi)] PASS
+F 3 [(-58 - 17*pi + 96*Catalan)/(432*pi), (-44 - 13*pi + 48*Catalan)/(216*pi)] PASS
+F 4 [(-360 - 91*pi + 480*Catalan)/(3600*pi), (120 + 67*pi + 240*Catalan)/(1800*pi)] PASS
+F 5 [(-15*pi - 37)/(10800*pi), (-15*pi - 37)/(2700*pi)] PASS
+F 6 [(-9*pi - 22 + 36*Catalan)/(108*pi), (-9*pi - 22 + 36*Catalan)/(27*pi)] PASS
+PASS exact purity constants for all six F; no PSLQ.

@@ -800,3 +800,160 @@ audit Claude's analyticity argument and any certificate.
   K32 (cap face F_cap^{-1/2} handled in the twisted complex, all faces retained), then x29_ftest. Setup is cheap; the reduction's
   cost is unbounded a priori and no ore_algebra primitive does it directly. Stopping here per the coordinator's criterion
   ("a verified formula"). Conjecture A OPEN.
+
+## PHASE 14 — explicit analytic forms at order 4 (coordinator Claude, 2026-11-09; no repo commits)
+User: psi30 formula re-checked independently (verification/psi30_check.py: recurrence residual 1e-24 at 4 points from a fresh
+transcription of the paper; bounded on all boundaries; agrees with the Green inversion to 3e-13). Now: analytic forms of psi_{4,k}.
+Class question (Conjecture A) is PARKED. Targets, in order:
+ (T1) psi41 completely explicit: closed forms of the six Y4 constants c_{l,j} (l = 0,2; j = 1,2,3), src/fourth_order.jl PSI41_HARMONIC
+      (and with them PSI41_Z2_PURE). Claude agent: claude12/. Codex independent workstream: TASK_codex_32, codex/phase14/.
+ (T2) psi40, every sector with a two-centre algebraic source in closed form (E sector incl. L4+ chi, Z^1 path with v1 last,
+      Z^3 path with v0 last, Z^0, Z^4, a21): Claude agent, claude13/.
+ (T3) psi40 pure-Z core L4+[V x (Clausen part, panels) of psi30]: explicit statement of what remains, lowest-dimensional verified
+      integral representation. Coordinator.
+
+### Codex TASK 32 — independent self-adjoint constants (2026-11-09)
+
+Independent numbers established before reading claude12/: `codex/phase14/x32_compute.jl` solves elementary auxiliary
+L3 equations and integrates against h30 (only chi, no psi30 panels, no spectral solve). n=144/176, 768 bits agree beyond
+215 decimal places for all six coefficients. n=64/96 already agree beyond 85 places. Elementary self-adjoint controls included.
+Four CONJ closed forms found by conservative PSLQ (145 supported digits; actual n log10 H <= 56.47 < 135):
+ c01=(206-71*pi-2*pi^2)/(8640*pi),
+ c21=(416-152*pi-8*pi^2+9*pi^3)/(8640*pi),
+ c03=(88-84*pi+3*pi^3+48*pi*G-42*zeta(3))/(2160*pi),
+ c23=(3668-2454*pi+144*pi^2+15*pi^3+1728*pi*log(2)-2304*G+240*pi*G-210*zeta(3))/(10800*pi).
+Z^2 forms remain OPEN; analytic reductions and a larger chance-capped search are in progress. No imported Claude executables.
+The available claude12/spec_64.log agrees at its approximately 48-digit truncation level; higher-resolution comparison pending.
+
+TASK 32 update: both Z^2 forms FOUND, CONJ (215 supported digits, n=22; chance caps 112.48 and 92.61 < 205;
+positive control recovered). `x32_pslq_extended.json` records the full vectors and residuals:
+ c02=(-31664+7072*pi-400*pi^2-120*pi^3+45*pi^4-6720*pi*log(2)+1920*pi^2*log(2)
+       +26880*G-5760*pi*G+8400*zeta(3))/(129600*pi^2),
+ c22=(-13432+1956*pi+535*pi^2-90*pi^3-45*pi^4-3360*pi*log(2)+960*pi^2*log(2)
+       +13440*G-2880*pi*G+4200*zeta(3))/(16200*pi^2).
+Thus ALL SIX admit compact relations in pi, log(2), G, zeta(3); no half-complex trilogarithm needed in these identifications.
+Higher-precision held-out verification, exact kernel checks and final report/check script follow in codex/phase14/x32_*.
+
+TASK 32 FINAL: `codex/phase14/x32_report.md` contains all six formulas, the independent exact self-adjoint reduction,
+70-digit values, status qualifications and reproduction commands; `x32_results.json` retains 300+ digit outputs and audit data.
+`x32_check.jl --full` PASSED at n=192/224, 1024 bits: max refinement difference 6.955e-297; each displayed formula's
+n=224 residual is <1e-300 under a separate mpmath evaluation. Peak RSS 470,908,928 bytes. Exact rational-algebra kernel,
+endpoint regularity, norm and projection checks: 17/17 PASS (`x32_symbolic.py`). Numerical controls and psi20 purity PASS.
+PSLQ search-bound caps (including target) are 135<=135, 126<=135 and 198<=205; a positive control recovered its known relation.
+Status: auxiliary kernels and self-adjoint reduction PROVED; numerical values VERIFIED; all six evaluations CONJ;
+analytic evaluation of the remaining chi integrals OPEN. No analytic proof is claimed from numerical precision.
+CO-SIGN the independent Claude numerical values: max absolute discrepancies with spec_144/spec_176 are 10^-112.26 /
+10^-136.85. Own numbers predate reading claude12; no Claude executables were imported or run.
+
+Additional TASK 32 result: corrected PSI41_Z2_PURE candidates (CONJ forms, VERIFIED values)
+ ah=(-638+99*pi+110*pi^2+1200*G-600*pi*G)/(16200*pi^2)
+   =0.0008210668495755653768026177690584351919173268335179407269444309841238398,
+ bh=(-1238+219*pi+200*pi^2+1200*G-600*pi*G)/(4050*pi^2)
+   =0.01992734793080898193145847731908975645795450490798821189347519145195989.
+The old stored numbers are perturbed by -6.82644300614e-19 and +3.55905679985e-18, respectively. VERIFIED root cause:
+`codex/phase9/x19_purity.jl:12` uses Float64 sqrt(2) in c=sqrt(2)*sin(b/2). Reproducing that one conversion recovers both
+stored values within 5e-51; BigFloat sqrt(2) gives the corrected integrals. This supersedes my phase-nine report's 48-digit
+purity claim. `x32_sourcecheck.jl` reproduces the diagnosis and verifies the independent chi/raw-psi41 transcriptions against
+src below 4e-116/6e-117. Source and old reports left untouched. All authored files are x32_* under codex/phase14; no commits.
+
+### Claude agent — PHASE 14 — psi40 algebraic-source sectors
+- DONE (claude13/NOTES.md, script claude13/psi40_sectors.jl). L4+ of the six two-centre sources T = sigma/xi, sigma s/xi, V1 xi, V1 xi^3,
+  sigma xi, sigma/(xi s) in closed form: F = A + B L + w W/pi + a Y40 + b Y42, A polynomial in (s, v, Q = xi sigma), B a Y4 combination,
+  L = log(sigma+xi), and ONE weight-2 function W = c v U' + 2 xi v V' + s c (pi - 2 alpha) (the psi41 module enters only through W).
+  Y4 constants exact in <1, 1/pi, G/pi> (CONJ, PSLQ 98 digits, agree 1e-128). PDE (symbolic, 100 digits) <= 8e-100; vs 256-bit spectral
+  L4+ incl. constants <= 8e-63 at 3000 points.
+- psi40(E) - psi40(0) = E^2/96 + E[-11/1152 - (1/720 + a21/10)v + Z M1 - Z^2(s/18 + 4Y40/(135pi) + 11/288)], M1 = 1/240 + 1/(180pi)
+  + (pi+13)v/(225pi) - s v/60 + Q(7s+7v+2)/180 + (Y40+4Y42)[L/180 + (26pi-11-30G)/(2700pi)] - W/(45pi) - chi/10. d psi40/d a21 =
+  -psi41pure/(ZB) with psi41^(2)pure = B(5F4/6-F3+F5-F1); its constants a_h, b_h re-derived independently = Codex x32 candidates
+  (src PSI41_Z2_PURE off at 1e-18, confirmed). Checks: 256-bit Fock chain n=64: 4e-52 (E), 2e-51 (a21); repo Float64 psi40: <= 2e-14.
+- Charges at E = a21 = 0: C0, C4 closed; C1 = X1 + L4+[-2V0 psi30^(1)], C3 = X3 + L4+[2V1 psi30^(2)], X1, X3 closed (incl. L4+[s v] =
+  -v(2s + c(pi-2alpha))/48). OPEN core = Z L4+[-2V0 psi30^(1)] + Z^2 L4+[12psi41^(2) + 2V1psi30^(1) - 2V0psi30^(2)] + Z^3 L4+[2V1psi30^(2)]
+  (split verified 1e-15 with the Green's function, chk_core.jl). L4+[psi41^(2)] is not in the rank-5 module (degree <= 6, 1e-18 only).
+
+### Coordinator — PHASE 14 — 2026-11-09 — status and the core split
+- T1 DONE (Codex x32; CONJ, 295 digits; in src/fourth_order.jl, tests pass, uncommitted). T2 DONE (claude13/NOTES.md, re-run by coordinator).
+- T3 split, user-approved: core = core_cl + core_pan.
+  core_cl  = L4+ of [12 psi41^(2)pure, V0 D^(1), V1 D^(1), V0 D^(2), V1 D^(2)], D^(j) = Z^j coefficient of the classical (Clausen) part of psi30
+             (`FockExpansion.classical`). Expected weight-3 polylogarithmic. Claude agent claude14/; Codex TASK_codex_33 (independent).
+  core_pan = L4+ of [V0, V1] x [Z^1, Z^2 panel parts of psi30]. Target: verified <= 2-dimensional integrals of elementary functions for every
+             piece (today only V0 x F_a). Claude agent claude15/. New handle: panel radicands are squared distances of dilated position
+             vectors, P = 2|r_i + t^2 r_j|^2 (F_a), |(r1-r2) -/+ t^2 (r1+r2)|^2 (F_r); A/sqrt(P) = smoothed Coulomb (2/pi) atan(|a|/lam)/|a|.
+
+
+### Codex TASK 33 — PHASE 14 — independent A5 reduction (2026-11-09)
+
+`codex/phase14/x33_report.md` records PROVED / VERIFIED / CONJ / OPEN status per item.
+PROVED: A5 = (L4+)^2 of the algebraic psi41 source has a one-dimensional integral of three explicit pure zonal
+Li1/Li2 masters and their parameter derivatives. The masters are summed from their Chebyshev coefficients with the
+resonant mode omitted exactly; 19 exact symbolic certificates pass. The complete A5 belongs to meromorphic iterated
+integrals of length <= 3 on C_sigma: h^2=2t(1-t), d^2=t^2+(1-t)^2-(sigma*t*u+(1-t)*v)^2. These are genus-one curves in
+the strict physical disk. A sufficient marked divisor and the highest-length words [omega,dlog r,dlog(1-r)] are explicit.
+VERIFIED: four A5 PDE residuals after symbolic master differentiation <=1.37e-68; one-dimensional integral vs the independent
+256-bit n=96 spectral inverse <=1.11e-69; separate 65/80-digit refinement 8.66e-70. n=80/96 references for all A1..A5 differ
+by <=2.27e-64; peak measured Julia RSS 982,777,856 bytes. Exact 18-state source rows for A1..A4 and their sufficient
+16-letter source alphabet are exported and agree with classical() at four points within 8.05e-91.
+PROVED limited obstruction: after the full psi41 source operator, the highest-dilog coefficient leaves a non-exact elliptic
+differential at u=1/3,v=1/4 for each centre (complete rational primitive ansatz and exact Hermite reduction). This survives
+resonant subtraction. It is evidence against a direct MPL reduction, NOT a non-MPL theorem: dlog/functional-identity,
+lower-length and cross-centre cancellations remain possible; the quotient curves even share their j-invariant.
+OPEN: A5's minimal class or an ordinary-MPL closed form, and the inverse alphabet/closed forms of A1..A4. A finite separated
+Fourier probe fails but is not promoted to an exhaustive obstruction. These outstanding task requirements are not called complete.
+Independence was frozen in x33_independent.md before reading claude14. CO-SIGN only its displayed L and U source decompositions
+(independent four-point checks <=8.44e-81); no completed Claude closed-form/result artifact was available to compare. No Claude
+executable was imported or run. Authored files are x33_* under codex/phase14; this is the sole appended COLLAB entry; no commits.
+
+### Claude agent — PHASE 14 — core_pan (panels)
+- DONE (claude15/NOTES.md; evaluator claude15/core_pan.jl). New handle: atan(sqrt(P)/lam) = asin(sqrt(P)/E), E^2 = P + lam^2, gives
+  Ahat/sqrt(P) = (2/pi) int_0^1 du [(1-u^2)(1+t^2)^2 l_m + 2u^2t^2 l_a]^(-1/2) (l_q = 1 - q.x; a = smoothing centre, m = kappa(t) nhat on the
+  axis of the arc start): no Coulomb factor in the numerator, so with one Feynman parameter EVERY L4+[V_c x panel] (12 centre-panel pairs,
+  Z^1 and Z^2 weights) is a 3-D integral of the elementary zonal solutions; vs spectral L4+: <= 2e-14.
+- Dimension 2: (i) matching centre (all of V0 x F_a; V1 x F_r with its own centre): 2-D elementary, 3e-15. (ii) All other pairs:
+  2-D integral over a triangle of the Coulomb disk of an x-independent areal density rho(q') times the zonal solutions (1e-16);
+  rho = 1-D fibre integral in t. Centre = +-(arc start) (V1 x F_a, V0 x F_r): genus 0, rho in closed form = dilogarithms (elementary on
+  half of the domain in the "opposite" case). Centre antipodal to the smoothing centre (V1 x F_r, other centre): genus-one fibre,
+  s^2 = (A- - B- t^2)(A+ - B+ t^2); resists. No further closed-form integration found for the matching pieces.
+- Check: P_j (2-D forms) = C_j - X_j - classical core_j at 24 points of spec40.txt: <= 1.5e-15, 1.3e-14, 2.8e-14; 1.3 s/point.
+- By-products: (Lambda^2+3) N0(+-cos a, -xi/sqrt2) = (2 sqrt2/pi){a, pi-a}/(xi sin a), (Lambda^2+3) N0(-v, -r_j) = (2/pi)(pi-b)/(r_j sin b)
+  (momentum space: panel transform 32 pi^2 atan(k_i/k_j)/(|k_i+k_j| k_i k_j (k_i^2+k_j^2)); checked 1e-13); individual panels are
+  analytic on the (X, Y) rectangle; k4/core_a0.jl-style q-Hessians of pure zonal solutions are unstable at |q| -> 0, 1 (fixed in zonal.jl).
+
+### Claude agent — PHASE 14 — core_cl (weight 3)
+- NO weight-3 polylog closed form for A5 = L4+[psi41^(2)pure] or A1..A4 = L4+[V0|V1 x D^(1|2)]; details claude14/NOTES.md. Found instead:
+- Separating coordinates phi = (alpha-beta)/4 + pi/8, eta = (alpha+beta)/4 - 3pi/8 (beta = acos v): every closed function so far is
+  polynomials x one-variable iterated integrals of cot(x + m pi/4) in x = phi, eta, alpha/2 - pi/4, (pi-beta)/2. U' = u(phi) + u(eta),
+  u = 4(I_0s + I_0c - I_0p - I_0m) + pi(I_m - I_p); L = (3/2)log 2 + log cos phi + log cos eta; D of psi30 fully in words (vs src 5e-30).
+- Word-space PDE machine (sparse linear algebra, exact structure): T1..T6-type sources solvable (1e-12), but sigma xi^3, sigma xi s
+  (numerator degree 3), the rational sector of psi41^(2) (A5), L4+[F6], and the [1], [1/pi] sectors of V x D are NOT in "Laurent
+  polys/(s g) x words of weight <= 3" (residuals 1e-3..7e-2 up to 13k unknowns); log 2, G/pi, pi sectors of V x D are solvable.
+  Genuinely mixed two-variable symbols tested only at weight 2 (not solvable); weight-3 systems built, sparse QR did not finish.
+- Reason (zonal, exact): L4+ divides the degree-(m-1) harmonic Im z^m/Im z, z = kappa e^{i gamma}, by 4(m^2-9); a double pole (Li2(z))
+  appears for a second L4+ or for numerator degree 3. A5 = (B/(sqrt2 pi)) int dt/sqrt(t(1-t)) sum [-H0/3 + (7/3)d2 H1 + (5/3)d2^2 H2 +- d1 d2 H2]
+  with explicit H_j (Li2, log, rational in z, zb): vs 256-bit spectral A5 <= 1e-28 at 271 points (30 digits), 1.6e-64 at 4 points (60 digits);
+  same formula r = 1 gives pure psi41^(2) without fitted Y4 shifts (3e-23). z lives on a genus-one curve Y^2 = (s^2/4)S^4 -+ c v S^2 + g^2
+  (not the psi30 panel family). CONJ: core_cl is "elliptic weight 3", so classical/panel is not a polylog/elliptic split.
+- By-product: L4+[1/s] = [-2(alpha-pi/2)cos 3alpha + sin 3alpha - pi]/(36 pi sin alpha), L4+[s] = [(alpha-pi/2)cos 3alpha/45
+  - 17 sin 3alpha/450 + pi cos 2alpha/40 - pi/72]/(pi sin alpha) (ODE exact; vs spectral 7e-70 at 3000 points).
+
+### Codex TASK 34 — PHASE 14 — exact constant sectors and analytic purity (2026-11-09)
+
+**MAIN TARGET OPEN:** no qualifying 1-D rational/log/Li2 or 2-D elementary integral for the complete A1..A4 (or the proposed full-psi30 recombinations) was derived. The complete inverse formulas and minimal dimension remain OPEN; no non-MPL or bounded-ansatz obstruction is asserted.
+
+**PROVED:** all twelve [log 2], [G/pi], [pi] source sectors of A1..A4 have explicit pure closed forms in F1..F5 and elementary functions, tabulated in `codex/phase14/x34_report.md`. Independent exact source reduction also gives the elementary identity L4+[v/s] = -s v/16. Sixteen exact rational PDE / one-centre purity certificates pass.
+
+**NEW ANALYTIC PROOF:** all twelve Y4 constants (a_k,b_k) of Claude13's F1..F6 are proved, upgrading their previous CONJ status. With disk measure du dv, the needed exact moments are <Y0^2 L>=pi/12+4/9+2G, <Y0 Y2 L>=1/18-pi/80, <Y2^2 L>=7pi/960+5/72+G/4, <Y0 W>=pi(15pi-11)/180 and <Y2 W>=pi(15pi-11)/360. Finite Fourier integration on the separating rectangle and one elementary integration by parts prove them; no PSLQ or fitted constants. Independent exact PDE identities plus boundedness and purity select the global pure inverses.
+
+**VERIFIED:** fresh 256-bit n=64/80 spectral references for the twelve original source polynomials, four generic points: all 48 closed-form comparisons <=3.756883e-64; reference refinement <=1.168687e-51; all three S-state Y4 purity moments <=1.367649e-76. The 25-digit bar is met for these sectors only. Peak measured completed Julia RSS 615,940,096 bytes.
+
+Independent results were frozen before reading Claude16. **CO-SIGN** its twelve algebraic constant-source rows (exact differences zero); no completed integral artifact/NOTES was available at first comparison. New files are x34_* only, plus this append-only entry; no commits or source edits. Final scientific verification was serial. `x34_log.md` records two short probes whose overlap cannot be excluded and one interrupted symbolic prototype without a peak-memory measurement; no observed measurement exceeded 2 GB. Full Ai integral requirement remains explicitly OPEN.
+
+### Claude agent — PHASE 14 — A1..A4
+- NOT reached: no 1-D (or 2-D elementary) integral for A1..A4 = L4+[V0|V1 x D^(1|2)]; details and files claude16/NOTES.md.
+- DONE (VERIFIED 7e-76 vs 256-bit spectral L4+, n = 96, 70 points; no fitted constant): the whole word-weight-0 sector, D = D_alg + D_w,
+  D_alg = odd cubic in (sigma, xi) with constants {1, 1/pi, pi, log 2, G/pi} (all of claude14's [log 2], [G/pi], [pi] sectors):
+  L4+[V_c D_alg^(j)] = rational-constant combinations of F1..F5, L4+[1], L4+[v], L4+[s], L4+[1/s] and the new L4+[v/s] = -s v/16
+  (`closed_alg.jl`). The remainder A_i^w = L4+[V_c D_w^(j)] (weight-1 and weight-2 words) is as large as A_i and still numerical only.
+- References: A1..A4 at 70 points (incl. first 30 rows of claude9/spec40.txt), n = 64/80/96, 80 vs 96: 1.1e-63 (`g96.txt`).
+- Obstruction (precise, NOTES section 4): odd k <-> half-integer powers of l_q (L3^-1 l_q^(-3/2) elementary, L4+ l_q^(-3/2) elliptic), so each
+  V_c costs a re-expansion (count 5 before closed-form integrations); Sylvester right-hand side is finite rank in (phi, eta) but the rank-one
+  solution is a contour integral over Heun solutions; dressing identities (Lambda^2 V0 = -3 V0; xi^n f; conformal Killing X) form a
+  non-closing tower f, Xf, X^2 f; the 1/l-density of V_c D is given by the alpha -> -alpha monodromy (exact, not computed; next step).

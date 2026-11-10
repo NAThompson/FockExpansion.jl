@@ -1,0 +1,6 @@
+{'rho': '0.51', 'c': '0.23', 'kind': 'inv', 'series_error': '1.1265986e-92', 'pde_error': '2.9147742e-91'}
+{'rho': '0.51', 'c': '0.23', 'kind': 'log', 'series_error': '1.9775401e-93', 'pde_error': '5.7528439e-92'}
+{'rho': '0.51', 'c': '0.23', 'kind': 'xlog', 'series_error': '1.7977637e-94', 'pde_error': '9.5880732e-93'}
+{'rho': '0.88', 'c': '-0.37', 'kind': 'inv', 'series_error': '7.1910549e-94', 'pde_error': '2.6846605e-92'}
+{'rho': '0.88', 'c': '-0.37', 'kind': 'log', 'series_error': '2.3970183e-94', 'pde_error': '0.0'}
+{'rho': '0.88', 'c': '-0.37', 'kind': 'xlog', 'series_error': '2.3970183e-94', 'pde_error': '0.0'}

@@ -1,0 +1,4 @@
+PASS: 19 exact certificates; four full PDE/spectral checks; 65/80-digit refinement; 24 source-row comparisons.
+PASS: COLLAB original prefix and sole appended entry hashes match.
+PASS: every report artifact exists; 46 x33 files inventoried.
+OPEN: A5 minimal/MPL class; A1--A4 inverse class and closed forms. No completion claim for these requirements.

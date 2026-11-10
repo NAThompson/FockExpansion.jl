@@ -1,0 +1,4 @@
+A1_source {'L(w+ -pi/4)': False, 'L(w+)': False, 'L(w+ +pi/4)': False, 'T(w+)': False, 'L(w- -pi/4)': False, 'L(w-)': False, 'L(w- +pi/4)': False, 'T(w-)': False}
+A2_source {'L(w+ -pi/4)': False, 'L(w+)': False, 'L(w+ +pi/4)': False, 'T(w+)': False, 'L(w- -pi/4)': False, 'L(w-)': False, 'L(w- +pi/4)': False, 'T(w-)': False}
+A3_source {'L(w+ -pi/4)': False, 'L(w+)': False, 'L(w+ +pi/4)': False, 'T(w+)': False, 'L(w- -pi/4)': False, 'L(w-)': False, 'L(w- +pi/4)': False, 'T(w-)': False}
+A4_source {'L(w+ -pi/4)': False, 'L(w+)': False, 'L(w+ +pi/4)': False, 'T(w+)': False, 'L(w- -pi/4)': False, 'L(w-)': False, 'L(w- +pi/4)': False, 'T(w-)': False}

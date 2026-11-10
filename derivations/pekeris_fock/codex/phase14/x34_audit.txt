@@ -1,0 +1,2 @@
+PASS COLLAB prefixes and sole own append; inventoried 44 x34 files; elapsed minutes 19.07
+Outside-prefix observations: ['codex_34.log'] [] []

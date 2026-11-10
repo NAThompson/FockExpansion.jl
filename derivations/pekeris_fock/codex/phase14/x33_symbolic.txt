@@ -1,0 +1,21 @@
+generic curve discriminant 1 4*(u - 1)**2*(u + 1)**2*(v - 1)**2*(v + 1)**2*(u**2 + v**2 - 1)
+generic curve discriminant -1 4*(u - 1)**2*(u + 1)**2*(v - 1)**2*(v + 1)**2*(u**2 + v**2 - 1)
+inv_exact_master_PDE : True
+inv_even_z : True
+log_exact_master_PDE : True
+log_even_z : True
+xlog_exact_master_PDE : True
+xlog_even_z : True
+inv_max_dilog_coefficient : True
+log_max_dilog_coefficient : True
+xlog_max_dilog_coefficient : True
+curve_1_squarefree : True
+curve_1_Hermite : True
+curve_1_nonexact_rational : True
+curve_1_nonsingular : True
+curve_-1_squarefree : True
+curve_-1_Hermite : True
+curve_-1_nonexact_rational : True
+curve_-1_nonsingular : True
+generic_discriminant_1 : True
+generic_discriminant_-1 : True

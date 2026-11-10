@@ -1,0 +1,6 @@
+point 0 max closed-spectral80 3.7568823e-64 max spectral64-80 5.3947898e-52
+point 1 max closed-spectral80 2.5585078e-64 max spectral64-80 1.1686861e-51
+point 2 max closed-spectral80 2.3531322e-64 max spectral64-80 8.1255604e-52
+point 3 max closed-spectral80 2.6136793e-64 max spectral64-80 2.993464e-52
+PASS 48 spectral comparisons, 36 purity moments, and 12 precision holdouts.
+max spectral error 3.75688233933e-64 RSS 34324480
