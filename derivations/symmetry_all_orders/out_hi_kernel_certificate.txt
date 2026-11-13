@@ -1,0 +1,48 @@
+  n=2 layer 0 parity (0, 0, 1):   115 columns,    74 equations, rank mod p    74, nullity   41, exact kernel vectors verified   41
+  n=2 layer 0 parity (0, 1, 0):   115 columns,    74 equations, rank mod p    74, nullity   41, exact kernel vectors verified   41
+  n=2 layer 0 parity (1, 0, 0):   115 columns,    74 equations, rank mod p    74, nullity   41, exact kernel vectors verified   41
+  n=2 layer 0 parity (1, 1, 1):   101 columns,    63 equations, rank mod p    63, nullity   38, exact kernel vectors verified   38
+  n=2 layer 1 parity (0, 0, 0):   100 columns,   128 equations, rank mod p   100, nullity    0, exact kernel vectors verified    0
+  n=2 layer 1 parity (0, 1, 1):    87 columns,   114 equations, rank mod p    87, nullity    0, exact kernel vectors verified    0
+  n=2 layer 1 parity (1, 0, 1):    87 columns,   114 equations, rank mod p    87, nullity    0, exact kernel vectors verified    0
+  n=2 layer 1 parity (1, 1, 0):    87 columns,   114 equations, rank mod p    87, nullity    0, exact kernel vectors verified    0
+n=2 D=9 slope=1: top two layers 807 columns; high block 1509 columns; EXACT high-only kernel vectors N = 161  =>  rank_Q(M_hi) <= 1348 for every potential
+  n=3 layer 0 parity (0, 0, 0):   288 columns,   200 equations, rank mod p   200, nullity   88, exact kernel vectors verified   88
+  n=3 layer 0 parity (0, 1, 1):   266 columns,   182 equations, rank mod p   182, nullity   84, exact kernel vectors verified   84
+  n=3 layer 0 parity (1, 0, 1):   266 columns,   182 equations, rank mod p   182, nullity   84, exact kernel vectors verified   84
+  n=3 layer 0 parity (1, 1, 0):   266 columns,   182 equations, rank mod p   182, nullity   84, exact kernel vectors verified   84
+  n=3 layer 1 parity (0, 0, 1):   232 columns,   279 equations, rank mod p   232, nullity    0, exact kernel vectors verified    0
+  n=3 layer 1 parity (0, 1, 0):   232 columns,   279 equations, rank mod p   232, nullity    0, exact kernel vectors verified    0
+  n=3 layer 1 parity (1, 0, 0):   232 columns,   279 equations, rank mod p   232, nullity    0, exact kernel vectors verified    0
+  n=3 layer 1 parity (1, 1, 1):   212 columns,   258 equations, rank mod p   212, nullity    0, exact kernel vectors verified    0
+n=3 D=11 slope=1: top two layers 1994 columns; high block 4009 columns; EXACT high-only kernel vectors N = 340  =>  rank_Q(M_hi) <= 3669 for every potential
+  n=4 layer 0 parity (0, 0, 1):   564 columns,   409 equations, rank mod p   409, nullity  155, exact kernel vectors verified  155
+  n=4 layer 0 parity (0, 1, 0):   564 columns,   409 equations, rank mod p   409, nullity  155, exact kernel vectors verified  155
+  n=4 layer 0 parity (1, 0, 0):   564 columns,   409 equations, rank mod p   409, nullity  155, exact kernel vectors verified  155
+  n=4 layer 0 parity (1, 1, 1):   533 columns,   383 equations, rank mod p   383, nullity  150, exact kernel vectors verified  150
+  n=4 layer 1 parity (0, 0, 0):   498 columns,   572 equations, rank mod p   498, nullity    0, exact kernel vectors verified    0
+  n=4 layer 1 parity (0, 1, 1):   469 columns,   542 equations, rank mod p   469, nullity    0, exact kernel vectors verified    0
+  n=4 layer 1 parity (1, 0, 1):   469 columns,   542 equations, rank mod p   469, nullity    0, exact kernel vectors verified    0
+  n=4 layer 1 parity (1, 1, 0):   469 columns,   542 equations, rank mod p   469, nullity    0, exact kernel vectors verified    0
+n=4 D=13 slope=1: top two layers 4130 columns; high block 8844 columns; EXACT high-only kernel vectors N = 615  =>  rank_Q(M_hi) <= 8229 for every potential
+  n=5 layer 0 parity (0, 0, 0):  1048 columns,   792 equations, rank mod p   792, nullity  256, exact kernel vectors verified  256
+  n=5 layer 0 parity (0, 1, 1):  1006 columns,   756 equations, rank mod p   756, nullity  250, exact kernel vectors verified  250
+  n=5 layer 0 parity (1, 0, 1):  1006 columns,   756 equations, rank mod p   756, nullity  250, exact kernel vectors verified  250
+  n=5 layer 0 parity (1, 1, 0):  1006 columns,   756 equations, rank mod p   756, nullity  250, exact kernel vectors verified  250
+  n=5 layer 1 parity (0, 0, 1):   896 columns,  1004 equations, rank mod p   896, nullity    0, exact kernel vectors verified    0
+  n=5 layer 1 parity (0, 1, 0):   896 columns,  1004 equations, rank mod p   896, nullity    0, exact kernel vectors verified    0
+  n=5 layer 1 parity (1, 0, 0):   896 columns,  1004 equations, rank mod p   896, nullity    0, exact kernel vectors verified    0
+  n=5 layer 1 parity (1, 1, 1):   857 columns,   964 equations, rank mod p   857, nullity    0, exact kernel vectors verified    0
+n=5 D=15 slope=1: top two layers 7611 columns; high block 17244 columns; EXACT high-only kernel vectors N = 1006  =>  rank_Q(M_hi) <= 16238 for every potential
+  n=6 layer 0 parity (0, 0, 1):  1725 columns,  1340 equations, rank mod p  1340, nullity  385, exact kernel vectors verified  385
+  n=6 layer 0 parity (0, 1, 0):  1725 columns,  1340 equations, rank mod p  1340, nullity  385, exact kernel vectors verified  385
+  n=6 layer 0 parity (1, 0, 0):  1725 columns,  1340 equations, rank mod p  1340, nullity  385, exact kernel vectors verified  385
+  n=6 layer 0 parity (1, 1, 1):  1671 columns,  1293 equations, rank mod p  1293, nullity  378, exact kernel vectors verified  378
+  n=6 layer 1 parity (0, 0, 0):  1552 columns,  1704 equations, rank mod p  1552, nullity    0, exact kernel vectors verified    0
+  n=6 layer 1 parity (0, 1, 1):  1501 columns,  1652 equations, rank mod p  1501, nullity    0, exact kernel vectors verified    0
+  n=6 layer 1 parity (1, 0, 1):  1501 columns,  1652 equations, rank mod p  1501, nullity    0, exact kernel vectors verified    0
+  n=6 layer 1 parity (1, 1, 0):  1501 columns,  1652 equations, rank mod p  1501, nullity    0, exact kernel vectors verified    0
+n=6 D=17 slope=1: top two layers 12901 columns; high block 30772 columns; EXACT high-only kernel vectors N = 1533  =>  rank_Q(M_hi) <= 29239 for every potential
+n=2: 807 top-layer columns of the helium (Z=2, lam=1, E0) matrix equal the kinetic integer columns (mod 2147483629)
+n=3: 1994 top-layer columns of the helium (Z=2, lam=1, E0) matrix equal the kinetic integer columns (mod 2147483629)
+n=4: 4130 top-layer columns of the helium (Z=2, lam=1, E0) matrix equal the kinetic integer columns (mod 2147483629)

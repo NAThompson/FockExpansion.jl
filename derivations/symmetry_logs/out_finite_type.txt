@@ -1,0 +1,27 @@
+== (1) reduced polynomials of degree n <-> binary forms of degree 2n ==
+ n = 1: 3 x 3 matrix, det != 0
+ n = 2: 5 x 5 matrix, det != 0
+ n = 3: 7 x 7 matrix, det != 0
+ n = 4: 9 x 9 matrix, det != 0
+ n = 5: 11 x 11 matrix, det != 0
+ n = 6: 13 x 13 matrix, det != 0
+== (2) d_u^(j+1) sigma_j in Z[d] F : explicit cofactors ==
+ n = 1: d_u^(j+1) sigma_j = cofactors . F  for j = 0..2   (so d_u^3 kills every component when F = 0)
+ n = 2: d_u^(j+1) sigma_j = cofactors . F  for j = 0..4   (so d_u^5 kills every component when F = 0)
+ n = 3: d_u^(j+1) sigma_j = cofactors . F  for j = 0..6   (so d_u^7 kills every component when F = 0)
+ n = 4: d_u^(j+1) sigma_j = cofactors . F  for j = 0..8   (so d_u^9 kills every component when F = 0)
+ n = 5: d_u^(j+1) sigma_j = cofactors . F  for j = 0..10   (so d_u^11 kills every component when F = 0)
+ n = 6: d_u^(j+1) sigma_j = cofactors . F  for j = 0..12   (so d_u^13 kills every component when F = 0)
+== (3) H_N . P_N = P_2N  for N = 2n+1 ==
+ n = 1, N = 3: rank(H_N . P_N) = 28 = dim P_2N = 28 : True
+ n = 2, N = 5: rank(H_N . P_N) = 66 = dim P_2N = 66 : True
+ n = 3, N = 7: rank(H_N . P_N) = 120 = dim P_2N = 120 : True
+ n = 4, N = 9: rank(H_N . P_N) = 190 = dim P_2N = 190 : True
+ n = 5, N = 11: rank(H_N . P_N) = 276 = dim P_2N = 276 : True
+ n = 6, N = 13: rank(H_N . P_N) = 378 = dim P_2N = 378 : True
+== (4) sharp end-to-end: d^alpha sigma_i, |alpha| = 2n+1, lies in the row module ==
+ n = 1: rank = 36 of 36 columns, tau-block rank = 6 of 6, difference = 30 = #(d^alpha e_i) = 30 : True
+ n = 2: rank = 150 of 150 columns, tau-block rank = 45 of 45, difference = 105 = #(d^alpha e_i) = 105 : True
+ n = 3: rank = 420 of 420 columns, tau-block rank = 168 of 168, difference = 252 = #(d^alpha e_i) = 252 : True
+ n = 4: rank = 945 of 945 columns, tau-block rank = 450 of 450, difference = 495 = #(d^alpha e_i) = 495 : True
+ALL CHECKS PASSED

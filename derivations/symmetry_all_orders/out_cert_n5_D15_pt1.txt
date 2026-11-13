@@ -1,0 +1,3 @@
+# n=5 D=15 slope=1 point 1: 36 unknown functions, 22669 unknowns, 22338 equations, p=2147483629  [setup 5.0s]
+Z1 (E=0)                       rank 21653 of 22338 x 22669  Jw(theta=-2..10) = [9, 9, 10, 10, 10, 10, 10, 1016, 1016, 1016, 1016, 1016, 1016]   [build 3s, rank 12s]
+helium (Z=2, lam=1, E0)        rank 21662 of 22338 x 22669  Jw(theta=-2..10) = [0, 0, 1, 1, 1, 1, 1, 1007, 1007, 1007, 1007, 1007, 1007]   [build 3s, rank 12s]

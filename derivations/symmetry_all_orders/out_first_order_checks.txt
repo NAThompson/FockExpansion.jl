@@ -1,0 +1,18 @@
+(1) antiderivatives: residuals 0 0 0
+(2) coefficient of 1/t of (1/2) dQ/Q^(3/2): dA/(2*A**(3/2))   = -d(A^(-1/2)): True
+(3) at a random point of {L=0}: rank of the fields of a, b, c, L = 4 ; the three shears (2p1,0), (0,2p2), (p2,p1) have rank 3 and are tangent to the hyperplane L(.,p)=0 of q-space: True
+    dimensions: {L=0} 7, mod rotation 6, mod shears 3 (a, b, c; pi^2 = ab - c^2), on a shell 2
+(4) first-order survivors modulo the shell, degrees 0 .. 5 (degree 0 is the constant)
+  Z1 only        [commute with a]              E=-29/10 candidates by degree [1, 0, 3, 1, 6, 3]  survivors by degree [1, 0, 2, 1, 4, 3]
+  Z1, Z2         [commute with a, b]           E=-29/10 candidates by degree [1, 0, 3, 1, 6, 3]  survivors by degree [1, 0, 2, 1, 4, 3]
+  Z1, lam        [commute with a, c]           E=-29/10 candidates by degree [1, 0, 2, 0, 3, 0]  survivors by degree [1, 0, 0, 0, 0, 0]
+  helium         [commute with a, b, c]        E=-29/10 candidates by degree [1, 0, 2, 0, 3, 0]  survivors by degree [1, 0, 0, 0, 0, 0]
+  helium, w3-odd [commute with a, b, c]        E=-29/10 candidates by degree [1, 0, 3, 0, 5, 0]  survivors by degree [1, 0, 0, 0, 0, 0]
+  lam only (no nucleus; momenta only)          E=-29/10 candidates by degree [1, 0, 2, 0, 3, 0]  survivors by degree [1, 0, 1, 0, 1, 0]
+  Z1 only        [commute with a]              E=0     candidates by degree [1, 0, 3, 1, 6, 3]  survivors by degree [1, 0, 2, 1, 4, 3]
+  Z1, Z2         [commute with a, b]           E=0     candidates by degree [1, 0, 3, 1, 6, 3]  survivors by degree [1, 0, 2, 1, 4, 3]
+  Z1, lam        [commute with a, c]           E=0     candidates by degree [1, 0, 2, 0, 3, 0]  survivors by degree [1, 0, 0, 0, 0, 0]
+  helium         [commute with a, b, c]        E=0     candidates by degree [1, 0, 2, 0, 3, 0]  survivors by degree [1, 0, 0, 0, 0, 0]
+  helium, w3-odd [commute with a, b, c]        E=0     candidates by degree [1, 0, 3, 0, 5, 0]  survivors by degree [1, 0, 0, 0, 0, 0]
+  lam only (no nucleus; momenta only)          E=0     candidates by degree [1, 0, 2, 0, 3, 0]  survivors by degree [1, 0, 1, 0, 1, 0]
+# degree 6, Z1 only, E=-29/10 (partial run): candidates [1, 0, 3, 1, 6, 3, 10]  survivors [1, 0, 2, 1, 4, 3, 7]

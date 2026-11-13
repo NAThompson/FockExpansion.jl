@@ -1,0 +1,5 @@
+# n=4 D=13 slope=1 point 2: 25 unknown functions, 11123 unknowns, 10997 equations, p=2147483629  [setup 2.3s]
+Z1 (E=0)                       rank 10500 of 10997 x 11123  Jw(theta=-2..9) = [7, 7, 8, 8, 8, 8, 8, 623, 623, 623, 623, 623]   [build 1s, rank 2s]
+helium at E=0                  rank 10507 of 10997 x 11123  Jw(theta=-2..9) = [0, 0, 1, 1, 1, 1, 1, 616, 616, 616, 616, 616]   [build 1s, rank 2s]
+helium (Z=2, lam=1, E0)        rank 10507 of 10997 x 11123  Jw(theta=-2..9) = [0, 0, 1, 1, 1, 1, 1, 616, 616, 616, 616, 616]   [build 1s, rank 2s]
+H- (Z=1, lam=1, E=-0.5277..)   rank 10507 of 10997 x 11123  Jw(theta=-2..9) = [0, 0, 1, 1, 1, 1, 1, 616, 616, 616, 616, 616]   [build 1s, rank 2s]
