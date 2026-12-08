@@ -1,0 +1,12 @@
+== 1. so(2,1) ladder: H_{Z+kappa} D - R H_Z applied to test functions ==
+  u = exp(a x + b y) r^3 (x + 2 z)/(1 + y^2): |H' D u - R H u| = 0.00e-169   (|H' D u| = 4.504e+1)
+  u = cos(x y) z + r exp(-z/3): |H' D u - R H u| = 0.00e-171   (|H' D u| = 4.196e+0)
+  ground state, kappa = Z: D e^{-Z r} = 2*(-Z*x**2 - Z*y**2 - Z*z**2 + sqrt(x**2 + y**2 + z**2))/sqrt(x**2 + y**2 + z**2) * e^{-Z r}   (the n = 2 s-state of charge 2Z at the same E)
+  first-order graded equation of section 4 for d0 = i q.p - kappa r, delta = Z' - Z = kappa, on a = p^2 = -kappa^2:
+     D d0 + i (V' - V) d0 = 0 + i (p^2 + kappa^2)   [vanishes on the shell]
+     residue test: 2 delta / sqrt(a) = 2 kappa/(+- i kappa) = -+ 2 i, in iQ: the test is passed, as it must be.
+
+== 2. hydrogen p_inf (classical) ==
+  {h, p_inf} = ['6.16e-32', '-1.23e-32', '0.0']   |p_inf|^2 - (p^2 - 2Z/r) = 4.93e-32
+  p_inf at Z -> 0 minus p: ['-1.67e-25', '9.51e-27', '-2.48e-26']
+  (classical statement only: no quantum (hbar) correction of p_inf is computed here or in the README.)

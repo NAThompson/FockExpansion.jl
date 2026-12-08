@@ -1,0 +1,149 @@
+p2: S -> Po   (Cartesian identity verified)
+    D[0] d^(0, 0, 1): 1
+    D[1] d^(0, 1, 0): 2
+L1: S -> Pe   (Cartesian identity verified)
+    D[0] d^(0, 0, 1): 1
+A1: S -> Po   (Cartesian identity verified)
+    D[0] d^(0, 0, 0): -Z1/sqrt(x)
+    D[0] d^(0, 0, 2): -y
+    D[0] d^(1, 0, 0): -2
+    D[0] d^(1, 0, 1): -2*z
+    D[1] d^(0, 0, 1): 1
+    D[1] d^(0, 0, 2): z
+    D[1] d^(1, 0, 1): 2*x
+A2: S -> Po   (Cartesian identity verified)
+    D[0] d^(0, 0, 1): 1
+    D[0] d^(0, 0, 2): z
+    D[0] d^(0, 1, 1): 2*y
+    D[1] d^(0, 0, 0): -Z2/sqrt(y)
+    D[1] d^(0, 0, 2): -x
+    D[1] d^(0, 1, 0): -2
+    D[1] d^(0, 1, 1): -2*z
+L1xp2: S -> Po   (Cartesian identity verified)
+    D[0] d^(0, 0, 1): -2
+    D[0] d^(0, 0, 2): -z
+    D[0] d^(0, 1, 1): -2*y
+    D[1] d^(0, 0, 2): x
+    D[1] d^(0, 1, 1): 2*z
+P: S -> Po   (Cartesian identity verified)
+    D[0] d^(0, 0, 1): 1
+    D[0] d^(1, 0, 0): 2
+    D[1] d^(0, 0, 1): 1
+    D[1] d^(0, 1, 0): 2
+Lrel: S -> Pe   (Cartesian identity verified)
+    D[0] d^(0, 1, 0): -1
+    D[0] d^(1, 0, 0): 1
+Arel: S -> Po   (Cartesian identity verified)
+    D[0] d^(0, 0, 0): lam/(2*sqrt(x + y - 2*z))
+    D[0] d^(0, 0, 1): 1/2
+    D[0] d^(0, 1, 0): -1
+    D[0] d^(0, 1, 1): y/2 - z/2
+    D[0] d^(0, 2, 0): -y
+    D[0] d^(1, 0, 1): -y/2 + z/2
+    D[0] d^(1, 1, 0): y + z
+    D[0] d^(2, 0, 0): -z
+    D[1] d^(0, 0, 0): -lam/(2*sqrt(x + y - 2*z))
+    D[1] d^(0, 0, 1): -1/2
+    D[1] d^(0, 1, 1): x/2 - z/2
+    D[1] d^(0, 2, 0): z
+    D[1] d^(1, 0, 0): 1
+    D[1] d^(1, 0, 1): -x/2 + z/2
+    D[1] d^(1, 1, 0): -x - z
+    D[1] d^(2, 0, 0): x
+LrelxP: S -> Po   (Cartesian identity verified)
+    D[0] d^(0, 1, 0): 2
+    D[0] d^(0, 1, 1): y + z
+    D[0] d^(0, 2, 0): 2*y
+    D[0] d^(1, 0, 0): -2
+    D[0] d^(1, 0, 1): -y - z
+    D[0] d^(1, 1, 0): -2*y + 2*z
+    D[0] d^(2, 0, 0): -2*z
+    D[1] d^(0, 1, 0): -2
+    D[1] d^(0, 1, 1): -x - z
+    D[1] d^(0, 2, 0): -2*z
+    D[1] d^(1, 0, 0): 2
+    D[1] d^(1, 0, 1): x + z
+    D[1] d^(1, 1, 0): -2*x + 2*z
+    D[1] d^(2, 0, 0): 2*x
+
+== Z1 only ==
+L1: H_Pe D = D H_S symbolically (generic f, symbolic couplings): OK; reduced form has 1 coefficients, order 1
+S->Pe n<=1 [Z1 (E=0)] pt0 p=2147483629 D=8: ['L1'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [Z1 (E=0)] pt0 p=2147483587 D=8: ['L1'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [Z1 (E=0)] pt1 p=2147483629 D=8: ['L1'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [Z1 (E=0)] pt1 p=2147483587 D=8: ['L1'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [Z1, E] pt0 p=2147483629 D=8: ['L1'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [Z1, E] pt0 p=2147483587 D=8: ['L1'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [Z1, E] pt1 p=2147483629 D=8: ['L1'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [Z1, E] pt1 p=2147483587 D=8: ['L1'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+p2: H_Po D = D H_S symbolically (generic f, symbolic couplings): OK; reduced form has 2 coefficients, order 1
+S->Po n<=1 [Z1 (E=0)] pt0 p=2147483629 D=8: ['p2'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Po n<=1 [Z1 (E=0)] pt0 p=2147483587 D=8: ['p2'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Po n<=1 [Z1 (E=0)] pt1 p=2147483629 D=8: ['p2'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Po n<=1 [Z1 (E=0)] pt1 p=2147483587 D=8: ['p2'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Po n<=1 [Z1, E] pt0 p=2147483629 D=8: ['p2'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Po n<=1 [Z1, E] pt0 p=2147483587 D=8: ['p2'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Po n<=1 [Z1, E] pt1 p=2147483629 D=8: ['p2'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Po n<=1 [Z1, E] pt1 p=2147483587 D=8: ['p2'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+A1: H_Po D = D H_S symbolically (generic f, symbolic couplings): OK; reduced form has 7 coefficients, order 2
+L1xp2: H_Po D = D H_S symbolically (generic f, symbolic couplings): OK; reduced form has 5 coefficients, order 2
+S->Po n<=2 [Z1 (E=0)] pt0 p=2147483629 D=12: ['p2', 'A1', 'L1xp2'] violated equations: 0; independent: 3; J plateau = 3 (D0=0..9)  OK
+S->Po n<=2 [Z1 (E=0)] pt0 p=2147483587 D=12: ['p2', 'A1', 'L1xp2'] violated equations: 0; independent: 3; J plateau = 3 (D0=0..9)  OK
+S->Po n<=2 [Z1 (E=0)] pt1 p=2147483629 D=12: ['p2', 'A1', 'L1xp2'] violated equations: 0; independent: 3; J plateau = 3 (D0=0..9)  OK
+S->Po n<=2 [Z1 (E=0)] pt1 p=2147483587 D=12: ['p2', 'A1', 'L1xp2'] violated equations: 0; independent: 3; J plateau = 3 (D0=0..9)  OK
+S->Po n<=2 [Z1, E] pt0 p=2147483629 D=12: ['p2', 'A1', 'L1xp2'] violated equations: 0; independent: 3; J plateau = 3 (D0=0..9)  OK
+S->Po n<=2 [Z1, E] pt0 p=2147483587 D=12: ['p2', 'A1', 'L1xp2'] violated equations: 0; independent: 3; J plateau = 3 (D0=0..9)  OK
+S->Po n<=2 [Z1, E] pt1 p=2147483629 D=12: ['p2', 'A1', 'L1xp2'] violated equations: 0; independent: 3; J plateau = 3 (D0=0..9)  OK
+S->Po n<=2 [Z1, E] pt1 p=2147483587 D=12: ['p2', 'A1', 'L1xp2'] violated equations: 0; independent: 3; J plateau = 3 (D0=0..9)  OK
+
+== Z1, Z2 ==
+L1: H_Pe D = D H_S symbolically (generic f, symbolic couplings): OK; reduced form has 1 coefficients, order 1
+S->Pe n<=1 [Z1,Z2 (E=0)] pt0 p=2147483629 D=8: ['L1'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [Z1,Z2 (E=0)] pt0 p=2147483587 D=8: ['L1'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [Z1,Z2 (E=0)] pt1 p=2147483629 D=8: ['L1'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [Z1,Z2 (E=0)] pt1 p=2147483587 D=8: ['L1'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [Z1,Z2, E] pt0 p=2147483629 D=8: ['L1'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [Z1,Z2, E] pt0 p=2147483587 D=8: ['L1'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [Z1,Z2, E] pt1 p=2147483629 D=8: ['L1'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [Z1,Z2, E] pt1 p=2147483587 D=8: ['L1'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+A1: H_Po D = D H_S symbolically (generic f, symbolic couplings): OK; reduced form has 7 coefficients, order 2
+A2: H_Po D = D H_S symbolically (generic f, symbolic couplings): OK; reduced form has 7 coefficients, order 2
+S->Po n<=2 [Z1,Z2 (E=0)] pt0 p=2147483629 D=12: ['A1', 'A2'] violated equations: 0; independent: 2; J plateau = 2 (D0=0..9)  OK
+S->Po n<=2 [Z1,Z2 (E=0)] pt0 p=2147483587 D=12: ['A1', 'A2'] violated equations: 0; independent: 2; J plateau = 2 (D0=0..9)  OK
+S->Po n<=2 [Z1,Z2 (E=0)] pt1 p=2147483629 D=12: ['A1', 'A2'] violated equations: 0; independent: 2; J plateau = 2 (D0=0..9)  OK
+S->Po n<=2 [Z1,Z2 (E=0)] pt1 p=2147483587 D=12: ['A1', 'A2'] violated equations: 0; independent: 2; J plateau = 2 (D0=0..9)  OK
+S->Po n<=2 [Z1,Z2, E] pt0 p=2147483629 D=12: ['A1', 'A2'] violated equations: 0; independent: 2; J plateau = 2 (D0=0..9)  OK
+S->Po n<=2 [Z1,Z2, E] pt0 p=2147483587 D=12: ['A1', 'A2'] violated equations: 0; independent: 2; J plateau = 2 (D0=0..9)  OK
+S->Po n<=2 [Z1,Z2, E] pt1 p=2147483629 D=12: ['A1', 'A2'] violated equations: 0; independent: 2; J plateau = 2 (D0=0..9)  OK
+S->Po n<=2 [Z1,Z2, E] pt1 p=2147483587 D=12: ['A1', 'A2'] violated equations: 0; independent: 2; J plateau = 2 (D0=0..9)  OK
+
+== lam only ==
+Lrel: H_Pe D = D H_S symbolically (generic f, symbolic couplings): OK; reduced form has 2 coefficients, order 1
+S->Pe n<=1 [lam (E=0)] pt0 p=2147483629 D=8: ['Lrel'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [lam (E=0)] pt0 p=2147483587 D=8: ['Lrel'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [lam (E=0)] pt1 p=2147483629 D=8: ['Lrel'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [lam (E=0)] pt1 p=2147483587 D=8: ['Lrel'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [lam, E] pt0 p=2147483629 D=8: ['Lrel'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [lam, E] pt0 p=2147483587 D=8: ['Lrel'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [lam, E] pt1 p=2147483629 D=8: ['Lrel'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Pe n<=1 [lam, E] pt1 p=2147483587 D=8: ['Lrel'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+P: H_Po D = D H_S symbolically (generic f, symbolic couplings): OK; reduced form has 4 coefficients, order 1
+S->Po n<=1 [lam (E=0)] pt0 p=2147483629 D=8: ['P'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Po n<=1 [lam (E=0)] pt0 p=2147483587 D=8: ['P'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Po n<=1 [lam (E=0)] pt1 p=2147483629 D=8: ['P'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Po n<=1 [lam (E=0)] pt1 p=2147483587 D=8: ['P'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Po n<=1 [lam, E] pt0 p=2147483629 D=8: ['P'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Po n<=1 [lam, E] pt0 p=2147483587 D=8: ['P'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Po n<=1 [lam, E] pt1 p=2147483629 D=8: ['P'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+S->Po n<=1 [lam, E] pt1 p=2147483587 D=8: ['P'] violated equations: 0; independent: 1; J plateau = 1 (D0=0..6)  OK
+Arel: H_Po D = D H_S symbolically (generic f, symbolic couplings): OK; reduced form has 18 coefficients, order 2
+LrelxP: H_Po D = D H_S symbolically (generic f, symbolic couplings): OK; reduced form has 16 coefficients, order 2
+S->Po n<=2 [lam (E=0)] pt0 p=2147483629 D=12: ['P', 'Arel', 'LrelxP'] violated equations: 0; independent: 3; J plateau = 3 (D0=0..9)  OK
+S->Po n<=2 [lam (E=0)] pt0 p=2147483587 D=12: ['P', 'Arel', 'LrelxP'] violated equations: 0; independent: 3; J plateau = 3 (D0=0..9)  OK
+S->Po n<=2 [lam (E=0)] pt1 p=2147483629 D=12: ['P', 'Arel', 'LrelxP'] violated equations: 0; independent: 3; J plateau = 3 (D0=0..9)  OK
+S->Po n<=2 [lam (E=0)] pt1 p=2147483587 D=12: ['P', 'Arel', 'LrelxP'] violated equations: 0; independent: 3; J plateau = 3 (D0=0..9)  OK
+S->Po n<=2 [lam, E] pt0 p=2147483629 D=12: ['P', 'Arel', 'LrelxP'] violated equations: 0; independent: 3; J plateau = 3 (D0=0..9)  OK
+S->Po n<=2 [lam, E] pt0 p=2147483587 D=12: ['P', 'Arel', 'LrelxP'] violated equations: 0; independent: 3; J plateau = 3 (D0=0..9)  OK
+S->Po n<=2 [lam, E] pt1 p=2147483629 D=12: ['P', 'Arel', 'LrelxP'] violated equations: 0; independent: 3; J plateau = 3 (D0=0..9)  OK
+S->Po n<=2 [lam, E] pt1 p=2147483587 D=12: ['P', 'Arel', 'LrelxP'] violated equations: 0; independent: 3; J plateau = 3 (D0=0..9)  OK
+~/.venvs/sao/bin/python controls.py  286.05s user 15.80s system 314% cpu 1:35.93 total

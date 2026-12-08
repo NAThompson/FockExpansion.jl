@@ -1,0 +1,12 @@
+[PASS] 1. Lemma Z, k=1: tr(f^k e^k)/dim on V_j, j=0..8 = [0, 4/3, 4, 8, 40/3, 20, 28, 112/3, 48]
+[PASS] 1. Lemma Z, k=2: tr(f^k e^k)/dim on V_j, j=0..8 = [0, 4/3, 84/5, 72, 616/3, 468, 924, 24752/15, 2736]
+[PASS] 1. Lemma Z, k=3: tr(f^k e^k)/dim on V_j, j=0..8 = [0, 0, 288/5, 4320/7, 3168, 11232, 31680, 381888/5, 164160]
+[PASS] 1. Lemma Z, k=4: tr(f^k e^k)/dim on V_j, j=0..8 = [0, 0, 576/5, 31680/7, 45760, 262080, 1077120, 17736576/5, 9959040]
+[PASS] 1. Lemma Z, k=5: tr(f^k e^k)/dim on V_j, j=0..8 = [0, 0, 0, 172800/7, 582400, 62899200/11, 35251200, 161241600, 597542400]
+[PASS] 1. Lemma Z, k=6: tr(f^k e^k)/dim on V_j, j=0..8 = [0, 0, 0, 518400/7, 6048000, 1233792000/11, 14065228800/13, 7032614400, 34887283200]
+[PASS] 2a. iota_Eul d(log((x1+r1)/sqrt(x2^2+x3^2))) = 0
+[PASS] 2a. iota_Eul d(log r1) = 1
+[PASS] 2b. t * d/dt c(q+tp) -> 0 at infinity (zero residue of the r1-odd primitive)
+[PASS] 3. flow-invariant functions of q alone on the shell: 1 parameter (constants)
+[PASS] 4. S -> P^e: sigma = K^(-1/2): first-order terms [0, 0, 0], zeroth-order remainder (x + y)/(2*(x*y - z**2)**(3/2)) (nonzero)
+ALL PASS

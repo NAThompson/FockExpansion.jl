@@ -1,0 +1,25 @@
+CASE helium
+{"target": "Po", "source": "S", "n": 2, "D": 8, "p": 65519, "base": [2, 3, 4], "couplings": ["2", "2", "1", "-3"], "rows": 2926, "cols": 2538, "rank": 2538, "highcols": 2126, "highrank": 2126, "nullity": 0, "lowcols": 412, "projected": 0, "seconds": 7.054}
+CASE helium
+{"target": "Pe", "source": "S", "n": 2, "D": 8, "p": 65519, "base": [2, 3, 4], "couplings": ["2", "2", "1", "-3"], "rows": 1463, "cols": 1269, "rank": 1269, "highcols": 1063, "highrank": 1063, "nullity": 0, "lowcols": 206, "projected": 0, "seconds": 1.812}
+CASE helium
+{"target": "De", "source": "S", "n": 2, "D": 8, "p": 65519, "base": [2, 3, 4], "couplings": ["2", "2", "1", "-3"], "rows": 4389, "cols": 3807, "rank": 3807, "highcols": 3189, "highrank": 3189, "nullity": 0, "lowcols": 618, "projected": 0, "seconds": 17.719}
+CASE generic
+{"target": "Po", "source": "S", "n": 2, "D": 8, "p": 65519, "base": [2, 3, 4], "couplings": ["2", "3", "5", "-7"], "rows": 2926, "cols": 2538, "rank": 2538, "highcols": 2126, "highrank": 2126, "nullity": 0, "lowcols": 412, "projected": 0, "seconds": 7.171}
+CASE generic
+{"target": "Pe", "source": "S", "n": 2, "D": 8, "p": 65519, "base": [2, 3, 4], "couplings": ["2", "3", "5", "-7"], "rows": 1463, "cols": 1269, "rank": 1269, "highcols": 1063, "highrank": 1063, "nullity": 0, "lowcols": 206, "projected": 0, "seconds": 1.766}
+CASE generic
+{"target": "De", "source": "S", "n": 2, "D": 8, "p": 65519, "base": [2, 3, 4], "couplings": ["2", "3", "5", "-7"], "rows": 4389, "cols": 3807, "rank": 3807, "highcols": 3189, "highrank": 3189, "nullity": 0, "lowcols": 618, "projected": 0, "seconds": 17.781}
+CASE helium_E0
+{"target": "Po", "source": "S", "n": 2, "D": 8, "p": 65519, "base": [2, 3, 4], "couplings": ["2", "2", "1", "0"], "rows": 2926, "cols": 2538, "rank": 2538, "highcols": 2126, "highrank": 2126, "nullity": 0, "lowcols": 412, "projected": 0, "seconds": 6.784}
+CASE helium_E0
+{"target": "Pe", "source": "S", "n": 2, "D": 8, "p": 65519, "base": [2, 3, 4], "couplings": ["2", "2", "1", "0"], "rows": 1463, "cols": 1269, "rank": 1269, "highcols": 1063, "highrank": 1063, "nullity": 0, "lowcols": 206, "projected": 0, "seconds": 1.732}
+CASE helium_E0
+{"target": "De", "source": "S", "n": 2, "D": 8, "p": 65519, "base": [2, 3, 4], "couplings": ["2", "2", "1", "0"], "rows": 4389, "cols": 3807, "rank": 3807, "highcols": 3189, "highrank": 3189, "nullity": 0, "lowcols": 618, "projected": 0, "seconds": 17.455}
+CASE generic_E0
+{"target": "Po", "source": "S", "n": 2, "D": 8, "p": 65519, "base": [2, 3, 4], "couplings": ["2", "3", "5", "0"], "rows": 2926, "cols": 2538, "rank": 2538, "highcols": 2126, "highrank": 2126, "nullity": 0, "lowcols": 412, "projected": 0, "seconds": 6.807}
+CASE generic_E0
+{"target": "Pe", "source": "S", "n": 2, "D": 8, "p": 65519, "base": [2, 3, 4], "couplings": ["2", "3", "5", "0"], "rows": 1463, "cols": 1269, "rank": 1269, "highcols": 1063, "highrank": 1063, "nullity": 0, "lowcols": 206, "projected": 0, "seconds": 1.735}
+CASE generic_E0
+{"target": "De", "source": "S", "n": 2, "D": 8, "p": 65519, "base": [2, 3, 4], "couplings": ["2", "3", "5", "0"], "rows": 4389, "cols": 3807, "rank": 3807, "highcols": 3189, "highrank": 3189, "nullity": 0, "lowcols": 618, "projected": 0, "seconds": 17.077}
+TOTAL_SECONDS 104.90069103240967

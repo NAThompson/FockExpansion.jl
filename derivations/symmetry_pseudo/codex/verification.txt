@@ -1,0 +1,5 @@
+PASS: first-order primitives, full arbitrary Hessian mixed formula, energy exact-derivative identity
+PASS: two-nucleus control follows by disjoint momentum support (analytic)
+PASS: all 3 complex orbits converged beyond 24 digits; energy periods zero
+PASS: fixed-invariant gradient ranks generic 5, planar 3; all rows converged beyond 24 digits
+PASS: full direct momentum differentiation of two-nucleus mixed source agrees with exact primitive

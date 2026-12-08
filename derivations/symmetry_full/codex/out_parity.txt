@@ -1,0 +1,7 @@
+B annihilates triangle invariants, n and n^2; B^2 q_i = -n^2 q_i PASS
+L=1: P = 1 + 2 B^2/n^2 is -1 on Po and +1 on Pe, for arbitrary triangle coefficients.
+L 0 P_L(K) = 1 K=-B^2/n^2
+L 1 P_L(K) = 1 - 2*t K=-B^2/n^2
+L 2 P_L(K) = (2*t**2 - 8*t + 3)/3 K=-B^2/n^2
+L 3 P_L(K) = -(4*t**3 - 50*t**2 + 136*t - 45)/45 K=-B^2/n^2
+L 4 P_L(K) = (2*t**4 - 56*t**3 + 448*t**2 - 1024*t + 315)/315 K=-B^2/n^2

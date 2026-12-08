@@ -1,0 +1,14 @@
+planar False sample 0 error 3.7442429e-62
+planar False sample 1 error 7.8251591e-62
+planar False sample 2 error 1.1850564e-62
+planar False sample 3 error 2.746716e-63
+planar False sample 4 error 4.7040061e-64
+singular values [4.16541990e-02 1.51742273e-02 1.13254257e-02 4.69155388e-03
+ 6.52026293e-04 2.04376216e-18] rank 5
+planar True sample 0 error 1.5715588e-59
+planar True sample 1 error 2.02248e-60
+planar True sample 2 error 2.4853565e-35
+planar True sample 3 error 1.0156617e-61
+planar True sample 4 error 3.245195e-59
+singular values [3.38395487e+01 1.28969829e+00 5.00447084e-02 1.69282014e-15
+ 3.48299212e-16 2.08463318e-16] rank 3

@@ -33,8 +33,9 @@ E, at E = 0, and for generic couplings. So for the goals in the task:
 What is gained is a cleaner frame: the S-state problem is a zero-energy Schrödinger problem
 in flat ℝ⁴ in which **E is a Coulomb charge at the origin** and the three Coulomb terms are
 line charges on three coplanar rays. The starting observation is correct (one inessential
-slip, see §1). One published statement is contradicted: Turbiner–Miller–Escobar-Ruiz say the
-metric of the kinetic operator is not conformally flat; it is (§1, §7).
+slip, see §1). One published statement is contradicted: Turbiner–Miller–Escobar-Ruiz say that
+their metric (15) (three equal finite masses) is not conformally flat; `tme_check.py` finds its Cotton tensor zero,
+as for the fixed-nucleus metric here (§1, §7).
 
 Everything marked **verified** was checked by a script here; outputs are in `out_*.txt`.
 Python needs sympy/mpmath (not in the system Python; a venv was used). Maxima is installed

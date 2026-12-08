@@ -1,0 +1,5 @@
+S all Cartesian Laplacian component identities PASS
+Po all Cartesian Laplacian component identities PASS
+Pe all Cartesian Laplacian component identities PASS
+De all Cartesian Laplacian component identities PASS
+distance-coordinate scalar Laplacian PASS; 370 Cartesian component checks

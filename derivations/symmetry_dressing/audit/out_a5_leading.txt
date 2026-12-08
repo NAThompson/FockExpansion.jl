@@ -1,0 +1,4 @@
+p = 1: psi_(2,1) harmonic: True; equals out_leading_logs.txt: True; nonzero: True
+p = 2: psi_(4,2) harmonic: True; equals out_leading_logs.txt: True; nonzero: True
+p = 3: psi_(6,3) harmonic: True; equals out_leading_logs.txt: True; nonzero: True
+p = 4: psi_(8,4) harmonic: True; equals out_leading_logs.txt: True; nonzero: True

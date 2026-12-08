@@ -1,0 +1,21 @@
+(1) D s0 = m (T-E) with m = D k: True
+    D tau = m on shell: True
+    D^2 P = 2 Ya on shell: True    D^3 P = 0 on shell: True
+    Y V1 + m V1 - D(tau V1) = (Z1/2) P / Q1^{3/2} on shell: True
+    here Ya on shell is zero (f = f(p,L): shear invariant, as it must be)
+(2) coefficient of 1/t at t -> +infinity of P/Q1^{3/2}: P2/A**(3/2)  (P2 = Ya, A = a): log term unless Ya = 0
+(3) L(.,p) kills the three shears: True ; rank dL/dq = 3 ; rank shears = 3
+(4) {f(p,L(q,p)), V1} = Z1 (q1.u)/r1^3, u = df/dp1 at FIXED L: True
+    D Phi = {f,V1} for Phi = -Z1 (q1 x u).l1/(|l1|^2 r1): True
+    {f,V12} = -lam (q.omega)/r12^3: True
+    D Phi12 = {f,V12} for Phi12 = +lam (q x omega).(q x v)/(|q x v|^2 r12): True
+    (q1 x p1).l1/|l1|^2 = 1, so u -> u + g p1 changes Phi by g V1: True
+(5) Runge-Lenz k=1: Phi = -Z1*x1/sqrt(x1**2 + x2**2 + x3**2);  (q1xu).l1 = (x1)|l1|^2 + 0;  (p1xu).l1 = (k1)|l1|^2 + 0
+      pair residue Y|v|^2 for the nuclear Runge-Lenz symbol: NONZERO (fails)
+(5) Runge-Lenz k=2: Phi = -Z1*x2/sqrt(x1**2 + x2**2 + x3**2);  (q1xu).l1 = (x2)|l1|^2 + 0;  (p1xu).l1 = (k2)|l1|^2 + 0
+      pair residue Y|v|^2 for the nuclear Runge-Lenz symbol: NONZERO (fails)
+(5) Runge-Lenz k=3: Phi = -Z1*x3/sqrt(x1**2 + x2**2 + x3**2);  (q1xu).l1 = (x3)|l1|^2 + 0;  (p1xu).l1 = (k3)|l1|^2 + 0
+      pair residue Y|v|^2 for the nuclear Runge-Lenz symbol: NONZERO (fails)
+    f = p1^2: nuclear Phi = -2*Z1/sqrt(x1**2 + x2**2 + x3**2) (regular: = 2 V1);  Y|v|^2 = 0: True
+    f = p1^2: pair numerator (q x omega).(q x v) in the ideal (|q x v|^2, T - E) at a rational q, E = 3/2: False (False = pole, fails)
+    f = p1.p2: nuclear numerator (q1 x p2).l1 in the ideal (|l1|^2, T - E): False (False = pole, fails)

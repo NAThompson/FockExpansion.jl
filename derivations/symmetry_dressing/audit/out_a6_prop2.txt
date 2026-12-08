@@ -1,0 +1,18 @@
+R2 1, R2 q1_1, R2 q2_1 harmonic in R^6: True True True
+alpha^2 + 4 beta^2 = 2*lam**2*(P - 2)**2*(Z1**2 + Z2**2)/(9*P**2)
+d=-1: det of (a,b) -> [a d1 + b d2, R2]1 : -2*lam**2*(P - 2)**2*(Z1**2 + Z2**2)/(9*P**2) (= -(alpha^2+4beta^2): True )
+d=0: dim stabilizer of R2 1 in so(6) at Z1=Z2: 6  (so(3)+so(3) has 6)
+d=0: dim stabilizer of R2 1 in so(6) at generic: 6  (so(3)+so(3) has 6)
+d=0: dim stabilizer of R2 1 in so(6) at Z2=0: 6  (so(3)+so(3) has 6)
+     W^(M)_1 (R2 1) = 0
+     [W^(M)_1, R2] q1_1 equals the README formula: True
+     its y1-coefficient (pi+4) Z1^2 + (3pi-4) Z2^2 is positive definite: no real zero except Z = 0
+     control [L_1, R2] q1_2 = 0
+d=1: [K_mu, R2]1 harmonic: True
+     110 non-zero 2x2 minors (binary quadratics in Z1, Z2 over Q(P)); gcd = 1
+     witness pair of minors: resultant (Z2 = 1) = 256*(P - 2)*(55*P**2 - 208*P + 204)*(2037*P**5 - 11610*P**4 + 28384*P**3 - 45728*P**2 + 47616*P - 18432)/854296875 ; at (1, 0): -2*(37*P**2 - 90*P + 56)/225 2*(P - 2)*(7*P - 4)/75
+     => rank 2 for every (Z1 : Z2), complex ratios included (P transcendental): True
+     rank of the six polynomials at {Z1: 2, Z2: 2, lam: 1} : 6
+     rank of the six polynomials at {Z1: 1, Z2: 0, lam: 1} : 6
+     rank of the six polynomials at {Z1: 2, Z2: 2, lam: 0} : 0
+gauge remark: [K_(q1,2), L_1] = K_(q1,3): True ; [K, K] = 0: True  => Ad(exp(-c K_(q1,2))) L_1 = L_1 - c K_(q1,3) exactly, not in so(3)

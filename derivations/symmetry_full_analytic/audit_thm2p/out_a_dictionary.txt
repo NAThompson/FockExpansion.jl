@@ -1,0 +1,22 @@
+1. |w|^2 - w.w = 0
+   w1, w2, w3 in real coordinates: [qx1**2 - qx2**2 + qy1**2 - qy2**2, 2*qx1*qx2 + 2*qy1*qy2, 2*qx1*qy2 - 2*qx2*qy1] (= r1^2 - r2^2, 2 q1.q2, 2 q1^q2)
+2. {J, w_a} = [0, 0, 0]   {J, T} = 0
+3. J on p = dw^T xi: 0
+   |p|^2 - 4|w||xi|^2 on J=0: 0
+   3x3 minors of dw/dq: [2*I*z1*(z1*zb1 + z2*zb2), 2*I*zb1*(z1*zb1 + z2*zb2), 2*I*z2*(z1*zb1 + z2*zb2), 2*I*zb2*(z1*zb1 + z2*zb2)]  (rank 3 iff |w| != 0 and q != 0)
+4. <dw_a, dw_b> / |w| = [[4, 0, 0], [0, 4, 0], [0, 0, 4]]  (conformally flat, factor 4|w|)
+   Xi(q, dw^T xi) - xi: [0, 0, 0]
+   {Xi_a, w_b} (bracket convention: d_p d_q): [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+   {J, Xi_a}: [0, 0, 0]
+   {Xi_a, Xi_b} / J (must be regular: brackets vanish on J = 0): [[0, (z1*zb2 - z2*zb1)/(2*(z1*zb1 + z2*zb2)**3), I*(z1*zb2 + z2*zb1)/(2*(z1*zb1 + z2*zb2)**3)], [(-z1*zb2 + z2*zb1)/(2*(z1*zb1 + z2*zb2)**3), 0, I*(-z1*zb1 + z2*zb2)/(2*(z1*zb1 + z2*zb2)**3)], [I*(-z1*zb2 - z2*zb1)/(2*(z1*zb1 + z2*zb2)**3), I*(z1*zb1 - z2*zb2)/(2*(z1*zb1 + z2*zb2)**3), 0]]
+   T - 2|w||Xi|^2 = -(pi1*z1 + pi2*z2 - pib1*zb1 - pib2*zb2)**2/(2*(z1*zb1 + z2*zb2))  (a multiple of J^2)
+   => for f = f(w, Xi): {T, f} = {2|w||Xi|^2, f}_red mod J; and mod |Xi|^2 the latter is 4|w| Xi.grad_w f
+5. ({T, f} - {2|w||Xi|^2, f}_red) restricted to J = 0, test polynomial f: 0
+6. |xi|^2 on the cone: 0
+   pib1 (theta_+ /2) on the cone - factorised form: 0
+   pib2 on the cone - factorised form: 0
+   pi1 (theta_- /2) on the cone - factorised form: 0
+   pi2 on the cone - factorised form: 0
+   theta_+ = 2a(b z1 + a z2), theta_- = 2b(a zb1 - b zb2): a constant spinor times a q-dependent one;
+   theta_- vanishes identically on a fibre only if zb1 = zb2 = 0 (then r1 = r2 = 0).
+7. D z1 = 2*pib1 = theta_+;  D pib1 = 0  D pi1 = 0

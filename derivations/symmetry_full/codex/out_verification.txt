@@ -1,0 +1,14 @@
+out_search.txt 42 ranks/counts/projections verified
+out_more.txt 32 ranks/counts/projections verified
+out_confirm.txt 12 ranks/counts/projections verified
+out_n3.txt 7 ranks/counts/projections verified
+out_controls.txt completed exact-control run verified
+out_extra_controls.txt completed exact-control run verified
+out_pp_controls.txt completed exact-control run verified
+out_n3_controls.txt completed exact-control run verified
+S all Cartesian Laplacian component identities PASS
+Po all Cartesian Laplacian component identities PASS
+Pe all Cartesian Laplacian component identities PASS
+De all Cartesian Laplacian component identities PASS
+distance-coordinate scalar Laplacian PASS; 370 Cartesian component checks
+93 rank records, all stated counts, and Cartesian identities PASS

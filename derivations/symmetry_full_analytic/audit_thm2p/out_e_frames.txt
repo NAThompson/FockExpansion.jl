@@ -1,0 +1,12 @@
+(1) L on C: [0, 0, 0]  |p|^2 - 2T: 0
+j = 1: (2) D Y = Y C(xi) for both parities: True
+       (3) det Y = 1 * |q1 x q2|^2   (w3^2 = 4|q1 x q2|^2)
+       (4) weights (mod 2) carried on planar configurations: natural block [1], unnatural block [0] -> the two blocks occupy complementary weights: P is diagonal 0/1
+j = 2: (2) D Y = Y C(xi) for both parities: True
+       (3) det Y = -1/3 * |q1 x q2|^6   (w3^2 = 4|q1 x q2|^2)
+       (4) weights (mod 2) carried on planar configurations: natural block [0], unnatural block [1] -> the two blocks occupy complementary weights: P is diagonal 0/1
+j = 3: (2) D Y = Y C(xi) for both parities: True
+       (4) weights (mod 2) carried on planar configurations: natural block [1], unnatural block [0] -> the two blocks occupy complementary weights: P is diagonal 0/1
+
+    P depends on the plane only: P(g q) = P(q) for g in GL(2) mixing (q1, q2), since the natural covariants of
+    g q are combinations of those of q (Sym^j g), and the unnatural ones likewise (det g * Sym^(j-1) g).

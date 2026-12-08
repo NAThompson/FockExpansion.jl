@@ -1,0 +1,44 @@
+planar False exact residue rank 4 nullspace [Matrix([
+[-2],
+[-1],
+[-1],
+[-8],
+[ 1],
+[ 0]]), Matrix([
+[ 4],
+[ 2],
+[ 2],
+[10],
+[ 0],
+[ 1]])]
+independent rows (0, 1, 2, 3) columns (0, 1, 2, 3)
+minor determinant nonzero True
+det mod 1000003 388929
+planar True exact residue rank 2 nullspace [Matrix([
+[-1/10],
+[ -4/5],
+[    1],
+[    0],
+[    0],
+[    0]]), Matrix([
+[98/275],
+[84/275],
+[     0],
+[     1],
+[     0],
+[     0]]), Matrix([
+[413/550],
+[177/275],
+[      0],
+[      0],
+[      1],
+[      0]]), Matrix([
+[7/11],
+[6/11],
+[   0],
+[   0],
+[   0],
+[   1]])]
+independent rows (0, 1) columns (0, 1)
+minor determinant nonzero True
+det mod 1000003 688844

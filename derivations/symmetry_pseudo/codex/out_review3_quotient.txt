@@ -1,0 +1,8 @@
+== (a), (b): identities on C, exact rational points, 40 digits ==
+  (a) D kappa - (i/2) Delta F: 0
+  (b) D k1 - {kappa, V1}: 0
+  (b) D k12 - {kappa, V12}: 0
+
+== (c): ball certificate, det of the 3x3 period matrix of M_Psi ==
+  [E != 0] 2T = [2.25694444444 +/- 4.45e-12];  det = [-26.6695315902 +/- 1.86e-11] + [-213.814804016 +/- 1.90e-10]j;  contains 0: False
+  [E = 0 (null p)] 2T = [+/- 1.25e-59];  det = [11.1253225318 +/- 4.44e-11] + [-55.7087640067 +/- 2.78e-11]j;  contains 0: False

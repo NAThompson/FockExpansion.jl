@@ -109,13 +109,18 @@ momentum degree ≤ 5 modulo the shell only constants pass (★) (helium and (Z�
 B2. Controls: for Z₁ only or (Z₁, Z₂) the test keeps the known symmetries (a − b ≙ h₁ − h₂, ℓ² ≙ L₁², …:
 one-electron energies, angular momentum), and its count is ≥ the §6 count at every order ≤ 5 (necessary only).
 
-## 5. Morales–Ramis corollary (`wannier_mr.py`; argument only, not a complete proof)
+## 5. Remark: Morales–Ramis at the Wannier point (`wannier_mr.py`; argument only; known in substance)
 
 At the Wannier Darboux point r⃗1 = −r⃗2, normalised by V′(c) = c (Z₁ = Z₂ = Z, λ = 1), the nontrivial
 potential-Hessian eigenvalues are λ_W = −8Z/(4Z − 1) and λ_b = 4Z/(4Z − 1) (twice); for Z = 2, 9 − 8λ = 191/7 and
 −1/7. The Morales–Ramis necessary condition for meromorphic Liouville integrability at homogeneity −1 is "9 − 8λ an
-odd square" (Maciejewski–Przybylska–Yoshida (MPY), arXiv:nlin/0701057, Thm 1.1); neither λ satisfies it for
-Z > 5/12; one integral is not Liouville integrability, hence Ziglin. *If* (i) the two normal blocks have joint
+odd square" (their theorem, as stated in Maciejewski–Przybylska–Yoshida (MPY), arXiv:nlin/0701057, Thm 1.1; it
+obstructs Liouville integrability only). 9 − 8λ_b = 1 − 8/(4Z − 1) < 1 fails it for every Z > 1/4;
+9 − 8λ_W = 25 + 16/(4Z − 1) fails it for Z > 5/12 (and for all but a discrete set of Z in (1/4, 5/12)). A published
+proof that classical helium is not integrable by this method exists: Stuchi–López-Castillo–Almeida, J. Math. Phys.
+47 (2006) 093506, after Almeida–López-Castillo–Stuchi, J. Phys. A 36 (2003) 4805 (abstracts only read; their
+Darboux point and whether the nucleus is fixed were not checked), so no novelty is claimed here. One extra
+integral is not Liouville integrability, hence Ziglin. *If* (i) the two normal blocks have joint
 identity component SL(2) × SL(2) (argued from exponents only) and (ii) Ziglin's lemma (MPY Lemma 2.1) applies to the
 reduced system at the collinear configuration (checked numerically only), then L = 0 helium (Z > 5/12, apart from
 exceptional Z where the argument for (i) fails) has no first integral independent of H meromorphic near the
@@ -166,7 +171,7 @@ holds on a nonempty Zariski-open set of couplings containing the computed ones, 
 |---|---|
 | Theorem (𝔽, all orders, Z₁λ ≠ 0, all E; §1–§3) | proved (written proof); formulas verified symbolically; B2 also checked by exact linear algebra to degree 5 |
 | §6: orders ≤ 6, analytic coefficients, sampled couplings (generic base point, Zariski-open couplings) | certified by exact computation |
-| §4 controls; §5 Morales–Ramis corollary | verified by computation; argument only |
+| §4 controls; §5 Morales–Ramis remark | verified by computation; argument only, and known in substance (Stuchi et al. 2006) |
 | order ≥ 7 with coefficients outside 𝔽 (logarithms, non-integer powers, any multivalued analytic coefficient); analytic coefficients at every complex coupling; other mass ratios; non-differential operators | open here (the first: `../symmetry_logs`) |
 
 Review: Codex co-signs the theorem and, within the sampled/generic scope, the §6 certificate (`codex/REVIEW_3.md`);

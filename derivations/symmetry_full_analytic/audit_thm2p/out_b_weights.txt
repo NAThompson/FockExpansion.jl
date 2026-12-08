@@ -1,0 +1,39 @@
+10 conformal Killing vectors: DD v = 0 on the cone: True
+rank-1 CKT of flat C^3: dim of the span of products of CKVs = 10   (C(2n+3,3) = 10)
+rank-2 CKT of flat C^3: dim of the span of products of CKVs = 35   (C(2n+3,3) = 35)
+rank-3 CKT of flat C^3: dim of the span of products of CKVs = 84   (C(2n+3,3) = 84)
+rank-4 CKT of flat C^3: dim of the span of products of CKVs = 165   (C(2n+3,3) = 165)
+rank-5 CKT of flat C^3: dim of the span of products of CKVs = 286   (C(2n+3,3) = 286)
+rank-6 CKT of flat C^3: dim of the span of products of CKVs = 455   (C(2n+3,3) = 455)
+
+d_k(m): dimension of the weight-(+m) planar solutions of degree k  (rows k, columns m)
+  k = 0:    1    0    0    0    0    0    0
+  k = 1:   10    4    1    0    0    0    .
+  k = 2:   35   20   10    4    1    .    .
+(weight -m via theta_+ gives the same dimensions: checked)
+README claims d_k(0) = 1, 10, 35; d_k(1) = 0, 4, 20; d_k(2) = 0, 1, 10.
+
+predicted dim K_k(S -> S') = sum over weights (m', m) of d_k(|m' - m|):
+  S   -> S  : 1, 10, 35
+  S   -> Pe : 1, 10, 35
+  Pe  -> Pe : 1, 10, 35
+  S   -> Po : 0, 8, 40
+  Po  -> Pe : 0, 8, 40
+  S   -> Do : 0, 8, 40
+  Po  -> Po : 2, 22, 90
+  S   -> De : 1, 12, 55
+  Po  -> De : 0, 16, 88
+  Pe  -> De : 1, 12, 55
+  Po  -> Do : 2, 22, 90
+  De  -> De : 3, 34, 147
+  S   -> Fo : 0, 8, 48
+  Po  -> Fo : 2, 24, 112
+
+weight +1, degree 1: lambda = mu/theta_-^1, exact division, coefficients POLYNOMIAL in (z, zb):
+     1/2*z1*a*b + 1/2*z2*a^2
+     z1^2*zb1*a*b - 2*z1^2*zb2*b^2 + z1*zb1*z2*a^2 - 3*z1*z2*zb2*a*b - z2^2*zb2*a^2
+     z1^2*zb1*b^2 + 3*z1*zb1*z2*a*b - z1*z2*zb2*b^2 + 2*zb1*z2^2*a^2 - z2^2*zb2*a*b
+     -1/2*z1*b^2 - 1/2*z2*a*b
+weight +2, degree 1: lambda = mu/theta_-^2, exact division, coefficients POLYNOMIAL in (z, zb):
+     z1^2*b^2 + 2*z1*z2*a*b + z2^2*a^2
+all quotients mu/theta^m are polynomial in the planar Cartesian coordinates (Gauss); saved b_solutions.pkl

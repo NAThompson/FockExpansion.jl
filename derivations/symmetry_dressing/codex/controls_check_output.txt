@@ -1,0 +1,25 @@
+Exact hydrogen Runge–Lenz check; Z=7/3, E=-11/5
+l=0: upper r^0..r^8 PASS; lower annihilates constant seed
+l=1: upper r^0..r^8 PASS; lower r^0..r^8 PASS
+l=2: upper r^0..r^8 PASS; lower r^0..r^8 PASS
+l=3: upper r^0..r^8 PASS; lower r^0..r^8 PASS
+l=4: upper r^0..r^8 PASS; lower r^0..r^8 PASS
+
+Separated control energy-derivative check with nonzero Coulomb charges
+(l1,l2)=(0, 0), k=0: all lower degrees vanish; leading harmonic nonzero PASS
+(l1,l2)=(0, 0), k=1: all lower degrees vanish; leading harmonic nonzero PASS
+(l1,l2)=(0, 0), k=2: all lower degrees vanish; leading harmonic nonzero PASS
+(l1,l2)=(0, 0), k=3: all lower degrees vanish; leading harmonic nonzero PASS
+(l1,l2)=(0, 0), k=4: all lower degrees vanish; leading harmonic nonzero PASS
+(l1,l2)=(1, 0), k=0: all lower degrees vanish; leading harmonic nonzero PASS
+(l1,l2)=(1, 0), k=1: all lower degrees vanish; leading harmonic nonzero PASS
+(l1,l2)=(1, 0), k=2: all lower degrees vanish; leading harmonic nonzero PASS
+(l1,l2)=(1, 0), k=3: all lower degrees vanish; leading harmonic nonzero PASS
+(l1,l2)=(1, 0), k=4: all lower degrees vanish; leading harmonic nonzero PASS
+(l1,l2)=(1, 2), k=0: all lower degrees vanish; leading harmonic nonzero PASS
+(l1,l2)=(1, 2), k=1: all lower degrees vanish; leading harmonic nonzero PASS
+(l1,l2)=(1, 2), k=2: all lower degrees vanish; leading harmonic nonzero PASS
+(l1,l2)=(1, 2), k=3: all lower degrees vanish; leading harmonic nonzero PASS
+(l1,l2)=(1, 2), k=4: all lower degrees vanish; leading harmonic nonzero PASS
+
+All checks passed using exact rational/polynomial arithmetic.

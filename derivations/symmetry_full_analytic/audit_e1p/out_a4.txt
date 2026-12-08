@@ -1,0 +1,15 @@
+dlog r1                       [trivial char]
+   closed: True;  iota_Eul = 1;  line: coeff t^0 = 0, coeff 1/t = 1;  (iota_Eul)(p) = 1;  match: True
+dlog r12                      [trivial char]
+   closed: True;  iota_Eul = 1;  line: coeff t^0 = 0, coeff 1/t = 1;  (iota_Eul)(p) = 1;  match: True
+2dlog r1 - 3dlog r2 + 5dlog r12
+   closed: True;  iota_Eul = 4;  line: coeff t^0 = 0, coeff 1/t = 4;  (iota_Eul)(p) = 4;  match: True
+d(r1 (q2.n)/Q2)               [odd in r1 only; exact in O]
+   closed: True;  iota_Eul = 0;  line: coeff t^0 = 0, coeff 1/t = 0;  (iota_Eul)(p) = 0;  match: True
+d(r1 r12 (q1.q2)/(Q2 Q12))    [odd in r1, r12]
+   closed: True;  iota_Eul = 0;  line: coeff t^0 = 0, coeff 1/t = 0;  (iota_Eul)(p) = 0;  match: True
+dlog r1 + d(r1 r2/Q12)        [mixed]
+   closed: True;  iota_Eul = 1;  line: coeff t^0 = 0, coeff 1/t = 1;  (iota_Eul)(p) = 1;  match: True
+CONTROL not closed: q1.dq1/(r1 r2)
+   closed: False;  iota_Eul = sqrt(x1**2 + x2**2 + x3**2)/sqrt(x4**2 + x5**2 + x6**2);  line: coeff t^0 = 0, coeff 1/t = 3*sqrt(11)/11;  (iota_Eul)(p) = 3*sqrt(11)/11;  match: True
+CONTROL pole through the direction (p1.n = 0): dlog(q1.n): iota_Eul = 1, but pullback to the line = 0  (no 1/t term: the genericity of p is needed)

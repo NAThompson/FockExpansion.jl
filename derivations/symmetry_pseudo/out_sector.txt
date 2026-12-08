@@ -1,0 +1,28 @@
+== 1. kicks on C (plane z = 0): normal components and in-plane rank ==
+  max |K_z| / |K| = 0.0e+00
+  10 planar orbits x 4 in-plane components: singular values / largest = 1.00e+00 1.14e-01 3.17e-02 1.54e-12
+
+== 2. normal-normal Hessian (H11, H12, H22) of I_v on the same planar orbits ==
+  D-invariance: max rel. change along the orbit = 1.3e-13
+  10 orbits x 3: singular values / largest = 1.00e+00 2.67e-02 4.58e-03
+  b H11 - 2c H12 + a H22 (anomaly of pihat itself) on the first orbits: [-10.408822+11.495941j   0.881637 +1.764773j   2.021722 -0.85302j
+   5.21571  -3.776857j]
+  control lam -> second nucleus: {W2, V1} = 0 identically (W2 depends on (q2, p2), V1 on q1): I_v = 0.
+
+== 3. anomaly rule on the free control: sum_i {b_mi, L_i} vs nhat_m (q.p)/(pi N) ==
+  trial 0: sum_i {b_mi, L_i} = [51.60955941 36.87469623 24.4195618 ]
+            nhat (q.p)/(pi N)  = [51.60955949 36.87469629 24.41956184]   |diff| = 1.1e-07
+  trial 1: sum_i {b_mi, L_i} = [ 0.26351381  0.82349215 -0.67214403]
+            nhat (q.p)/(pi N)  = [ 0.26351381  0.82349216 -0.67214403]   |diff| = 1.8e-09
+  trial 2: sum_i {b_mi, L_i} = [ 127.30377398 -129.71334138  196.23811169]
+            nhat (q.p)/(pi N)  = [ 127.30377419 -129.71334159  196.23811202]   |diff| = 4.5e-07
+
+== 4. Class I pole at order hbar Z1 (symbolic) ==
+  d_z^2 W1 |_{z=0} - B1/(|l1|^2 r1) = 0
+  D W1 - (-1/r1) = 0
+
+== 5. reduced transport vs R^6 anomaly (planar orbits, L = 0) ==
+  trial 0: |D k1_1 - {kappa,V1}| = 1.0e-16, |D k1_12 - {kappa,V12}| = 1.9e-16;  period = 4.5585763734-1.1037320302j,  predicted = 4.5585763734-1.1037320302j,  |diff| = 5.2e-15
+  trial 1: |D k1_1 - {kappa,V1}| = 2.1e-15, |D k1_12 - {kappa,V12}| = 9.3e-16;  period = 2.1083251233+1.8862505897j,  predicted = 2.1083251233+1.8862505897j,  |diff| = 1.3e-14
+  trial 2: |D k1_1 - {kappa,V1}| = 3.4e-16, |D k1_12 - {kappa,V12}| = 8.0e-15;  period = -267.7793412713+2.0332667766j,  predicted = -267.7793412713+2.0332667766j,  |diff| = 3.7e-14
+  trial 3: |D k1_1 - {kappa,V1}| = 2.9e-17, |D k1_12 - {kappa,V12}| = 3.2e-14;  period = -55.0100546602+21.8144913209j,  predicted = -55.0100546602+21.8144913209j,  |diff| = 2.1e-14

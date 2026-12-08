@@ -1,0 +1,19 @@
+PASS: D preserves L and the energy shell
+PASS: inverse quotient momenta have q-only denominator N
+PASS: generic collinear L=0 and DN=-R z
+PASS: generic shell fibre has rank-three quadratic part for every E
+PASS: DN=0 meets the nonzero shell fibre, E=-29/10
+PASS: DN=0 meets the nonzero shell fibre, E=0
+PASS: DN=0 meets the nonzero shell fibre, E=15/2
+PASS: M at collinearity is R e_x e_x^T
+PASS: source restricts to (i/2)R h11 and is independent of momentum
+PASS: leading-pole identity k=1
+PASS: leading-pole identity k=2
+PASS: leading-pole identity k=3
+PASS: DN is not a unit on the generic shell, arbitrary E
+PASS: isotropic exception: DN times another linear form equals 2E on shell
+PASS: isotropic DN=0 and shell E=1 are inconsistent
+PASS: zero-energy singular point p=0, q nonzero has Jacobian rank one
+PASS: nonzero zero-energy DN=0 witness is smooth
+PASS: polarization recovers h11,h12,h22
+All independent REVIEW_3 checks passed.

@@ -1,0 +1,36 @@
+[certify.py point, E != 0]  2T = [3.083611111 +/- 1.12e-10]
+    K.p = [+/- 4.77e-13] + [+/- 4.77e-13]j   (max radius of K: 1.8e-13)
+    K.p = [+/- 3.71e-13] + [+/- 3.71e-13]j   (max radius of K: 1.8e-13)
+    K.p = [+/- 3.92e-13] + [+/- 3.92e-13]j   (max radius of K: 1.5e-13)
+    K.p = [+/- 6.52e-13] + [+/- 6.52e-13]j   (max radius of K: 2.5e-13)
+    K.p = [+/- 7.74e-13] + [+/- 7.74e-13]j   (max radius of K: 3.2e-13)
+    det (coordinate 5 dropped) = [0.0383547887 +/- 8.81e-11] + [0.0071635372 +/- 7.05e-11]j;  contains 0: False
+    det (coordinate 0 dropped) = [-0.0511397183 +/- 5.67e-11] + [-0.0095513829 +/- 6.32e-11]j;  contains 0: False
+    (26 s)
+[certify.py point, E = 0 (null p)]  2T = 0
+    K.p = [+/- 7.91e-12] + [+/- 7.91e-12]j   (max radius of K: 1.1e-12)
+    K.p = [+/- 1.78e-12] + [+/- 1.78e-12]j   (max radius of K: 1.5e-13)
+    K.p = [+/- 1.70e-12] + [+/- 1.70e-12]j   (max radius of K: 1.4e-13)
+    K.p = [+/- 4.02e-12] + [+/- 4.02e-12]j   (max radius of K: 3.2e-13)
+    K.p = [+/- 3.78e-11] + [+/- 3.78e-11]j   (max radius of K: 4.1e-12)
+    det (coordinate 5 dropped) = [-6.935181e-10 +/- 9.03e-17] + [-4.643742e-10 +/- 8.53e-17]j;  contains 0: False
+    det (coordinate 0 dropped) = [2.7862e-10 +/- 5.30e-15] + [-4.16111e-10 +/- 8.64e-16]j;  contains 0: False
+    (42 s)
+[my point, E != 0]  2T = [1.474445074 +/- 3.27e-10]
+    K.p = [+/- 2.12e-13] + [+/- 2.12e-13]j   (max radius of K: 1.4e-13)
+    K.p = [+/- 6.96e-14] + [+/- 6.96e-14]j   (max radius of K: 4.6e-14)
+    K.p = [+/- 5.24e-14] + [+/- 5.24e-14]j   (max radius of K: 3.8e-14)
+    K.p = [+/- 1.15e-13] + [+/- 1.15e-13]j   (max radius of K: 7.2e-14)
+    K.p = [+/- 1.60e-12] + [+/- 1.60e-12]j   (max radius of K: 1.3e-12)
+    det (coordinate 5 dropped) = [-110.090357 +/- 5.13e-7] + [-447.9172964 +/- 8.92e-8]j;  contains 0: False
+    det (coordinate 0 dropped) = [-330.2710723 +/- 9.82e-8] + [-1343.751889 +/- 2.30e-7]j;  contains 0: False
+    (12 s)
+[my point, E = 0 (null p)]  2T = 0
+    K.p = [+/- 5.11e-12] + [+/- 5.11e-12]j   (max radius of K: 1.7e-12)
+    K.p = [+/- 4.16e-12] + [+/- 4.16e-12]j   (max radius of K: 5.6e-13)
+    K.p = [+/- 1.15e-12] + [+/- 1.15e-12]j   (max radius of K: 1.4e-13)
+    K.p = [+/- 9.28e-12] + [+/- 9.28e-12]j   (max radius of K: 1.3e-12)
+    K.p = [+/- 9.29e-12] + [+/- 9.29e-12]j   (max radius of K: 1.0e-12)
+    det (coordinate 5 dropped) = [3.1097529e-6 +/- 6.70e-14] + [-2.6911992e-6 +/- 6.62e-14]j;  contains 0: False
+    det (coordinate 0 dropped) = [8.970664e-7 +/- 4.76e-14] + [1.0365843e-6 +/- 4.79e-14]j;  contains 0: False
+    (119 s)

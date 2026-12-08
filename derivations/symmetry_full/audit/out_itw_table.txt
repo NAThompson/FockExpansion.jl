@@ -1,0 +1,79 @@
+Certified upper bounds for the number of intertwiners H_B D = R H_A of order <= n modulo A H_A, analytic near the
+base point (itw_cert.py: nullity mod p of the truncated matrix, high block of full column rank in every run,
+finite-type lemma finite_type_check.py).  Several runs of one entry: all values listed if they differ.
+
+== order n <= 1 ==
+A->B           kin    kin,E       Z1     Z1,E     Z1Z2   Z1Z2,E      lam    lam,E    Z1lam  Z1lam,E  generic    He E0   He E=0
+S->S             7        2        1        1        1        1        1        1        1        1        1        1        1
+S->Po            4        2        1        1        0        0        1        1        0        0        0        0        0
+S->Pe            4        2        1        1        1        1        1        1        0        0        0        0        0
+S->De            1        1        0        0        0        0        0        0        0        0        0        0        0
+S->Do            0        0        0        0        0        0        0        0        0        0        0        0        0
+Po->Po           6        5        2        2        2        2        2        2        1        1        1        1        1
+Pe->Pe           7        2        1        1        1        1        1        1        1        1        1        1        1
+Po->Pe           4        2        1        1        0        0        1        1        0        0        0        0        0
+Pe->Po           4        2        1        1        0        0        1        1        0        0        0        0        0
+Po->S            4        2        1        1        0        0        1        1        0        0        0        0        0
+Pe->S            4        2        1        1        1        1        1        1        0        0        0        0        0
+De->S            1        1        0        0        0        0        0        0        0        0        0        0        0
+Do->S            0        0        0        0        0        0        0        0        0        0        0        0        0
+Do->Do           6        5        2        2        2        2        2        2        1        1        1        1        1
+De->De           6        5        2        2        2        2        2        2        1        1        1        1        1
+Po->De           4        2        1        1        0        0        1        1        0        0        0        0        0
+Po->Do           3        3        1        1        1        1        1        1        0        0        0        0        0
+Pe->De           3        3        1        1        1        1        1        1        0        0        0        0        0
+Pe->Do           4        2        1        1        0        0        1        1        0        0        0        0        0
+De->Do           4        2        1        1        0        0        1        1        0        0        0        0        0
+Do->De           4        2        1        1        0        0        1        1        0        0        0        0        0
+
+== order n <= 2 ==
+A->B           kin    kin,E       Z1     Z1,E     Z1Z2   Z1Z2,E      lam    lam,E    Z1lam  Z1lam,E  generic    He E0   He E=0
+S->S            26        8        3        3        3        3        3        3        1        1        1        1        1
+S->Po           24        8        3        3        2        2        3        3        0        0        0        0        0
+S->Pe           20        5        1        1        1        1        1        1        0        0        0        0        0
+S->De           18       10        2        2        1        1        2        2        0        0        0        0        0
+S->Do           12        4        1        1        0        0        1        1        0        0        0        0        0
+Po->Po          31       20        5        5        4        4        5        5        1        1        1        1        1
+Pe->Pe          26        8        3        3        3        3        3        3        1        1        1        1        1
+Po->Pe          24        8        3        3        2        2        3        3        0        0        0        0        0
+Pe->Po          24        8        3        3        2        2        3        3        0        0        0        0        0
+Po->S           24        8        3        3        2        2        3        3        0        0        0        0        0
+Pe->S           20        5        1        1        1        1        1        1        0        0        0        0        0
+De->S           18       10        2        2        1        1        2        2        0        0        0        0        0
+Do->S           12        4        1        1        0        0        1        1        0        0        0        0        0
+Do->Do          31       20        5        5        4        4        5        5        1        1        1        1        1
+De->De          37       26        6        6        5        5        6        6        1        1        1        1        1
+Po->De          28       14        4        4        2        2        4        4        0        0        0        0        0
+Po->Do          22       15        3        3        2        2        3        3        0        0        0        0        0
+Pe->De          25       12        2        2        1        1        2        2        0        0        0        0        0
+Pe->Do          24        8        3        3        2        2        3        3        0        0        0        0        0
+De->Do          28       14        4        4        2        2        4        4        0        0        0        0        0
+Do->De          28       14        4        4        2        2        4        4        0        0        0        0        0
+
+== order n <= 3 ==
+A->B           kin    kin,E       Z1     Z1,E     Z1Z2   Z1Z2,E      lam    lam,E    Z1lam  Z1lam,E  generic    He E0   He E=0
+S->S            70       16        4        4        3        3        4        4        1        1        1        1        1
+S->Po           80       24        6        6        4        4        6        6        0        0        0        0        0
+S->Pe           60       15        4        4        3        3        4        4        0        0        0        0        0
+S->De           79       29        4        4        1        1        4        4        0        0        0        0        0
+S->Do           56       16        3        3        2        2        3        3        0        0        0        0        0
+Po->Po         108       52       11       11        6        6       11       11        1        1        1        1        1
+Pe->Pe          70       16        4        4        3        3        4        4        1        1        1        1        1
+Po->Pe          80       24        6        6        4        4        6        6        0        0        0        0        0
+Pe->Po          80       24        6        6        4        4        6        6        0        0        0        0        0
+Po->S           80       24        6        6        4        4        6        6        0        0        0        0        0
+Pe->S           60       15        4        4        3        3        4        4        0        0        0        0        0
+De->S           79       29        4        4        1        1        4        4        0        0        0        0        0
+Do->S           56       16        3        3        2        2        3        3        0        0        0        0        0
+Do->Do         108       52       11       11        6        6       11       11        1        1        1        1        1
+De->De         147       80       13       13        7        7       13       13        1        1        1        1        1
+Po->De         116       52       10       10        6        6       10       10        0        0        0        0        0
+Po->Do          89       44        8        8        4        4        8        8        0        0        0        0        0
+Pe->De          94       36        7        7        3        3        7        7        0        0        0        0        0
+Pe->Do          80       24        6        6        4        4        6        6        0        0        0        0        0
+De->Do         116       52       10       10        6        6       10       10        0        0        0        0        0
+Do->De         116       52       10       10        6        6       10       10        0        0        0        0        0
+
+runs parsed: 884; runs without full-rank high block: 0; unparsed lines: 0
+entries with two runs (second base point, p = 65519): 65
+Z1*lam != 0 columns vs prediction (1 if A = B else 0): ALL AGREE

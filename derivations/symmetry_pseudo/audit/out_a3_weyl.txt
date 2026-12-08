@@ -1,0 +1,6 @@
+  G = Lx^2 Ly + Lz^3 + Lx Ly Lz (polynomial), sigma = -1:  n=0: T 8.3e-28 V 0; n=1: T 2.1e-28 V 7.2e-29; n=2: T 6.3e-30 V 1.8e-28; n=3: T 0 V 2.8e-28;
+  G = Lx^2 Ly + Lz^3 + Lx Ly Lz (polynomial), sigma = +1:  n=0: T 8.3e-28 V 0; n=1: T 8.1e+2 V 7.2e-29; n=2: T 0.0 V 3.0e+2; n=3: T 0 V 5.9e-29;
+     (size of a typical second derivative of G at the test points: 467.0)
+  G = 1/Lz, sigma = -1:  n=0: T 0 V 0; n=1: T 5.5e-32 V 2.0e-33; n=2: T 1.1e-31 V 2.1e-33; n=3: T 1.1e-31 V 6.7e-33;
+  G = 1/Lz, sigma = +1:  n=0: T 0 V 0; n=1: T 0.34 V 2.0e-33; n=2: T 0.42 V 0.0071; n=3: T 0.58 V 0.0088;
+     (size of a typical second derivative of G at the test points: 0.091)

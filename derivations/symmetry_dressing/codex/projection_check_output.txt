@@ -1,0 +1,7 @@
+1 mixed projection quadratures verified
+C mixed projection quadratures verified
+A-B mixed projection quadratures verified
+x mixed projection quadratures verified
+y mixed projection quadratures verified
+integrals checked: 32 worst absolute error: 5.5638092e-67
+PASS

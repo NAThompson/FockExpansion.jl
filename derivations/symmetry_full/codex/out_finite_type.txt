@@ -1,0 +1,5 @@
+n 0 derivative degree 1 matrix 3 3 rank_Q 3 kernel 0
+n 1 derivative degree 3 matrix 30 30 rank_Q 30 kernel 0
+n 2 derivative degree 5 matrix 105 105 rank_Q 105 kernel 0
+n 3 derivative degree 7 matrix 252 252 rank_Q 252 kernel 0
+Finite-type symbol injectivity for orders <=3 PASS

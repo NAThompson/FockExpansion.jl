@@ -1,0 +1,67 @@
+T1 frames
+  [PASS] j=1: 3x3 frame invertible at the test point det = -81
+  [PASS] j=1: zeta_a Y = J_a Y with the constant matrices of the harmonic representation 
+  [PASS] j=1: [J_a, J_b] = J_(a x b) 
+  [PASS] j=1: Delta_6 Y = 0 (so c0 = 0) 
+  [PASS] j=1: degrees of the covariants per column [1, 1, 2]
+  [PASS] j=2: 5x5 frame invertible at the test point det = -2125764
+  [PASS] j=2: zeta_a Y = J_a Y with the constant matrices of the harmonic representation 
+  [PASS] j=2: [J_a, J_b] = J_(a x b) 
+  [PASS] j=2: Delta_6 Y = 0 (so c0 = 0) 
+  [PASS] j=2: degrees of the covariants per column [2, 2, 2, 3, 3]
+  [PASS] j=3: 7x7 frame invertible at the test point det = 162679413013056
+  [PASS] j=3: zeta_a Y = J_a Y with the constant matrices of the harmonic representation 
+  [PASS] j=3: [J_a, J_b] = J_(a x b) 
+  [PASS] j=3: Delta_6 Y = 0 (so c0 = 0) 
+  [PASS] j=3: degrees of the covariants per column [3, 3, 3, 3, 4, 4, 4]
+T2 degree -2 right-hand side
+  [PASS] generic 3D point: Delta F + 2 grad F.grad Y Y^-1 = sum I^-1_ab h_ab value [-56/81, -8/81, 4/27]
+  [PASS] planar point (n = e_z): Delta F + 2 grad F.grad Y Y^-1 = sum I^-1_ab h_ab value [2/49, -38/49, -51/49]
+  [PASS] planar: = sum_{a,b in plane} M_ab h_ab / N^2 
+  [PASS] planar: h_nn = 0 
+  [PASS] planar: h_ab is not zero for this F (the test is not vacuous) 
+T3 planar identities
+  [PASS] p = eta_x grad x + eta_y grad y + eta_z grad z has L = 0 (3 parameters = all of Pi_q) 
+  [PASS] D^2 N = 2 pi 
+  [PASS] D[-DM/(2 pi N)] = M/N^2 on L = 0 (a primitive rational in p exists: residue tests are empty) 
+  [PASS] ... and it fails off L = 0 (control) residual -16/147
+  [PASS] collinear q = (X e, Y e): p1 = u e + Y z e', p2 = v e - X z e' solve L = 0 
+  [PASS] D N = -(X^2 + Y^2) z there 
+  [PASS] 2T = u^2 + v^2 + (X^2 + Y^2) z^2 there (rank 3) 
+  [PASS] D[(q1^u)/(l r1)] = -(q1.u)/r1^3 (Coulomb primitive, pole at l = q1^p1 = 0) 
+  [PASS] shears along (2p1,0), (0,2p2), (p2,p1): in ker dL(.,p), rank 3 = dim ker (pi != 0) 
+T4 in-plane rotations
+  [PASS] generated Lie algebra has dimension 4 (gl(2) = u(2)_C inside so(4)) dim 4
+  [PASS] all generators antisymmetric (preserve p1^2 + p2^2) 
+  [PASS] orbit through p = [1, 2, 3, 1] (p.p = 15) has dimension 3 = dim of the planar shell 
+  [PASS] orbit through p = [1, 2, 2*I, I] (p.p = 0) has dimension 3 = dim of the planar shell 
+ALL PASS
+T5 local-ring obstruction (finite test, mod p)
+  [PASS] E=1 k=1 p-degree<=5: 504 unknowns; h forced to 0: rank 312 = 309 + 3; solutions with h = 0: 195 = 195 (b = 0 on C n shell) 
+  [PASS] E=1 k=2 p-degree<=4: 1400 unknowns; h forced to 0: rank 803 = 800 + 3; solutions with h = 0: 600 = 600 (b = 0 on C n shell) 
+  [PASS] E=1 k=3 p-degree<=3: 1960 unknowns; h forced to 0: rank 1193 = 1190 + 3; solutions with h = 0: 770 = 770 (b = 0 on C n shell) 
+  [PASS] E=0 k=1 p-degree<=5: 504 unknowns; h forced to 0: rank 312 = 309 + 3; solutions with h = 0: 195 = 195 (b = 0 on C n shell) 
+  [PASS] E=0 k=2 p-degree<=4: 1400 unknowns; h forced to 0: rank 803 = 800 + 3; solutions with h = 0: 600 = 600 (b = 0 on C n shell) 
+  [PASS] E=0 k=3 p-degree<=3: 1960 unknowns; h forced to 0: rank 1193 = 1190 + 3; solutions with h = 0: 770 = 770 (b = 0 on C n shell) 
+T6 system (3.1)
+  [PASS] j=0: power-series solutions of (3.1) to degree 7: 1-jets extending = 1, 4-jets extending = 1 (expected 1; exact ranks over Q) 
+  [PASS] j=1: power-series solutions of (3.1) to degree 7: 1-jets extending = 6, 4-jets extending = 6 (expected 6; exact ranks over Q) 
+  [PASS] j=1: every row of D(R_n(pi)) solves (3.1); constants do trivially 
+  [PASS] j=1: control, with J -> -J the row D(R_n(pi)) is not a solution 
+  [PASS] j=2: power-series solutions of (3.1) to degree 7: 1-jets extending = 10, 4-jets extending = 10 (expected 10; exact ranks over Q) 
+  [PASS] j=2: every row of D(R_n(pi)) solves (3.1); constants do trivially 
+  [PASS] j=2: control, with J -> -J the row D(R_n(pi)) is not a solution 
+  [PASS] j=3: power-series solutions of (3.1) to degree 6: 1-jets extending = 14, 4-jets extending = 14 (expected 14; exact ranks over Q) 
+  [PASS] j=3: every row of D(R_n(pi)) solves (3.1); constants do trivially 
+  [PASS] j=3: control, with J -> -J the row D(R_n(pi)) is not a solution 
+  [PASS] j=0: commutant dimension 1 
+  [PASS] j=1: commutant dimension 2 
+  [PASS] j=2: commutant dimension 2 
+  [PASS] j=3: commutant dimension 2 
+  [PASS] j=4: commutant dimension 2 
+  [PASS] j=5: commutant dimension 2 
+  [PASS] j=6: commutant dimension 2 
+  [PASS] j=7: commutant dimension 2 
+  [PASS] j=8: commutant dimension 2 
+ALL PASS
+(T1-T4, T5, T6 were run as three separate invocations; T5 takes 36 min, T6 about 15 min)

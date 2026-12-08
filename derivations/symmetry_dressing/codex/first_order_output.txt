@@ -1,0 +1,2 @@
+PASS: all five Phi1 seeds; scalar nuclear squares; all nuclear cross terms; scalar E terms.
+PASS: all pair squares, all vector squares, all vector E terms; full displayed table verified.

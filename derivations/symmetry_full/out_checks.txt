@@ -1,0 +1,126 @@
+checks.py — independent verification of README.md sections 1-4  (sympy 1.14.0, exact arithmetic)
+
+== 1. composition formula and graded equations (README sections 1-2, Step A)
+[PASS] 1a: A∘B = Σ_γ ((−i)^|γ|/γ!) ∂_p^γA ∂_q^γB reproduces the composition of actual operators (n = 2, orders ≤ 2, generic function coefficients, applied to a generic u)
+[PASS] 1b: graded parts of HS − RH with ρ⁰ = s⁰ (generic symbols of p-degree ≤ 2, n = 3): degree d: 0;  d−1: −i[Ds⁰ − m(T−E)], m = i(ρ¹−s¹);  d−2: (T−E)(s²−ρ²) − i[Ds¹ − {s⁰,V} − mV − (i/2)Δ_q s⁰]  (sign of {,}: ∂_p s⁰·∂_q V; the quantum term is +(i/2)Δ_q s⁰)
+[PASS] 1c: sym(H∘L̂_k) = sym(L̂_k∘H) in 6D with the full V (s⁰ = L_k, d = 1, s¹ = 0: the d−2 equation is {L_k, V} = 0)
+       [section 1: 0.9s]
+
+== 2. genericity of the roots on a free orbit q + t p in C^6
+[PASS] 2 2E = −29/5 (E = −2.9): r1², r2², r12², ρ², |q1×q2|² on 3 random Gaussian-rational shell orbits: degrees [2, 2, 2, 2, 4], all discriminants ≠ 0 (simple roots), all 10 pairwise resultants ≠ 0 (distinct roots)
+[PASS] 2 E = 0: r1², r2², r12², ρ², |q1×q2|² on 3 random Gaussian-rational shell orbits: degrees [2, 2, 2, 1, 4], all discriminants ≠ 0 (simple roots), all 10 pairwise resultants ≠ 0 (distinct roots)
+       (discriminants/resultants are polynomial in (q,p) and M_E is irreducible, so one example proves genericity;
+        consequence used in Step A: every nontrivial character, including the w3 one, dies in s⁰ on R^6.)
+[PASS] 2 irreducible: ℓ1·ℓ1 and |q×v|² are irreducible over Q(i) as polynomials in (q,p) (for fixed p they split only after adjoining √a resp. √|v|²): the B2 divisors are irreducible and are not of the form G(q) = 0 or B(p,L) = 0
+       [section 2: 1.1s]
+
+== 3. B1: the formal chain behind the residue argument
+[PASS] 3a: with s⁰ = f(free invariants) + κ(q,p)(T−E) random, m = Dκ, Y = X_{s⁰}; for nucleus 1 (a,B₁,Q₁) and the pair (|v|², q·v, r12²):  Ds⁰ = m(T−E);  D(YG) ≡ Y(DG) + m·DG for G = a,B,Q;  Dτ ≡ m;  D²P ≡ 2Ya;  D³P ≡ 0;  (YV + mV) − D(τV) ≡ −(g/2)P/Q^{3/2} for V = g/√Q  (g = −Z₁: +(Z₁/2)P/Q₁^{3/2};  g = λ: −(λ/2)P/r12³); all mod (T−E)  [('nucleus 1', True, True, True, True, True), ('pair', True, True, True, True, True)]
+[PASS] 3a on C: the same chain on the constraint surface with a NON-invariant extension s⁰ = f + κ(T−E) + Σ_k L_k g_k (g_k arbitrary): all identities hold modulo (T−E, L) (exact, on the parametrised fibre q = α(2p1,0) + β(0,2p2) + γ(p2,p1)): section 3's 'B1 with any extension of λ⁰ off C' is justified  [('nucleus 1', True, True, True, True, True), ('pair', True, True, True, True, True)]
+[PASS] 3b: P/Q^{3/2} dt at t = ∞ on z² = Q (z ~ ±√a t): simple pole with residue ∓P₂/a^{3/2}, P₂ = ½D²P = Ya; so the residues of (Z₁/2)P/Q₁^{3/2} dt are ±(Z₁/2)Ya/a^{3/2} as stated
+       [section 3: 130.1s]
+
+== 4. shears and their invariants
+[PASS] 4a: X_a, X_b, X_c are the constant shears ∂_q along (2p1,0), (0,2p2), (p2,p1) (and do not move p)
+[PASS] 4b: the three shears have rank 3 exactly when π ≠ 0 (all 3×3 minors lie in the ideal (π), and minors = 0 ⇒ π = 0 by Rabinowitsch/Gröbner)
+[PASS] 4c: L (hence L·p1 = −q2·π, L·p2 = q1·π, L·π) and p are invariant under the three shears
+[PASS] 4d: (p, L) are 9 independent functions (Jacobian rank 9); for π ≠ 0 the linear map q ↦ L(q,p) has rank 3 and its kernel is exactly the span of the shears: every fibre of (q,p) ↦ (p,L) is one shear orbit, so shear-invariant functions = functions of (p, L)
+       [section 4: 0.1s]
+
+== 5. transport solutions and the bracket {f, V}
+[PASS] 5a: for constant u, ω (3D vectors):  D[−Z₁ (q1×u)·ℓ1/(|ℓ1|² r1)] = Z₁ (q1·u)/r1³  and  D[λ (q×ω)·(q×v)/(|q×v|² r12)] = −λ (q·ω)/r12³  identically
+[PASS] 5b: for f = f(p, L(q,p)) (4 polynomial f):  Df = 0,  {f, V₁} = ∂_pf·∂_qV₁ = Z₁ (q1·u)/r1³ with u = ∂f/∂p1 at fixed L,  {f, V₁₂} = −λ (q·ω)/r12³ with ω = (∂_{p1} − ∂_{p2})f at fixed L  (V₁ = −Z₁/r1, V₁₂ = λ/r12, {A,B} = ∂_pA·∂_qB − ∂_qA·∂_pB): the L-derivative drops out and the signs of both formulas of section 2 are consistent with 5a
+       [section 5: 0.9s]
+
+== 6. Runge–Lenz control (hydrogen for electron 1)
+[PASS] 6a: Â_k = ½(p̂×L̂ − L̂×p̂)_k − Z q_k/r commutes with −½Δ − Z/r (applied to a generic u(x,y,z))
+[PASS] 6b: symbol dictionary on Â_k: operator = Op(symbol); s⁰ = (p×ℓ)_k (degree 1), s¹ = +i p_k − Z q_k/r (degree 0), sym(H∘Â) = sym(Â∘H); Ds⁰ = 0 and Ds¹ = {s⁰,V} + (i/2)Δ_q s⁰; and the section-2 formula with u = ∂f/∂p at fixed ℓ, f = (p×ℓ)_k, gives exactly s¹₁ = −Z q_k/r (no ambiguity: the r-odd solution is unique)
+       [section 6: 0.9s]
+
+== 7. B2 on R^6
+[PASS] 7i: q1 ↦ q1 + αp1 fixes ℓ1, L (and p, u) and adds α(p1×u)·ℓ1 to (q1×u)·ℓ1;  pair: (q1,q2) ↦ (q1+αv, q2−αv) [the shear X_a + X_b − 2X_c] fixes q×v, L and adds 2α(v×ω)·(q×v) to (q×ω)·(q×v)
+[PASS] 7ii: in the fibre over (p, L): ℓ1 = ℓ1⁰ − γπ along the shear X_c (a line in p1^⊥); (ℓ1+γπ)² has discriminant −4a(ℓ1·p2)², and ℓ1×π = (ℓ1·p2)p1: for a ≠ 0, ℓ1·p2 ≠ 0 (exact Gaussian shell points, E = −2.9 and 0: both ≠ 0) the line meets the null cone of p1^⊥ in two independent null vectors, i.e. both null lines.  Pair: q×v moves along π ⊥ v under X_a, X_b; discriminant −4|v|²((q×v)·p1)², (q×v)×π = ((q×v)·p1)v: same conclusion
+[PASS] 7iii: Lie algebra generated by {rotations of p1 at fixed p2} ∪ {rotations of v at fixed p1+p2}: dimension 15, all antisymmetric (= so(6)); orbit dimension at a shell point: 5 (E = −2.9), 5 (E = 0) = dim M_E (the p1-rotations alone: algebra dim 3, rank 2)
+[PASS] 7iv E = −2.9: polynomials f(p, L), p-degree ≤ 3, total degree ≤ 4, modulo (p1²+p2²−2E) [555 normal forms]: the space with p1×∂f/∂p1 ≡ 0 and v×(∂_{p1}−∂_{p2})f ≡ 0 on the shell has dimension 35; the polynomials in L alone number 35  (0.4s)
+[PASS] 7iv control, nucleus only, E = −2.9: with the nuclear condition only the solution space has dimension 195 = number of monomials p2^β L^γ in the same degree range (195): polynomials in (p1², p2, L), e.g. a − b, survive
+[PASS] 7iv E = 0: polynomials f(p, L), p-degree ≤ 3, total degree ≤ 4, modulo (p1²+p2²−2E) [555 normal forms]: the space with p1×∂f/∂p1 ≡ 0 and v×(∂_{p1}−∂_{p2})f ≡ 0 on the shell has dimension 35; the polynomials in L alone number 35  (0.4s)
+[PASS] 7iv control, nucleus only, E = 0: with the nuclear condition only the solution space has dimension 195 = number of monomials p2^β L^γ in the same degree range (195): polynomials in (p1², p2, L), e.g. a − b, survive
+       pole condition when ℓ1 is itself a variable (section 4, 'Z₁' and 'Z₁, Z₂'): s⁰ = f(p, ℓ1, …), u = ∂f/∂p1 at fixed ℓ1;
+         on {ℓ1·ℓ1 = 0} ∩ {q1×p1 = ℓ1}: q1 = p1×ℓ1/a + αp1, (q1×u)·ℓ1 = (p1·u)(ℓ1·ℓ1)/a + α u·(ℓ1×p1), so the condition is
+         u·(ℓ1×p1) ≡ 0 on {ℓ1·ℓ1 = 0, ℓ1·p1 = 0} ∩ shell   (equivalently u·ℓ1 = 0 there; on the null cone ℓ1×p1 = ±i√a ℓ1).
+[PASS] 7v: identity behind the pole condition with ℓ1 a variable: q1 = p1×ℓ1/a + αp1 solves q1×p1 = ℓ1 (when ℓ1·p1 = 0) and (q1×u)·ℓ1 = (p1·u)(ℓ1·ℓ1)/a − (p1·ℓ1)(ℓ1·u)/a + α u·(ℓ1×p1)
+[PASS] 7vi hydrogen control, degree ≤ 3: f(p, ℓ) of degree ≤ 3 on {ℓ·p = 0, p² = 2E = −1} with u·(ℓ×p) ≡ 0 on ℓ·ℓ = 0: dimension 31 modulo the ideal; span of the polynomials in ℓ and p×ℓ (symbols of U(so(4))): 31; these together with the multiples (ℓ·ℓ)·g(p,ℓ), which pass trivially: 31  [= known algebra]  (0.0s)
+[PASS] 7vi hydrogen control, degree ≤ 4: f(p, ℓ) of degree ≤ 4 on {ℓ·p = 0, p² = 2E = −1} with u·(ℓ×p) ≡ 0 on ℓ·ℓ = 0: dimension 66 modulo the ideal; span of the polynomials in ℓ and p×ℓ (symbols of U(so(4))): 66; these together with the multiples (ℓ·ℓ)·g(p,ℓ), which pass trivially: 66  [= known algebra]  (0.0s)
+[PASS] 7vi hydrogen control, degree ≤ 5: f(p, ℓ) of degree ≤ 5 on {ℓ·p = 0, p² = 2E = −1} with u·(ℓ×p) ≡ 0 on ℓ·ℓ = 0: dimension 130 modulo the ideal; span of the polynomials in ℓ and p×ℓ (symbols of U(so(4))): 123; these together with the multiples (ℓ·ℓ)·g(p,ℓ), which pass trivially: 130  [NECESSARY ONLY: 7 survivors beyond U(so(4)), e.g. (ℓ·ℓ)×(harmonic cubic in p)]  (0.1s)
+[PASS] 7vii (Z₁,Z₂) control, E = −2.9, degree ≤ 2: f(p, ℓ1, ℓ2) of degree ≤ 2 modulo (ℓ1·p1, ℓ2·p2, shell) with both nuclear pole conditions: dimension 35; span of the polynomials in ℓ1, ℓ2, p1×ℓ1, p2×ℓ2, a − b: 35; all known symbols pass: True  (0.1s)
+[PASS] 7vii (Z₁,Z₂) control, E = −2.9, degree ≤ 3: f(p, ℓ1, ℓ2) of degree ≤ 3 modulo (ℓ1·p1, ℓ2·p2, shell) with both nuclear pole conditions: dimension 131; span of the polynomials in ℓ1, ℓ2, p1×ℓ1, p2×ℓ2, a − b: 131; all known symbols pass: True  (1.9s)
+[PASS] 7vii (Z₁,Z₂) control, E = 0, degree ≤ 2: f(p, ℓ1, ℓ2) of degree ≤ 2 modulo (ℓ1·p1, ℓ2·p2, shell) with both nuclear pole conditions: dimension 35; span of the polynomials in ℓ1, ℓ2, p1×ℓ1, p2×ℓ2, a − b: 35; all known symbols pass: True  (0.1s)
+[PASS] 7vii (Z₁,Z₂) control, E = 0, degree ≤ 3: f(p, ℓ1, ℓ2) of degree ≤ 3 modulo (ℓ1·p1, ℓ2·p2, shell) with both nuclear pole conditions: dimension 131; span of the polynomials in ℓ1, ℓ2, p1×ℓ1, p2×ℓ2, a − b: 131; all known symbols pass: True  (1.9s)
+[PASS] 7viii: (Z₁,Z₂) pole conditions on explicit symbols: pass: a − b, (p1×ℓ1)_x, ℓ1_z, ℓ2_x, (p2×ℓ2)_y, L_x L_z, ℓ1_x (p2×ℓ2)_z;  fail: p1x, c = p1·p2, π_z, (p1×ℓ2)_x, p2·ℓ1
+       [section 7: 7.8s]
+
+== 8. symbols of products of L̂ components; P(L) not divisible by T − E
+[PASS] 8a: symbol of L̂_k is L_k (no ordering term); for the ordered products L̂xy, L̂yx, L̂zz, L̂xyz, L̂zxx, L̂yzy, L̂xxyz the part of top degree d = (number of factors) is the product of the symbols and all other parts have lower degree; sym([L̂_x, L̂_y]) = i L_z
+[PASS] 8b: rank of d_p L(q, ·) on T M_E at a shell point: [3, 3] (E = −2.9, E = 0): p ↦ L(q,p) maps M_E dominantly onto C³, so P(L(q,p)) ∈ (T − E) only for P = 0, and a rational P with P∘L polynomial on M_E is a polynomial
+       [section 8: 1.1s]
+
+== 9. calculus on the sector frames
+[PASS] 9a: H(aψ) = a·Hψ − ∇a·∇ψ − ½(Δa)ψ (generic a, ψ, V)
+[PASS] 9b: p = Σ_j ξ_j ∇r_j (p1 = ξ1 q̂1 + ξ3 q̂12, p2 = ξ2 q̂2 − ξ3 q̂12) has L(q,p) = 0: the 3-dimensional fibre of C over q
+[PASS] 9c j=0: frame Y_μi (1×1: μ = harmonic components, i = covariants q1^k q2^(j−k) [parity (−1)^j] and q1^k q2^(j−1−k)(q1×q2) [parity (−1)^(j−1)]): det ≠ 0 at a rational point; E1, E2, q2·∂1, q1·∂2 act by constant matrices, parity-block diagonal; D Y = i Y c¹ on C with i c¹ = ξ1 C_E1/r1 + ξ2 C_E2/r2 + ξ3 (C_E1 + C_E2 − C_P12 − C_P21)/r12 (function of r, ξ only); ΔY = 0 so c⁰ = 0; ζ_aY = 𝒥_aY with constant 𝒥_a, [𝒥_x,𝒥_y] = 𝒥_z, Σ𝒥² = −j(j+1)
+[PASS] 9c j=1: frame Y_μi (3×3: μ = harmonic components, i = covariants q1^k q2^(j−k) [parity (−1)^j] and q1^k q2^(j−1−k)(q1×q2) [parity (−1)^(j−1)]): det ≠ 0 at a rational point; E1, E2, q2·∂1, q1·∂2 act by constant matrices, parity-block diagonal; D Y = i Y c¹ on C with i c¹ = ξ1 C_E1/r1 + ξ2 C_E2/r2 + ξ3 (C_E1 + C_E2 − C_P12 − C_P21)/r12 (function of r, ξ only); ΔY = 0 so c⁰ = 0; ζ_aY = 𝒥_aY with constant 𝒥_a, [𝒥_x,𝒥_y] = 𝒥_z, Σ𝒥² = −j(j+1)
+[PASS] 9c j=2: frame Y_μi (5×5: μ = harmonic components, i = covariants q1^k q2^(j−k) [parity (−1)^j] and q1^k q2^(j−1−k)(q1×q2) [parity (−1)^(j−1)]): det ≠ 0 at a rational point; E1, E2, q2·∂1, q1·∂2 act by constant matrices, parity-block diagonal; D Y = i Y c¹ on C with i c¹ = ξ1 C_E1/r1 + ξ2 C_E2/r2 + ξ3 (C_E1 + C_E2 − C_P12 − C_P21)/r12 (function of r, ξ only); ΔY = 0 so c⁰ = 0; ζ_aY = 𝒥_aY with constant 𝒥_a, [𝒥_x,𝒥_y] = 𝒥_z, Σ𝒥² = −j(j+1)
+[PASS] 9c j=3: frame Y_μi (7×7: μ = harmonic components, i = covariants q1^k q2^(j−k) [parity (−1)^j] and q1^k q2^(j−1−k)(q1×q2) [parity (−1)^(j−1)]): det ≠ 0 at a rational point; E1, E2, q2·∂1, q1·∂2 act by constant matrices, parity-block diagonal; D Y = i Y c¹ on C with i c¹ = ξ1 C_E1/r1 + ξ2 C_E2/r2 + ξ3 (C_E1 + C_E2 − C_P12 − C_P21)/r12 (function of r, ξ only); ΔY = 0 so c⁰ = 0; ζ_aY = 𝒥_aY with constant 𝒥_a, [𝒥_x,𝒥_y] = 𝒥_z, Σ𝒥² = −j(j+1)
+[PASS] 9d: the j = 1 frame is [q2 q1 q1×q2] (columns), det = −|q1×q2|²: invertible off the collinear set; S: Y = 1; P°: columns q1, q2; Pᵉ: column q1×q2
+       sign conventions: H_𝒮 = H_S·1 + C, (Cφ)_k = −Σ_{j,i} M^j_{ki} ∂_jφ_i, ∇Y_i·∇r_j = Σ_k Y_k M^j_{ki}; c¹ = −iΣ_j M^jξ_j; c⁰ = 0.
+       [section 9: 2.2s]
+
+== 10. B2 on the constraint surface C
+[PASS] 10a: on C (p = Σξ_j∇r_j): ℓ1, q×v, q1×q2 are all parallel to π;  (q1×u)·ℓ1/|ℓ1|² = (q1×u)·π/(ℓ1·π) and (q×ω)·(q×v)/|q×v|² = (q×ω)·π/((q×v)·π): simple poles along ℓ1·π = 0, (q×v)·π = 0
+[PASS] 10b: nuclear divisor of C: q1 = αp1, q2 = βp2 (L = 0, ℓ1 = 0, q1×q2 = αβπ ≠ 0), numerator (q1×u)·π = α π·(p1×u);  pair divisor: q1 − q2 = γv, q2 = −γp1 + δ(p1+p2) (L = 0, q×v = 0, q1×q2 = (gamma*(2*delta - gamma))π), numerator (q×ω)·π = γ π·(v×ω): regularity gives π·(p1×∂f/∂p1) = 0 and π·(v×(∂_{p1}−∂_{p2})f) = 0, each on a 8-dimensional (codimension-1) family
+[PASS] 10c: planar slice p ∈ C⁴, p·p = 2E: the two planar rotation fields generate a Lie algebra of dimension 4 (commuting with the complex structure: u(2) ≅ gl(2) ⊂ so(4)); orbit dimension at a Gaussian shell point: 3 (E = −2.9), 3 (E = 0) = dimension of the slice (the two fields alone span 2, 2 directions)
+[PASS] 10d: f = F(π) homogeneous of degree 0 (π_x/π_z, π_xπ_y/π², π_z/√(π·π), …) satisfies both planar conditions identically; f = π_z does not: π·(p1×∂f/∂p1) = −c π_z, π·(v×(∂_{p1}−∂_{p2})f) = −(a−b) π_z (general F: −c π·∇F and −(a−b) π·∇F, Euler)
+       [section 10: 6.4s]
+
+== 11. vertical calculus for F(n̂), n̂ = q1×q2/|q1×q2|
+[PASS] 11a: ∇F·∇r1 = ∇F·∇r2 = ∇F·∇r12 = 0 for F = n_z, n_x n_z, n_z², n_x³ − n_y (symbolic, mod W² = |q1×q2|²): p·∇_qF = 0 on C (p = Σξ_j∇r_j), F(n̂) is constant on free orbits in C; also Σ n_a ζ_a F = 0
+[PASS] 11b: rotation fields Z_a = (e_a×q1, e_a×q2): Z_a·Z_b = I_ab (inertia tensor ρ²1 − q1q1ᵀ − q2q2ᵀ), det I = ρ²|q1×q2|²
+[PASS] 11c: ΔF = Σ_ab (I⁻¹)_ab ζ_aζ_bF and ∇F = Σ_ab (I⁻¹)_ab (ζ_aF) Z_b for the same F (exact at random rational points, W = |q1×q2| kept algebraic)  (4.7s)
+[PASS] 11d: ∇F·∇Y = Σ_ab (I⁻¹)_ab (ζ_aF)(ζ_bY) for Y = q1_x, q2_z, (q1×q2)_y and two j = 2 components (exact at random rational points)
+[PASS] 11e: end to end (j = 1 frame, row F = (n_z, n_xn_z, n_y² − n_x)):  Δ(FY) − FΔY = ΔF·Y + 2∇F·∇Y = Σ_ab (I⁻¹)_ab h_ab Y  with h_ab = ½(ζ_aζ_b + ζ_bζ_a)F + (ζ_aF)𝒥_b + (ζ_bF)𝒥_a (row F, 𝒥 multiplying on the right): the right side of the degree −2 equation is as stated
+       [section 11: 10.6s]
+
+== 12. residues at the collinear configurations of a planar orbit
+[PASS] 12a: planar configuration (plane ⊥ n̂): I⁻¹ = n̂n̂ᵀ/ρ² ⊕ M/N², M = q1q1ᵀ + q2q2ᵀ (2×2), N = q1∧q2 (det M = N²); no mixed n̂–plane entries
+[PASS] 12b: Res_{t₊} m(t)/N(t)² = [m′(t₊)(t₊−t₋) − 2m(t₊)]/(π²(t₊−t₋)³) (README formula, correct) = −(2m₀N₂ − m₁N₁ + 2m₂N₀)/(N₂³(t₊−t₋)³), N = N₀ + N₁t + N₂t², N₂ = π: the residue matrix is a nonzero multiple of the rational matrix 2M₀N₂ − M₁N₁ + 2M₂N₀
+[FAIL] 12c E = −2.9: README claim 'the residue matrices span the symmetric 2×2 matrices': on 5 random Gaussian-rational planar orbits on C ∩ shell (N quadratic, distinct roots) the residue matrices span a space of dimension 0  — THE CLAIM IS FALSE: every residue matrix vanishes (see 12d); corrected argument: 12e
+[FAIL] 12c E = 0: README claim 'the residue matrices span the symmetric 2×2 matrices': on 5 random Gaussian-rational planar orbits on C ∩ shell (N quadratic, distinct roots) the residue matrices span a space of dimension 0  — THE CLAIM IS FALSE: every residue matrix vanishes (see 12d); corrected argument: 12e
+[PASS] 12d: identity: 2M₀N₂ − M₁N₁ + 2M₂N₀ = 2Mπ − (DM)(DN) + (D²M)N ≡ 0 modulo L (planar, symbolic; it is NOT zero off L = 0): the residues of M/N² dt vanish at both collinear points of EVERY orbit in C; explicit primitive D[−DM/(2πN)] = M/N² on C, i.e. κ₀ = −(i/4) Σ h_ab (DM)_ab/(π N) solves Dκ₀ = (i/2)Σ(I⁻¹)_ab h_ab on every orbit, for every h; κ₀ is rational in t but has a pole along π = 0 in the momenta.  The residue argument of README section 3 therefore proves nothing
+[PASS] 12e: corrected argument (replaces the residues): at a collinear configuration q2 = c·q1 the fibre of C is p1 = μq1 − c·p2, and there N = 0, M = (1+c²) q1q1ᵀ, DN = (1+c²) q1∧p2, π = μ q1∧p2.  If κ = A/N^k (A regular, A|_{N=0} ≢ 0), then Dκ = −kA·DN/N^{k+1} + … = (i/2) tr(hM)/N² forces k = 1 and A·DN = −(i/2) tr(hM) on {N = 0} ∩ C ∩ shell, i.e. A = −(i/2) h(q1,q1)/(q1∧p2) (= κ₀N there).  q1∧p2 is a non-constant linear form on the fibre whose zero set meets the shell (p2 = νq1: 2T = |q1|²((μ−cν)² + ν²), any E), while h(q1,q1) does not depend on p: A is a polynomial in the momenta only if h(q1,q1) = 0.  All in-plane directions q1 occur, so h_ab = 0 for a, b ⊥ n̂: (3.1) holds, for every E
+       [section 12: 1.7s]
+
+== 13. the system (3.1): h_ab(n̂) = 0 for a, b ⊥ n̂
+[PASS] 13 remark: h_{n̂n̂} = Σ n_an_b h_ab = 0 for arbitrary F (generic polynomial row, j = 1), but the mixed components h_{n̂t} (t ⊥ n̂) do NOT vanish in general: e.g. j = 0, F = n_z, t = e_x×n̂: h_{n̂t} = −½ζ_{t×n̂}F = n_y/2.  README's 'h_{n̂·} = 0' should read 'h_{n̂n̂} = 0' (harmless: I⁻¹ has no mixed entries on planar configurations, check 12a)
+[PASS] 13a j=1: F(n̂) = D^j(rotation by π about n̂) (matrix of x ↦ 2n̂(n̂·x) − x on the harmonic basis; F² = 1): every row satisfies h_ab = 0 for all a, b ⊥ n̂ (P h P ≡ 0 mod n̂·n̂ = 1, P = 1 − n̂n̂ᵀ); constants satisfy it trivially; and Σ_μ F_μ'μ(n̂(q)) Y_μi(q) = ε_i Y_μ'i(q) identically in q ∈ R^6, ε_i = parity of Y_i [-1, -1, 1]  (0.2s)
+[PASS] 13a j=2: F(n̂) = D^j(rotation by π about n̂) (matrix of x ↦ 2n̂(n̂·x) − x on the harmonic basis; F² = 1): every row satisfies h_ab = 0 for all a, b ⊥ n̂ (P h P ≡ 0 mod n̂·n̂ = 1, P = 1 − n̂n̂ᵀ); constants satisfy it trivially; and Σ_μ F_μ'μ(n̂(q)) Y_μi(q) = ε_i Y_μ'i(q) identically in q ∈ R^6, ε_i = parity of Y_i [1, 1, 1, -1, -1]  (2.4s)
+[PASS] 13a j=3: F(n̂) = D^j(rotation by π about n̂) (matrix of x ↦ 2n̂(n̂·x) − x on the harmonic basis; F² = 1): every row satisfies h_ab = 0 for all a, b ⊥ n̂ (P h P ≡ 0 mod n̂·n̂ = 1, P = 1 − n̂n̂ᵀ); constants satisfy it trivially; and Σ_μ F_μ'μ(n̂(q)) Y_μi(q) = ε_i Y_μ'i(q) identically in q ∈ R^6, ε_i = parity of Y_i [-1, -1, -1, -1, 1, 1, 1]  (22.9s)
+[PASS] 13b j=0: independent determination: formal power-series solutions of (3.1) at a point of S² (stereographic chart, F a row of 1 arbitrary Taylor polynomials of degree ≤ K, equations exact to degree K − 2): dimension {3: 1, 4: 1, 5: 1, 6: 1} (1-jets alone: 3); README: 1  (0.2s)
+[PASS] 13b j=1: independent determination: formal power-series solutions of (3.1) at a point of S² (stereographic chart, F a row of 3 arbitrary Taylor polynomials of degree ≤ K, equations exact to degree K − 2): dimension {3: 6, 4: 6, 5: 6, 6: 6} (1-jets alone: 9); README: 6  (0.1s)
+[PASS] 13b j=2: independent determination: formal power-series solutions of (3.1) at a point of S² (stereographic chart, F a row of 5 arbitrary Taylor polynomials of degree ≤ K, equations exact to degree K − 2): dimension {3: 10, 4: 10, 5: 10, 6: 10} (1-jets alone: 15); README: 10  (0.2s)
+[PASS] 13b j=3: independent determination: formal power-series solutions of (3.1) at a point of S² (stereographic chart, F a row of 7 arbitrary Taylor polynomials of degree ≤ K, equations exact to degree K − 2): dimension {3: 14, 4: 14, 5: 14, 6: 14} (1-jets alone: 21); README: 14  (0.2s)
+       the system is of finite type (all second derivatives are solved for), so the stabilised dimension is the dimension of the
+       space of local analytic solutions; with 13a (explicit solutions c + c′·D(R_n̂(π)), 2(2j+1) of them) it is exactly that space.
+[PASS] 13c j=0: Φ(g) = F(ge_z)D(g) = Σ C_μ,kl D(g)_kl: Λ_α acts on l by C ↦ C𝖩_αᵀ, right multiplication on μ by C ↦ 𝖩_αᵀC, k is a spectator; the system Λ₃Φ = Φ𝖩₃, {Λ_α,Λ_β}Φ = Φ{𝖩_α,𝖩_β} (α,β ∈ {1,2}) is 'C commutes with 𝖩₃, 𝖩₁², 𝖩₂², {𝖩₁,𝖩₂}' (equivalently X₃Φ = 0, (Λ±² − R±²)Φ = 0, (Λ₁²+Λ₂² − R₁² − R₂²)Φ = 0): dimension 1 with the Cartesian 𝒥 of check 9, 1 with the standard spin-0 matrices; spanned by 1 and D(R_z(π)) = (−1)^m; total 2j+1 times this = 1
+[PASS] 13c j=1: Φ(g) = F(ge_z)D(g) = Σ C_μ,kl D(g)_kl: Λ_α acts on l by C ↦ C𝖩_αᵀ, right multiplication on μ by C ↦ 𝖩_αᵀC, k is a spectator; the system Λ₃Φ = Φ𝖩₃, {Λ_α,Λ_β}Φ = Φ{𝖩_α,𝖩_β} (α,β ∈ {1,2}) is 'C commutes with 𝖩₃, 𝖩₁², 𝖩₂², {𝖩₁,𝖩₂}' (equivalently X₃Φ = 0, (Λ±² − R±²)Φ = 0, (Λ₁²+Λ₂² − R₁² − R₂²)Φ = 0): dimension 2 with the Cartesian 𝒥 of check 9, 2 with the standard spin-1 matrices; spanned by 1 and D(R_z(π)) = (−1)^m; total 2j+1 times this = 6
+[PASS] 13c j=2: Φ(g) = F(ge_z)D(g) = Σ C_μ,kl D(g)_kl: Λ_α acts on l by C ↦ C𝖩_αᵀ, right multiplication on μ by C ↦ 𝖩_αᵀC, k is a spectator; the system Λ₃Φ = Φ𝖩₃, {Λ_α,Λ_β}Φ = Φ{𝖩_α,𝖩_β} (α,β ∈ {1,2}) is 'C commutes with 𝖩₃, 𝖩₁², 𝖩₂², {𝖩₁,𝖩₂}' (equivalently X₃Φ = 0, (Λ±² − R±²)Φ = 0, (Λ₁²+Λ₂² − R₁² − R₂²)Φ = 0): dimension 2 with the Cartesian 𝒥 of check 9, 2 with the standard spin-2 matrices; spanned by 1 and D(R_z(π)) = (−1)^m; total 2j+1 times this = 10
+[PASS] 13c j=3: Φ(g) = F(ge_z)D(g) = Σ C_μ,kl D(g)_kl: Λ_α acts on l by C ↦ C𝖩_αᵀ, right multiplication on μ by C ↦ 𝖩_αᵀC, k is a spectator; the system Λ₃Φ = Φ𝖩₃, {Λ_α,Λ_β}Φ = Φ{𝖩_α,𝖩_β} (α,β ∈ {1,2}) is 'C commutes with 𝖩₃, 𝖩₁², 𝖩₂², {𝖩₁,𝖩₂}' (equivalently X₃Φ = 0, (Λ±² − R±²)Φ = 0, (Λ₁²+Λ₂² − R₁² − R₂²)Φ = 0): dimension 2 with the Cartesian 𝒥 of check 9, 2 with the standard spin-3 matrices; spanned by 1 and D(R_z(π)) = (−1)^m; total 2j+1 times this = 14
+       [section 13: 26.3s]
+
+== 14. end-to-end falsification of S = F(n̂) + lower terms in the S sector (j = 0)
+[FAIL] 14a E = −2.9: test as requested — 'Dκ = (i/2)ΔF has a nonzero residue on an explicit planar orbit' (plane ⊥ (1,2,2)/3, L = 0 and p·p = 2E verified; ΔF computed as the 6D Laplacian, = m(t)/N(t)² on the orbit, deg m ≤ 2): residue ∝ 2m₀N₂ − m₁N₁ + 2m₂N₀ = 0 (n_z), 0 (n_x n_z), 0 (n_z²)  — THE RESIDUES VANISH: the equation is solvable on each orbit with κ rational in t (12d); the obstruction is not a residue
+[PASS] 14b E = −2.9: corrected falsification: three orbits on C ∩ shell through the same collinear configuration q⁰ (q2 = −⅔q1, |q1| = 5, plane ⊥ (1,2,2)/3): g₀ := (N²ΔF)(q⁰) = 650/27 (n_z), -208/9 (n_x n_z), 182/27 (n_z²) is the same nonzero number for all momenta, DN(q⁰,p) = (1+c²)|q1|β takes three different values and vanishes at an explicit point of fibre ∩ shell (β = 0).  A solution κ would need (κN)(q⁰,p) = −(i/2)g₀/DN(q⁰,p), which is not a polynomial in the momenta on fibre ∩ shell: no S = F(n̂) + lower terms exists for these F
+[FAIL] 14a E = 0: test as requested — 'Dκ = (i/2)ΔF has a nonzero residue on an explicit planar orbit' (plane ⊥ (1,2,2)/3, L = 0 and p·p = 2E verified; ΔF computed as the 6D Laplacian, = m(t)/N(t)² on the orbit, deg m ≤ 2): residue ∝ 2m₀N₂ − m₁N₁ + 2m₂N₀ = 0 (n_z), 0 (n_x n_z), 0 (n_z²)  — THE RESIDUES VANISH: the equation is solvable on each orbit with κ rational in t (12d); the obstruction is not a residue
+[PASS] 14b E = 0: corrected falsification: three orbits on C ∩ shell through the same collinear configuration q⁰ (q2 = −⅔q1, |q1| = 5, plane ⊥ (1,2,2)/3): g₀ := (N²ΔF)(q⁰) = 650/27 (n_z), -208/9 (n_x n_z), 182/27 (n_z²) is the same nonzero number for all momenta, DN(q⁰,p) = (1+c²)|q1|β takes three different values and vanishes at an explicit point of fibre ∩ shell (β = 0).  A solution κ would need (κN)(q⁰,p) = −(i/2)g₀/DN(q⁰,p), which is not a polynomial in the momenta on fibre ∩ shell: no S = F(n̂) + lower terms exists for these F
+       [section 14: 25.8s]
+
+SUMMARY: 69 PASS, 4 FAIL   FAILED: 12c E = −2.9, 12c E = 0, 14a E = −2.9, 14a E = 0   (total 216s)

@@ -1,0 +1,17 @@
+mask (0, 0, 0) E 0 CKV dimension 28 plus constant
+mask (0, 0, 0) E 1 CKV rank 7 dimension 21 plus constant
+mask (1, 0, 0) E 0 CKV rank 19 dimension 9 plus constant
+mask (1, 0, 0) E 1 CKV rank 19 dimension 9 plus constant
+mask (0, 1, 0) E 0 CKV rank 19 dimension 9 plus constant
+mask (0, 1, 0) E 1 CKV rank 19 dimension 9 plus constant
+mask (0, 0, 1) E 0 CKV rank 19 dimension 9 plus constant
+mask (0, 0, 1) E 1 CKV rank 19 dimension 9 plus constant
+mask (1, 1, 0) E 0 CKV rank 22 dimension 6 plus constant
+mask (1, 1, 0) E 1 CKV rank 22 dimension 6 plus constant
+mask (1, 0, 1) E 0 CKV rank 25 dimension 3 plus constant
+mask (1, 0, 1) E 1 CKV rank 25 dimension 3 plus constant
+mask (0, 1, 1) E 0 CKV rank 25 dimension 3 plus constant
+mask (0, 1, 1) E 1 CKV rank 25 dimension 3 plus constant
+mask (1, 1, 1) E 0 CKV rank 25 dimension 3 plus constant
+mask (1, 1, 1) E 1 CKV rank 25 dimension 3 plus constant
+CKV equations, quantum correction c=2 omega and harmonicity PASS

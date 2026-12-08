@@ -1,0 +1,11 @@
+1. Phi = exp(-kappa r) 1F1(Lambda+1-Z/kappa; 2Lambda+2; 2 kappa r), series to r^7, symbolic l: True
+   c_1 = -Z/(l + 1)   (Phi^1 = -Z r (Lambda+1)^-1),   c_2 = -(E*l + E - Z**2)/((l + 1)*(2*l + 3))
+   poles of c_j(l) in l: -1, -2, -3, -3/2, -4, -5/2, -7/2  (none at l >= 0: no logs)
+2. (d/dr + (l+1)/r - Z/l) F_l = (2l+1) F_(l-1): True
+   control, Z/(l+1) instead of Z/l (must be False): False
+3. (-d/dr + l/r - Z/(l+1)) F_l = gamma_l F_(l+1), gamma_l = (2E(l+1)^2+Z^2)/((2l+3)(l+1)^2): True
+4. l=1: A_k Phi(h) = a Phi(d_k h) + b Phi(K_k h), a = 1, b = 179/2970  [expected a = l = 1, b = gamma_l (l+1)/(2l+1) = 179/2970]: True on 2 (h,k) pairs, degrees <= l+3; control with charge Z+1 (must be False): False
+4. l=2: A_k Phi(h) = a Phi(d_k h) + b Phi(K_k h), a = 2, b = -271/10395  [expected a = l = 2, b = gamma_l (l+1)/(2l+1) = -271/10395]: True on 5 (h,k) pairs, degrees <= l+3; control with charge Z+1 (must be False): False
+4. l=3: A_k Phi(h) = a Phi(d_k h) + b Phi(K_k h), a = 3, b = -901/24948  [expected a = l = 3, b = gamma_l (l+1)/(2l+1) = -901/24948]: True on 5 (h,k) pairs, degrees <= l+3; control with charge Z+1 (must be False): False
+   So on regular solutions of energy E:  Phi grad Phi^-1 = (1/Lambda) x lowering part of Runge-Lenz A,
+   Phi K Phi^-1 = ((2Lambda+1)/((Lambda+1) gamma_Lambda)) x raising part of A: first order in Z, differential on each l.

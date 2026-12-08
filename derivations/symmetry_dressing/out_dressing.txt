@@ -1,0 +1,80 @@
+=== sector S, h = 1 (degree 0) ===
+  Phi^1 [Z1] = Z1 * -r1
+  Phi^1 [Z2] = Z2 * -r2
+  Phi^1 [lam] = lam * r12/2
+  basis of harmonic degree-2 sector polynomials: (r1**2 - r12**2 + r2**2)/2; (r1 - r2)*(r1 + r2)
+  pair Z1 Z1   : residue coefficients [0, 0]   ring solution: yes: r2**2/3
+  pair Z1 Z2   : residue coefficients [0, 0]   ring solution: yes: r1*r2
+  pair Z1 lam  : residue coefficients [(2 - pi)/(3*pi), (-2 + pi)/(6*pi)]   ring solution: NO (ansatz inconsistent)
+  pair Z2 Z2   : residue coefficients [0, 0]   ring solution: yes: r2**2/3
+  pair Z2 lam  : residue coefficients [(2 - pi)/(3*pi), (2 - pi)/(6*pi)]   ring solution: NO (ansatz inconsistent)
+  pair lam lam : residue coefficients [0, 0]   ring solution: yes: r2**2/6
+  pair E       : residue coefficients [0, 0]   
+  R2 h = coefficient of rho^2 ln rho = -lam*(-2 + pi)*(-Z1*r12**2 + 2*Z1*r2**2 + 2*Z2*r1**2 - Z2*r12**2)/(6*pi)
+
+=== sector P°, h = q2 (degree 1) ===
+  Phi^1 [Z1] = Z1 * (0, -r1)
+  Phi^1 [Z2] = Z2 * (0, -r2/2)
+  Phi^1 [lam] = lam * (r12/8, 3*r12/8)
+  basis of harmonic degree-3 sector polynomials: ((3*r1**2 - 5*r2**2)/3, 0); (-r2**2/3, (r1**2 - r12**2 + r2**2)/2); (-5*(r1**2 - r12**2 + r2**2)/2, r2**2); (-3*(r1**2 - r12**2 + r2**2)/2, r1**2)
+  pair Z1 Z1   : residue coefficients [0, 0, 0, 0]   ring solution: yes: ((r1**2 - r12**2 + r2**2)/2, 0)
+  pair Z1 Z2   : residue coefficients [0, 0, 0, 0]   ring solution: yes: (0, r1*r2/2)
+  pair Z1 lam  : residue coefficients [(-8 + 3*pi)/(30*pi), 2*(7 - 3*pi)/(15*pi), (5 - 2*pi)/(15*pi), (-22 + 9*pi)/(30*pi)]   ring solution: NO (ansatz inconsistent)
+  pair Z2 Z2   : residue coefficients [0, 0, 0, 0]   ring solution: yes: ((r1**2 - r12**2 + r2**2)/4, 0)
+  pair Z2 lam  : residue coefficients [(2 - pi)/(15*pi), (2 - pi)/(15*pi), (-2 + pi)/(30*pi), -1/(15*pi)]   ring solution: NO (ansatz inconsistent)
+  pair lam lam : residue coefficients [0, 0, 0, 0]   ring solution: yes: ((9*r1**2 - 9*r12**2 + 11*r2**2)/48, 0)
+  pair E       : residue coefficients [0, 0, 0, 0]   
+  R2 h = coefficient of rho^3 ln rho = (-lam*(pi*Z1*r1**2 - 7*pi*Z1*r12**2 + 16*Z1*r12**2 - 24*Z1*r2**2 + 9*pi*Z1*r2**2 - 24*Z2*r1**2 + 9*pi*Z2*r1**2 - 5*pi*Z2*r12**2 + 16*Z2*r12**2 - 3*pi*Z2*r2**2)/(60*pi), lam*(-8*Z1*r1**2 + 3*pi*Z1*r1**2 - 14*Z1*r12**2 + 6*pi*Z1*r12**2 - 10*pi*Z1*r2**2 + 24*Z1*r2**2 - pi*Z2*r1**2 - 2*Z2*r12**2 + pi*Z2*r12**2)/(30*pi))
+
+=== sector P°, h = q1 (degree 1) ===
+  Phi^1 [Z1] = Z1 * (-r1/2, 0)
+  Phi^1 [Z2] = Z2 * (-r2, 0)
+  Phi^1 [lam] = lam * (3*r12/8, r12/8)
+  basis of harmonic degree-3 sector polynomials: ((3*r1**2 - 5*r2**2)/3, 0); (-r2**2/3, (r1**2 - r12**2 + r2**2)/2); (-5*(r1**2 - r12**2 + r2**2)/2, r2**2); (-3*(r1**2 - r12**2 + r2**2)/2, r1**2)
+  pair Z1 Z1   : residue coefficients [0, 0, 0, 0]   ring solution: yes: (r2**2/6, 0)
+  pair Z1 Z2   : residue coefficients [0, 0, 0, 0]   ring solution: yes: (r1*r2/2, 0)
+  pair Z1 lam  : residue coefficients [(-2 + pi)/(30*pi), (16 - 5*pi)/(30*pi), (2 - pi)/(15*pi), 2*(-2 + pi)/(15*pi)]   ring solution: NO (ansatz inconsistent)
+  pair Z2 Z2   : residue coefficients [0, 0, 0, 0]   ring solution: yes: (r2**2/3, 0)
+  pair Z2 lam  : residue coefficients [(5 - 2*pi)/(15*pi), (16 - 7*pi)/(30*pi), (-8 + 3*pi)/(30*pi), (4 - pi)/(30*pi)]   ring solution: NO (ansatz inconsistent)
+  pair lam lam : residue coefficients [0, 0, 0, 0]   ring solution: yes: ((r1**2 - r12**2 + 3*r2**2)/16, 0)
+  pair E       : residue coefficients [0, 0, 0, 0]   
+  R2 h = coefficient of rho^3 ln rho = (-lam*(-pi*Z1*r12**2 + 2*Z1*r12**2 + pi*Z1*r2**2 - 24*Z2*r1**2 + 10*pi*Z2*r1**2 - 6*pi*Z2*r12**2 + 14*Z2*r12**2 - 3*pi*Z2*r2**2 + 8*Z2*r2**2)/(30*pi), lam*(3*pi*Z1*r1**2 - 16*Z1*r12**2 + 5*pi*Z1*r12**2 - 9*pi*Z1*r2**2 + 24*Z1*r2**2 - 9*pi*Z2*r1**2 + 24*Z2*r1**2 - 16*Z2*r12**2 + 7*pi*Z2*r12**2 - pi*Z2*r2**2)/(60*pi))
+
+=== sector S, h = q1.q2 (degree 2) ===
+  Phi^1 [Z1] = Z1 * -r1*(r1**2 - r12**2 + r2**2)/4
+  Phi^1 [Z2] = Z2 * -r2*(r1**2 - r12**2 + r2**2)/4
+  Phi^1 [lam] = lam * r12*(6*r1**2 - 5*r12**2 + 6*r2**2)/24
+  basis of harmonic degree-4 sector polynomials: (r1 - r2)*(r1 + r2)*(r1**2 - r12**2 + r2**2)/2; -(3*r1**4 - 6*r1**2*r12**2 + 2*r1**2*r2**2 + 3*r12**4 - 6*r12**2*r2**2 + 3*r2**4)/4; -(3*r1**4 - 10*r1**2*r12**2 + 10*r1**2*r2**2 + 5*r12**4 - 10*r12**2*r2**2 + 3*r2**4)/2
+  pair Z1 Z1   : residue coefficients [0, 0, 0]   ring solution: yes: r2**2*(r1**2 - r12**2 + r2**2)/20
+  pair Z1 Z2   : residue coefficients [0, 0, 0]   ring solution: yes: r1*r2*(r1**2 - r12**2 + r2**2)/8
+  pair Z1 lam  : residue coefficients [(-20 + 7*pi)/(30*pi), (-14 + 5*pi)/(20*pi), (14 - 5*pi)/(120*pi)]   ring solution: NO (ansatz inconsistent)
+  pair Z2 Z2   : residue coefficients [0, 0, 0]   ring solution: yes: r2**2*(r1**2 - r12**2 + r2**2)/20
+  pair Z2 lam  : residue coefficients [(20 - 7*pi)/(30*pi), (-14 + 5*pi)/(20*pi), (14 - 5*pi)/(120*pi)]   ring solution: NO (ansatz inconsistent)
+  pair lam lam : residue coefficients [0, 0, 0]   ring solution: yes: (r1**2 - r12**2 + r2**2)*(r1**2 - r12**2 + 5*r2**2)/96
+  pair E       : residue coefficients [0, 0, 0]   
+  R2 h = coefficient of rho^4 ln rho = -lam*(-2*Z1*r1**4 + pi*Z1*r1**4 - 6*pi*Z1*r1**2*r12**2 + 16*Z1*r1**2*r12**2 - 10*pi*Z1*r1**2*r2**2 + 28*Z1*r1**2*r2**2 - 28*Z1*r12**4 + 10*pi*Z1*r12**4 - 34*pi*Z1*r12**2*r2**2 + 96*Z1*r12**2*r2**2 - 82*Z1*r2**4 + 29*pi*Z1*r2**4 - 82*Z2*r1**4 + 29*pi*Z2*r1**4 - 34*pi*Z2*r1**2*r12**2 + 96*Z2*r1**2*r12**2 - 10*pi*Z2*r1**2*r2**2 + 28*Z2*r1**2*r2**2 - 28*Z2*r12**4 + 10*pi*Z2*r12**4 - 6*pi*Z2*r12**2*r2**2 + 16*Z2*r12**2*r2**2 - 2*Z2*r2**4 + pi*Z2*r2**4)/(120*pi)
+
+=== sector S, h = r1^2-r2^2 (degree 2) ===
+  Phi^1 [Z1] = Z1 * -r1*(2*r1**2 - 3*r2**2)/3
+  Phi^1 [Z2] = Z2 * -r2*(3*r1**2 - 2*r2**2)/3
+  Phi^1 [lam] = lam * r12*(r1 - r2)*(r1 + r2)/4
+  basis of harmonic degree-4 sector polynomials: (r1 - r2)*(r1 + r2)*(r1**2 - r12**2 + r2**2)/2; -(3*r1**4 - 6*r1**2*r12**2 + 2*r1**2*r2**2 + 3*r12**4 - 6*r12**2*r2**2 + 3*r2**4)/4; -(3*r1**4 - 10*r1**2*r12**2 + 10*r1**2*r2**2 + 5*r12**4 - 10*r12**2*r2**2 + 3*r2**4)/2
+  pair Z1 Z1   : residue coefficients [0, 0, 0]   ring solution: yes: (r1 - r12)*(r1 + r12)*(r1**2 - r12**2 + 2*r2**2)/6
+  pair Z1 Z2   : residue coefficients [0, 0, 0]   ring solution: yes: 2*r1*r2*(r1 - r2)*(r1 + r2)/3
+  pair Z1 lam  : residue coefficients [(20 - 7*pi)/(15*pi), (14 - 5*pi)/(10*pi), (-14 + 5*pi)/(60*pi)]   ring solution: NO (ansatz inconsistent)
+  pair Z2 Z2   : residue coefficients [0, 0, 0]   ring solution: yes: (3*r1**4 - 6*r1**2*r12**2 + 6*r1**2*r2**2 + 3*r12**4 - 6*r12**2*r2**2 + r2**4)/12
+  pair Z2 lam  : residue coefficients [(20 - 7*pi)/(15*pi), (-14 + 5*pi)/(10*pi), (14 - 5*pi)/(60*pi)]   ring solution: NO (ansatz inconsistent)
+  pair lam lam : residue coefficients [0, 0, 0]   ring solution: yes: (5*r1**4 - 10*r1**2*r12**2 + 10*r1**2*r2**2 + 5*r12**4 - 10*r12**2*r2**2 + r2**4)/80
+  pair E       : residue coefficients [0, 0, 0]   
+  R2 h = coefficient of rho^4 ln rho = lam*(-2*Z1*r1**4 + pi*Z1*r1**4 - 6*pi*Z1*r1**2*r12**2 + 16*Z1*r1**2*r12**2 - 10*pi*Z1*r1**2*r2**2 + 28*Z1*r1**2*r2**2 - 28*Z1*r12**4 + 10*pi*Z1*r12**4 - 34*pi*Z1*r12**2*r2**2 + 96*Z1*r12**2*r2**2 - 82*Z1*r2**4 + 29*pi*Z1*r2**4 - 29*pi*Z2*r1**4 + 82*Z2*r1**4 - 96*Z2*r1**2*r12**2 + 34*pi*Z2*r1**2*r12**2 - 28*Z2*r1**2*r2**2 + 10*pi*Z2*r1**2*r2**2 - 10*pi*Z2*r12**4 + 28*Z2*r12**4 - 16*Z2*r12**2*r2**2 + 6*pi*Z2*r12**2*r2**2 - pi*Z2*r2**4 + 2*Z2*r2**4)/(60*pi)
+
+control (Fock): R2 1 at Z1 = Z2 = Z equals -2 Z lam (pi-2)/(3 pi) q1.q2: True
+   R2 1 for general Z1, Z2: -lam*(-2 + pi)*(-Z1*r12**2 + 2*Z1*r2**2 + 2*Z2*r1**2 - Z2*r12**2)/(6*pi)
+control (Liverts-Barnea): psi42 = (1/2) R2 R2 1 = Z^2 (pi-2)(5pi-14)/(180 pi^2) (rho^4 - 8|q1xq2|^2): True
+   psi42 computed = Z**2*(-14 + 5*pi)*(-2 + pi)*(3*r1**4 - 4*r1**2*r12**2 - 2*r1**2*r2**2 + 2*r12**4 - 4*r12**2*r2**2 + 3*r2**4)/(180*pi**2)
+   control with 5pi-13 (must be False): False
+
+obstruction data (leading parts, independent of the choice of Phi):
+   [d_q1, R2] 1 = d_q1 (R2 1) = (coefficient of q1.q2 in R2 1) q2 + (coefficient of r1^2 - r2^2) 2 q1  != 0 iff (Z1 or Z2) lam != 0
+   R2 q2 = (-lam*(pi*Z1*r1**2 - 7*pi*Z1*r12**2 + 16*Z1*r12**2 - 24*Z1*r2**2 + 9*pi*Z1*r2**2 - 24*Z2*r1**2 + 9*pi*Z2*r1**2 - 5*pi*Z2*r12**2 + 16*Z2*r12**2 - 3*pi*Z2*r2**2)/(60*pi), lam*(-8*Z1*r1**2 + 3*pi*Z1*r1**2 - 14*Z1*r12**2 + 6*pi*Z1*r12**2 - 10*pi*Z1*r2**2 + 24*Z1*r2**2 - pi*Z2*r1**2 - 2*Z2*r12**2 + pi*Z2*r12**2)/(30*pi))
+   R2 q1 = (-lam*(-pi*Z1*r12**2 + 2*Z1*r12**2 + pi*Z1*r2**2 - 24*Z2*r1**2 + 10*pi*Z2*r1**2 - 6*pi*Z2*r12**2 + 14*Z2*r12**2 - 3*pi*Z2*r2**2 + 8*Z2*r2**2)/(30*pi), lam*(3*pi*Z1*r1**2 - 16*Z1*r12**2 + 5*pi*Z1*r12**2 - 9*pi*Z1*r2**2 + 24*Z1*r2**2 - 9*pi*Z2*r1**2 + 24*Z2*r1**2 - 16*Z2*r12**2 + 7*pi*Z2*r12**2 - pi*Z2*r2**2)/(60*pi))

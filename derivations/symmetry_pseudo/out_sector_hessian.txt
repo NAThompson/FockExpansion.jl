@@ -1,0 +1,6 @@
+F = n_x n_y          trial 0: sum X_i b_i = 664.616893+3505.917501j   formula = 664.607916+3505.930021j   rel.diff = 4.3e-06
+F = n_x n_y          trial 1: sum X_i b_i = 0.123464-1.037688j   formula = 0.123454-1.037691j   rel.diff = 9.8e-06
+F = n_z              trial 0: sum X_i b_i = 1.159128-0.108957j   formula = 1.159127-0.108958j   rel.diff = 1.2e-06
+F = n_z              trial 1: sum X_i b_i = 0.013745-0.028876j   formula = 0.013745-0.028876j   rel.diff = 7.4e-07
+F = n_x^3 + n_y n_z  trial 0: sum X_i b_i = 7.821994+7.769379j   formula = 7.822008+7.769400j   rel.diff = 2.3e-06
+F = n_x^3 + n_y n_z  trial 1: sum X_i b_i = 9.590461+19.888939j   formula = 9.590498+19.889015j   rel.diff = 3.8e-06

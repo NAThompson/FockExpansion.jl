@@ -1,0 +1,15 @@
+(1) D(free part) = 0: True
+    Ya on shell nonzero (not shear invariant): True
+    D(Ya) = 0 on shell: True ; D tau = m on shell: True
+    D^2 P = 2 Ya on shell: True ; D^3 P = 0 on shell: True
+    Y(T-E) = 0 on shell (Y tangent to the shell): True
+    pair: D tau = m: True ; D^2 P = 2 Y|v|^2: True
+(2) disc_gamma |l1 - gamma pi|^2 + 4 a (L.p2)^2 == 0: True ; leading coefficient = pi.pi: True
+    shear (p2,p1) moves l1 by: Matrix([[0, 0, 0]]) (= l1 - gamma pi + ... zero means l1 -> l1 - gamma pi)
+(3) kernel of p -> L(q,p) is {(al q1 + ga q2, ga q1 + be q2)}: True
+    Gram determinant of the kinetic form on the kernel = rho^2 |q1 x q2|^2: True
+    E = 7/2: section p(L) = sigma(L) + n0 + (E - |sigma(L)|^2/2) n1, polynomial in L: L(q,p(L)) = L: True; p(L).p(L) = 2E: True
+    E = 0: section p(L) = sigma(L) + n0 + (E - |sigma(L)|^2/2) n1, polynomial in L: L(q,p(L)) = L: True; p(L).p(L) = 2E: True
+(4) rank of d(p, L) on the tangent space of the shell at a rational point: 8 (dim M_E x C^3 = 8)
+(5) L1 * L2 - L1 L2 = -I*k1*x2 - I*l1*y2  (homogeneous of degree 1 in q; the degree-2 part is the product)
+    [L1, L2] = i L3: True

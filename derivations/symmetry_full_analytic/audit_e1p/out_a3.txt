@@ -1,0 +1,13 @@
+expected polynomial invariants, d=3: E!=0: J=1: 7, J=2: 26, J=3: 26+ (see AUDIT);  E=0 (conformal Killing, reduced): J=1: 11, J=2: 46
+ d=3 J=2 E=1 Dq=6 (896x756): truncated kernel 26; image in jets of degree <= m: m=2: 26, m=3: 26, m=4: 26
+ d=3 J=2 E=1 Dq=8 (1920x1485): truncated kernel 26; image in jets of degree <= m: m=2: 26, m=3: 26, m=4: 26, m=5: 26, m=6: 26
+ d=3 J=2 E=1 Dq=10 (3520x2574): truncated kernel 26; image in jets of degree <= m: m=2: 26, m=3: 26, m=4: 26, m=5: 26, m=6: 26
+ d=3 J=2 E=0 Dq=6 (896x756): truncated kernel 46; image in jets of degree <= m: m=2: 33, m=4: 46
+ d=3 J=2 E=0 Dq=8 (1920x1485): truncated kernel 46; image in jets of degree <= m: m=2: 33, m=4: 46, m=5: 46, m=6: 46
+ d=3 J=2 E=0 Dq=10 (3520x2574): truncated kernel 46; image in jets of degree <= m: m=2: 33, m=4: 46, m=5: 46, m=6: 46
+ d=3 J=1 E=1 Dq=7 (756x480): truncated kernel 7; image in jets of degree <= m: m=1: 7, m=2: 7, m=3: 7, m=4: 7
+ d=3 J=1 E=0 Dq=7 (756x480): truncated kernel 11; image in jets of degree <= m: m=1: 8, m=2: 11, m=3: 11, m=4: 11
+ d=3 J=3 E=1 Dq=9 (4125x3520): truncated kernel 70; image in jets of degree <= m: m=3: 70, m=4: 70, m=5: 70
+ d=3 J=3 E=0 Dq=10 (5500x4576): truncated kernel 130; image in jets of degree <= m: m=6: 130, m=7: 130
+ d=4 J=1 E=1 Dq=6 (1764x1050): truncated kernel 11; image in jets of degree <= m: m=1: 11, m=2: 11, m=3: 11
+ d=4 J=2 E=1 Dq=7 (6300x4620): truncated kernel 60; image in jets of degree <= m: m=2: 60, m=3: 60, m=4: 60

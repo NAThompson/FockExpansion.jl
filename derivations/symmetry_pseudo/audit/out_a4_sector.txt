@@ -1,0 +1,53 @@
+== 0. Laplacian of F(nhat(q)) on R^6 against the intrinsic Hessian (generic 3D points) ==
+  F = n_x n_y            max rel. |Lap_q F - formula| = 1.23e-30
+  F = n_z                max rel. |Lap_q F - formula| = 1.61e-30
+  F = n_x^3 + n_y n_z    max rel. |Lap_q F - formula| = 1.43e-30
+  F = 1/(2 + n_x n_z)    max rel. |Lap_q F - formula| = 2.49e-30
+
+== planar sample [E != 0 (mine)]: p1 = ((0.75 + 0.0j), (-0.4 + 0.0j)), p2 = ((0.3333 + 0.0j), (0.7143 + 0.0j)), 2T = (1.3438 + 0.0j) ==
+  orbit (mu = 0.797): |D kappa - (i/2)Lap F| = 5.9e-31, |D k1 - {kappa,V1}| = 3.4e-30, |D k12 - {kappa,V12}| = 2.8e-30
+     normal kicks |K_1z|, |K_2z| = 0.0, 0.0;  K.p = 1.1e-29;  H12 - H21 = 2.2e-17
+     Phi component f11: period = (-3.7888691859277 + 9.3198936590146j),  (i/2P^2) sum H Phi(eps,eps) = (-3.7888691859277 + 9.3198936590146j),  |diff| = 7.8e-17
+     Phi component f12: period = (22.504610190458 - 61.412060888344j),  (i/2P^2) sum H Phi(eps,eps) = (22.504610190458 - 61.412060888344j),  |diff| = 4.7e-16
+     Phi component f22: period = (-39.705901522668 + 93.660467412026j),  (i/2P^2) sum H Phi(eps,eps) = (-39.705901522668 + 93.660467412026j),  |diff| = 7.8e-16
+  orbit (mu = 0.558): |D kappa - (i/2)Lap F| = 2.2e-30, |D k1 - {kappa,V1}| = 1.7e-29, |D k12 - {kappa,V12}| = 1.1e-30
+     normal kicks |K_1z|, |K_2z| = 0.0, 0.0;  K.p = 2.0e-29;  H12 - H21 = 1.3e-16
+     Phi component f11: period = (-7.8630080996725 - 8.3004812375815j),  (i/2P^2) sum H Phi(eps,eps) = (-7.8630080996725 - 8.3004812375815j),  |diff| = 1.0e-16
+     Phi component f12: period = (12.204264193332 + 64.856937138906j),  (i/2P^2) sum H Phi(eps,eps) = (12.204264193332 + 64.856937138906j),  |diff| = 4.3e-16
+     Phi component f22: period = (-22.037897713221 - 79.200481819847j),  (i/2P^2) sum H Phi(eps,eps) = (-22.037897713221 - 79.200481819847j),  |diff| = 4.9e-16
+  orbit (mu = 0.267): |D kappa - (i/2)Lap F| = 1.1e-30, |D k1 - {kappa,V1}| = 4.2e-30, |D k12 - {kappa,V12}| = 7.7e-30
+     normal kicks |K_1z|, |K_2z| = 0.0, 0.0;  K.p = 8.3e-29;  H12 - H21 = 1.9e-16
+     Phi component f11: period = (-56.232840633758 - 28.808626401844j),  (i/2P^2) sum H Phi(eps,eps) = (-56.232840633758 - 28.808626401844j),  |diff| = 3.2e-15
+     Phi component f12: period = (472.55110789807 + 227.5117449831j),  (i/2P^2) sum H Phi(eps,eps) = (472.55110789807 + 227.5117449831j),  |diff| = 2.0e-14
+     Phi component f22: period = (-874.35437163457 - 379.93534021165j),  (i/2P^2) sum H Phi(eps,eps) = (-874.35437163457 - 379.93534021165j),  |diff| = 3.4e-14
+  orbit (mu = 0.466): |D kappa - (i/2)Lap F| = 2.1e-30, |D k1 - {kappa,V1}| = 1.4e-29, |D k12 - {kappa,V12}| = 2.9e-29
+     normal kicks |K_1z|, |K_2z| = 0.0, 0.0;  K.p = 7.0e-30;  H12 - H21 = 8.5e-17
+     Phi component f11: period = (-12.026626681351 - 5.5615675283403j),  (i/2P^2) sum H Phi(eps,eps) = (-12.026626681351 - 5.5615675283403j),  |diff| = 8.4e-17
+     Phi component f12: period = (61.06817160191 + 29.535190463566j),  (i/2P^2) sum H Phi(eps,eps) = (61.06817160191 + 29.535190463566j),  |diff| = 4.7e-16
+     Phi component f22: period = (-87.785973736093 - 67.606604279925j),  (i/2P^2) sum H Phi(eps,eps) = (-87.785973736093 - 67.606604279925j),  |diff| = 9.7e-16
+  in-plane kicks (orbits x 4): singular values / largest: 1.0 0.104 0.00191 9.57e-32
+  det of (H11, H12, H22) over the first three orbits = (-112136.0874 + 9694.232412j)   (det / prod row max = 0.0238)
+
+== planar sample [E = 0 (mine, null p)]: p1 = ((2.0 + 0.0j), (1.0 + 0.0j)), p2 = ((1.0 + 2.0j), (1.112 - 1.799j)), 2T = (1.9722e-31 + 3.9443e-31j) ==
+  orbit (mu = 0.682): |D kappa - (i/2)Lap F| = 1.1e-31, |D k1 - {kappa,V1}| = 4.0e-32, |D k12 - {kappa,V12}| = 2.1e-31
+     normal kicks |K_1z|, |K_2z| = 0.0, 0.0;  K.p = 3.8e-31;  H12 - H21 = 4.4e-22
+     Phi component f11: period = (0.0012342653952174 - 0.015097851734133j),  (i/2P^2) sum H Phi(eps,eps) = (0.0012342653952174 - 0.015097851734133j),  |diff| = 8.8e-21
+     Phi component f12: period = (-0.038230102618911 + 0.0081010570447513j),  (i/2P^2) sum H Phi(eps,eps) = (-0.038230102618911 + 0.0081010570447513j),  |diff| = 2.3e-20
+     Phi component f22: period = (0.011746806398459 + 0.021828563743797j),  (i/2P^2) sum H Phi(eps,eps) = (0.011746806398459 + 0.021828563743797j),  |diff| = 1.5e-20
+  orbit (mu = 0.678): |D kappa - (i/2)Lap F| = 3.6e-31, |D k1 - {kappa,V1}| = 6.1e-32, |D k12 - {kappa,V12}| = 4.2e-32
+     normal kicks |K_1z|, |K_2z| = 0.0, 0.0;  K.p = 3.9e-31;  H12 - H21 = 7.5e-21
+     Phi component f11: period = (0.0095842188222672 + 0.0060733986282327j),  (i/2P^2) sum H Phi(eps,eps) = (0.0095842188222672 + 0.0060733986282327j),  |diff| = 6.5e-21
+     Phi component f12: period = (0.0068819102784051 - 0.030437699949864j),  (i/2P^2) sum H Phi(eps,eps) = (0.0068819102784051 - 0.030437699949864j),  |diff| = 1.7e-20
+     Phi component f22: period = (-0.022217691556094 + 0.0015726769415884j),  (i/2P^2) sum H Phi(eps,eps) = (-0.022217691556094 + 0.0015726769415884j),  |diff| = 1.0e-20
+  orbit (mu = 0.411): |D kappa - (i/2)Lap F| = 1.7e-31, |D k1 - {kappa,V1}| = 1.8e-32, |D k12 - {kappa,V12}| = 1.6e-31
+     normal kicks |K_1z|, |K_2z| = 0.0, 0.0;  K.p = 2.3e-30;  H12 - H21 = 1.4e-19
+     Phi component f11: period = (0.14995235896514 - 0.0082697613321191j),  (i/2P^2) sum H Phi(eps,eps) = (0.14995235896514 - 0.0082697613321191j),  |diff| = 4.0e-19
+     Phi component f12: period = (-0.11070803437482 - 0.36744779933858j),  (i/2P^2) sum H Phi(eps,eps) = (-0.11070803437482 - 0.36744779933858j),  |diff| = 1.0e-18
+     Phi component f22: period = (-0.20949735826888 + 0.12769080803858j),  (i/2P^2) sum H Phi(eps,eps) = (-0.20949735826888 + 0.12769080803858j),  |diff| = 6.5e-19
+  orbit (mu = 0.516): |D kappa - (i/2)Lap F| = 2.2e-31, |D k1 - {kappa,V1}| = 1.4e-32, |D k12 - {kappa,V12}| = 2.1e-32
+     normal kicks |K_1z|, |K_2z| = 0.0, 0.0;  K.p = 4.9e-31;  H12 - H21 = 5.4e-21
+     Phi component f11: period = (0.017843527561133 + 0.0068866638448085j),  (i/2P^2) sum H Phi(eps,eps) = (0.017843527561133 + 0.0068866638448085j),  |diff| = 1.1e-20
+     Phi component f12: period = (0.0032056756031312 - 0.047486801676048j),  (i/2P^2) sum H Phi(eps,eps) = (0.0032056756031312 - 0.047486801676048j),  |diff| = 3.0e-20
+     Phi component f22: period = (-0.029522118598422 + 0.0065123426986207j),  (i/2P^2) sum H Phi(eps,eps) = (-0.029522118598422 + 0.0065123426986207j),  |diff| = 2.0e-20
+  in-plane kicks (orbits x 4): singular values / largest: 1.0 0.0614 0.0269 8.06e-32
+  det of (H11, H12, H22) over the first three orbits = (-0.0003636768589 + 0.0003405460778j)   (det / prod row max = 0.026)

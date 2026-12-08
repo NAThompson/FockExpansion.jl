@@ -1,0 +1,9 @@
+n=0: y-degree 1: 3 x 3, rank over Q 3, kernel 0  injective
+n=1: y-degree 3: 30 x 30, rank over Q 30, kernel 0  injective
+      control y-degree 2: kernel 3 (> 0 expected)
+n=2: y-degree 5: 105 x 105, rank over Q 105, kernel 0  injective
+      control y-degree 4: kernel 5 (> 0 expected)
+n=3: y-degree 7: 252 x 252, rank over Q 252, kernel 0  injective
+      control y-degree 6: kernel 7 (> 0 expected)
+n=4: y-degree 9: 495 x 495, rank over Q 495, kernel 0  injective
+      control y-degree 8: kernel 9 (> 0 expected)

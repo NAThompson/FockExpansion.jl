@@ -1,0 +1,51 @@
+seed 1          pair Z1 Z1   : residue zero
+seed 1          pair Z1 Z2   : residue zero
+seed 1          pair Z1 lam  : residue NONZERO
+seed 1          pair Z2 Z2   : residue zero
+seed 1          pair Z2 lam  : residue NONZERO
+seed 1          pair lam lam : residue zero
+seed 1          pair E       : residue zero
+   => only Z1 lam, Z2 lam resonate; R2 h equals README/out_dressing.txt exactly: True
+seed q2         pair Z1 Z1   : residue zero
+seed q2         pair Z1 Z2   : residue zero
+seed q2         pair Z1 lam  : residue NONZERO
+seed q2         pair Z2 Z2   : residue zero
+seed q2         pair Z2 lam  : residue NONZERO
+seed q2         pair lam lam : residue zero
+seed q2         pair E       : residue zero
+   => only Z1 lam, Z2 lam resonate; R2 h equals README/out_dressing.txt exactly: True
+seed q1         pair Z1 Z1   : residue zero
+seed q1         pair Z1 Z2   : residue zero
+seed q1         pair Z1 lam  : residue NONZERO
+seed q1         pair Z2 Z2   : residue zero
+seed q1         pair Z2 lam  : residue NONZERO
+seed q1         pair lam lam : residue zero
+seed q1         pair E       : residue zero
+   => only Z1 lam, Z2 lam resonate; R2 h equals README/out_dressing.txt exactly: True
+seed q1.q2      pair Z1 Z1   : residue zero
+seed q1.q2      pair Z1 Z2   : residue zero
+seed q1.q2      pair Z1 lam  : residue NONZERO
+seed q1.q2      pair Z2 Z2   : residue zero
+seed q1.q2      pair Z2 lam  : residue NONZERO
+seed q1.q2      pair lam lam : residue zero
+seed q1.q2      pair E       : residue zero
+   => only Z1 lam, Z2 lam resonate; R2 h equals README/out_dressing.txt exactly: True
+seed r1^2-r2^2  pair Z1 Z1   : residue zero
+seed r1^2-r2^2  pair Z1 Z2   : residue zero
+seed r1^2-r2^2  pair Z1 lam  : residue NONZERO
+seed r1^2-r2^2  pair Z2 Z2   : residue zero
+seed r1^2-r2^2  pair Z2 lam  : residue NONZERO
+seed r1^2-r2^2  pair lam lam : residue zero
+seed r1^2-r2^2  pair E       : residue zero
+   => only Z1 lam, Z2 lam resonate; R2 h equals README/out_dressing.txt exactly: True
+R2 1 = -lam*(-2 + pi)*(-Z1*r12**2 + 2*Z1*r2**2 + 2*Z2*r1**2 - Z2*r12**2)/(6*pi)
+R2 1 == -lam(pi-2)/(3pi) [(Z1+Z2) q1.q2 - (Z1-Z2)(r1^2-r2^2)/2]: True
+quadrature: coefficient of q1.q2 in the Z1 lam residue of seed 1 = -0.12112674254414  exact (2-pi)/(3pi) = -0.12112674254414
+
+control: pair residue of two centres at angle chi (seed 1), components on q1.q2 and r1^2 - r2^2
+   chi = 0 (same centre)   : -1.66492268307e-22 -6.74047402586e-23
+   chi = pi/2 (commuting)  : -3.46505561338e-17                0.0
+   chi = pi/6              :   -0.0869162301174   -0.0752561680904
+   chi = pi/3              :    -0.199817398389   -0.0576554483641
+   chi = 3pi/4 (r1, r12)   :     0.171299082072    -0.085649541036
+   helium value at 3pi/4 expected: -(1/sqrt2)... compare (pi-2)/(3pi) =  0.121126742544 , (pi-2)/(6pi) = 0.0605633712721

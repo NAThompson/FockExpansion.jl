@@ -1,0 +1,8 @@
+hydrogen 1F1 closed form, symbolic l, to r^10: True
+lowering ladder: True   raising ladder: True
+   control gamma with (2l+1) in place of (2l+3) (must be False): False
+   poles of c_j(l): [-11/2, -5, -9/2, -4, -7/2, -3, -5/2, -2, -3/2, -1] (all negative: no resonance on regular solutions)
+Runge-Lenz A psi_l = l grad_Phi psi_l + gamma_l (l+1)/(2l+1) K_Phi psi_l, generic solution, symbolic l: True True
+two nuclei (lam = 0), seed 1: (Phi1 x Phi2) Phi_E seed solves H psi = 0 through degree 6, no logs: True
+two nuclei (lam = 0), seed q1.q2: (Phi1 x Phi2) Phi_E seed solves H psi = 0 through degree 6, no logs: True
+   solvability: divisor (2m+j)(2m+j+2l+1) vanishes only at m = j = 0 (normalization) -> recursion never resonant
