@@ -1,0 +1,3 @@
+plane 0: conics smooth [True, True, True]; pairwise (4 simple points, no triple point, disjoint at infinity) [(True, True, True), (True, True, True), (True, True, True)]; transversal to L_inf [True, True, True]; nodal: True
+plane 1: conics smooth [True, True, True]; pairwise (4 simple points, no triple point, disjoint at infinity) [(True, True, True), (True, True, True), (True, True, True)]; transversal to L_inf [True, True, True]; nodal: True
+plane 2: conics smooth [True, True, True]; pairwise (4 simple points, no triple point, disjoint at infinity) [(True, True, True), (True, True, True), (True, True, True)]; transversal to L_inf [True, True, True]; nodal: True

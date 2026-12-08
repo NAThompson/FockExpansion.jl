@@ -1,0 +1,41 @@
+prime 998244353; every nullity is an upper bound for the true dimension; predictions are exhibited subspaces (lower bounds)
+deg_p <= 2, deg_L <= 1, E = 7/2: 112 candidates
+   nuclear : pass test 44, satisfy p1 x u = 0: 44, both 44; predicted 44  -> B2 nuclear OK
+   pair    : pass test 44, satisfy v x om = 0: 44, both 44; predicted 44  -> B2 pair OK
+   nuclear + pair tests: 8;  f = P(L) on M_E: 8;  all together 8; predicted 8  -> only P(L) mod (T - E)
+deg_p <= 2, deg_L <= 1, E = 0: 112 candidates
+   nuclear : pass test 44, satisfy p1 x u = 0: 44, both 44; predicted 44  -> B2 nuclear OK
+   pair    : pass test 44, satisfy v x om = 0: 44, both 44; predicted 44  -> B2 pair OK
+   nuclear + pair tests: 8;  f = P(L) on M_E: 8;  all together 8; predicted 8  -> only P(L) mod (T - E)
+deg_p <= 2, deg_L <= 2, E = 7/2: 280 candidates
+   nuclear : pass test 110, satisfy p1 x u = 0: 110, both 110; predicted 110  -> B2 nuclear OK
+   pair    : pass test 110, satisfy v x om = 0: 110, both 110; predicted 110  -> B2 pair OK
+   nuclear + pair tests: 20;  f = P(L) on M_E: 20;  all together 20; predicted 20  -> only P(L) mod (T - E)
+deg_p <= 2, deg_L <= 2, E = 0: 280 candidates
+   nuclear : pass test 110, satisfy p1 x u = 0: 110, both 110; predicted 110  -> B2 nuclear OK
+   pair    : pass test 110, satisfy v x om = 0: 110, both 110; predicted 110  -> B2 pair OK
+   nuclear + pair tests: 20;  f = P(L) on M_E: 20;  all together 20; predicted 20  -> only P(L) mod (T - E)
+deg_p <= 3, deg_L <= 1, E = 7/2: 336 candidates
+   nuclear : pass test 108, satisfy p1 x u = 0: 108, both 108; predicted 108  -> B2 nuclear OK
+   pair    : pass test 108, satisfy v x om = 0: 108, both 108; predicted 108  -> B2 pair OK
+   nuclear + pair tests: 32;  f = P(L) on M_E: 32;  all together 32; predicted 32  -> only P(L) mod (T - E)
+deg_p <= 3, deg_L <= 1, E = 0: 336 candidates
+   nuclear : pass test 108, satisfy p1 x u = 0: 108, both 108; predicted 108  -> B2 nuclear OK
+   pair    : pass test 108, satisfy v x om = 0: 108, both 108; predicted 108  -> B2 pair OK
+   nuclear + pair tests: 32;  f = P(L) on M_E: 32;  all together 32; predicted 32  -> only P(L) mod (T - E)
+deg_p <= 3, deg_L <= 2, E = 7/2: 840 candidates
+   nuclear : pass test 270, satisfy p1 x u = 0: 270, both 270; predicted 270  -> B2 nuclear OK
+   pair    : pass test 270, satisfy v x om = 0: 270, both 270; predicted 270  -> B2 pair OK
+   nuclear + pair tests: 80;  f = P(L) on M_E: 80;  all together 80; predicted 80  -> only P(L) mod (T - E)
+deg_p <= 3, deg_L <= 2, E = 0: 840 candidates
+   nuclear : pass test 270, satisfy p1 x u = 0: 270, both 270; predicted 270  -> B2 nuclear OK
+   pair    : pass test 270, satisfy v x om = 0: 270, both 270; predicted 270  -> B2 pair OK
+   nuclear + pair tests: 80;  f = P(L) on M_E: 80;  all together 80; predicted 80  -> only P(L) mod (T - E)
+deg_p <= 4, deg_L <= 1, E = 7/2: 840 candidates
+   nuclear : pass test 252, satisfy p1 x u = 0: 252, both 252; predicted 252  -> B2 nuclear OK
+   pair    : pass test 252, satisfy v x om = 0: 252, both 252; predicted 252  -> B2 pair OK
+   nuclear + pair tests: 116;  f = P(L) on M_E: 116;  all together 116; predicted 116  -> only P(L) mod (T - E)
+deg_p <= 4, deg_L <= 1, E = 0: 840 candidates
+   nuclear : pass test 252, satisfy p1 x u = 0: 252, both 252; predicted 252  -> B2 nuclear OK
+   pair    : pass test 252, satisfy v x om = 0: 252, both 252; predicted 252  -> B2 pair OK
+   nuclear + pair tests: 116;  f = P(L) on M_E: 116;  all together 116; predicted 116  -> only P(L) mod (T - E)

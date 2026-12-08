@@ -1,0 +1,30 @@
+Z1 Po operator 0 exact identity PASS
+Z1 Po operator 1 exact identity PASS
+Z1 Po operator 2 exact identity PASS
+Z1 Po operator 3 exact identity PASS
+Z1 Po operator 4 exact identity PASS
+Z1 Po independent exact operators 5
+Z1 Pe operator 0 exact identity PASS
+Z1 Pe operator 1 exact identity PASS
+Z1 Pe operator 2 exact identity PASS
+Z1 Pe independent exact operators 3
+Z1Z2 Po operator 0 exact identity PASS
+Z1Z2 Po operator 1 exact identity PASS
+Z1Z2 Po operator 2 exact identity PASS
+Z1Z2 Po operator 3 exact identity PASS
+Z1Z2 Po independent exact operators 4
+Z1Z2 Pe operator 0 exact identity PASS
+Z1Z2 Pe operator 1 exact identity PASS
+Z1Z2 Pe operator 2 exact identity PASS
+Z1Z2 Pe independent exact operators 3
+lambda Po operator 0 exact identity PASS
+lambda Po operator 1 exact identity PASS
+lambda Po operator 2 exact identity PASS
+lambda Po operator 3 exact identity PASS
+lambda Po operator 4 exact identity PASS
+lambda Po independent exact operators 5
+lambda Pe operator 0 exact identity PASS
+lambda Pe operator 1 exact identity PASS
+lambda Pe operator 2 exact identity PASS
+lambda Pe independent exact operators 3
+Matching P->P control lower bounds PASS

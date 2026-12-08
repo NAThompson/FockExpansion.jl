@@ -1,0 +1,1 @@
+PASS: all output bases harmonic; all electron-exchange projection identities; log radial residual; each reduced-resolvent mode residual.

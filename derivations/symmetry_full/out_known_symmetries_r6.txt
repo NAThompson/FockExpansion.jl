@@ -1,0 +1,9 @@
+known symmetries: rank of the principal symbols modulo |xi|^2, by exact order; cumulative = lower bound
+(rank modulo p = 2305843009213693951; lower bound for the rank over Q)
+kinetic only, E = 0              generators: 28 of order 1, 0 of order 2;  by order 0..3: [1, 28, 300, 1925];  order <= n: [1, 29, 329, 2254]
+kinetic only, E != 0             generators: 21 of order 1, 0 of order 2;  by order 0..3: [1, 21, 195, 1155];  order <= n: [1, 22, 217, 1372]
+Z1 only                          generators: 9 of order 1, 3 of order 2;  by order 0..3: [1, 9, 47, 182];  order <= n: [1, 10, 57, 239]
+Z1, Z2 (lam = 0)                 generators: 6 of order 1, 7 of order 2;  by order 0..3: [1, 6, 28, 96];  order <= n: [1, 7, 35, 131]
+lam only                         generators: 9 of order 1, 3 of order 2;  by order 0..3: [1, 9, 47, 182];  order <= n: [1, 10, 57, 239]
+Z1, lam (Z2 = 0)                 generators: 3 of order 1, 0 of order 2;  by order 0..3: [1, 3, 6, 10];  order <= n: [1, 4, 10, 20]
+helium / generic (Z1, Z2, lam)   generators: 3 of order 1, 0 of order 2;  by order 0..3: [1, 3, 6, 10];  order <= n: [1, 4, 10, 20]

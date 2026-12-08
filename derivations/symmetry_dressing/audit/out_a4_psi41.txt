@@ -1,0 +1,12 @@
+1. Z^2 part of psi41 (closed form psi41_z2): (Delta_S + 32) z2 = ladder source, ForwardDiff Hessian
+   (α,θ) = (0.7, 1.1): residual 1.0547118733938987e-15
+   (α,θ) = (1.5, 0.3): residual -3.3306690738754696e-16
+   (α,θ) = (2.3, 2.0): residual -1.249000902703301e-16
+   (α,θ) = (0.2, 2.9): residual 4.2327252813834093e-16
+   (α,θ) = (2.9, 0.4): residual -1.2212453270876722e-15
+2. solvability at k = 4 (needs psi30 and psi20: the full recursion, not R2)
+   Z=2.0 E=-2.9037 a21=0.17 Y40: with repo constants -9.882846058263679e-12;  control without harmonic part -0.30952338021066433;  with only the R2 (a21) term -0.38695104835768995
+   Z=2.0 E=-2.9037 a21=0.17 Y42: with repo constants 1.0012862502015371e-11;  control without harmonic part 0.2553578501607252;  with only the R2 (a21) term 0.2166440160872158
+   Z=1.0 E=-0.5277 a21=-0.4 Y40: with repo constants 1.8780163566044584e-13;  control without harmonic part -0.16507793407211319;  with only the R2 (a21) term -0.07398655978150084
+   Z=1.0 E=-0.5277 a21=-0.4 Y42: with repo constants -1.743642846584786e-13;  control without harmonic part -0.02699926387493566;  with only the R2 (a21) term 0.018546423270370125
+julia --project=. derivations/symmetry_dressing/audit/a4_psi41.jl  5.75s user 2.00s system 115% cpu 6.729 total

@@ -1,0 +1,9 @@
+PASS independent H1 W commutator: -lambda**2*(P - 2)*(x1*y2 - x2*y1)*(P*Z1**2*x0 - P*Z1**2*y0 + 22*P*Z1*Z2*x0 + P*Z2**2*x0 - 3*P*Z2**2*y0 - 4*Z1**2*x0 - 4*Z1**2*y0 - 56*Z1*Z2*x0 - 4*Z2**2*x0 + 4*Z2**2*y0)/(90*P**2)
+K coefficient matrix shape: (16, 2) gcd of nonzero 2x2 minors over Q(P)[Z1,Z2]: 1
+axis ranks: 2 2
+projective minors gcd: 1
+independent R2 h (Z1=Z2=1, lambda=1): -8*C*(-291*A**2 + 96*pi*A**2 - 483*pi*A*B + 1482*A*B - 291*B**2 + 96*pi*B**2 - 1112*C**2 + 357*pi*C**2)/(315*pi)
+basis: [A*B*C - 5*C**3/3, A**2*C + B**2*C - 14*C**3/3, A**2*B - A*B**2 - 3*A*C**2 + 3*B*C**2, A**3 - 21*A*C**2 - B**3 + 21*B*C**2] coefficients: [8*(-494 + 161*pi)/(105*pi), 8*(97 - 32*pi)/(105*pi), 0, 0]
+PASS independent psi63 agrees exactly
+transmutation m=0: [1, -1, 1/3, -1/18, 1/180] m=1: [1, -2/3, 1/6, -1/45, 1/540]
+PASS all TASK_2 independent checks

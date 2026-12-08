@@ -1,0 +1,8 @@
+PASS d=6 rank-one prolongation, x-degree 2: 120 x 126, rank 120, nullity 6
+PASS d=6 rank-one prolongation, x-degree 3: 420 x 336, rank 336, nullity 0
+PASS conjugation/intertwiner: irrational power
+PASS conjugation/intertwiner: exponential
+PASS actual S -> P-even top symbol h=(xy-z^2)^(-1/2)
+     zeroth remainder = (x+y)/(2(xy-z^2)^(3/2)); not an intertwiner
+PASS Euler contraction and generic-infinity residue of odd primitive
+PASS angular-symbol independence section, including E=0 (v != 0)

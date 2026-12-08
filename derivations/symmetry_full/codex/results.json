@@ -1,0 +1,2513 @@
+[
+  {
+    "target": "Po",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "0",
+      "0",
+      "-3"
+    ],
+    "rows": 810,
+    "cols": 616,
+    "rank": 615,
+    "highcols": 554,
+    "highrank": 554,
+    "nullity": 1,
+    "lowcols": 62,
+    "projected": 1,
+    "seconds": 0.53
+  },
+  {
+    "target": "Po",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "0",
+      "0",
+      "-3"
+    ],
+    "rows": 2926,
+    "cols": 2538,
+    "rank": 2535,
+    "highcols": 2126,
+    "highrank": 2126,
+    "nullity": 3,
+    "lowcols": 412,
+    "projected": 3,
+    "seconds": 6.275
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "0",
+      "0",
+      "-3"
+    ],
+    "rows": 405,
+    "cols": 308,
+    "rank": 307,
+    "highcols": 277,
+    "highrank": 277,
+    "nullity": 1,
+    "lowcols": 31,
+    "projected": 1,
+    "seconds": 0.193
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "0",
+      "0",
+      "-3"
+    ],
+    "rows": 1463,
+    "cols": 1269,
+    "rank": 1268,
+    "highcols": 1063,
+    "highrank": 1063,
+    "nullity": 1,
+    "lowcols": 206,
+    "projected": 1,
+    "seconds": 1.525
+  },
+  {
+    "target": "De",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "0",
+      "0",
+      "-3"
+    ],
+    "rows": 1215,
+    "cols": 924,
+    "rank": 924,
+    "highcols": 831,
+    "highrank": 831,
+    "nullity": 0,
+    "lowcols": 93,
+    "projected": 0,
+    "seconds": 0.816
+  },
+  {
+    "target": "De",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "0",
+      "0",
+      "-3"
+    ],
+    "rows": 4389,
+    "cols": 3807,
+    "rank": 3805,
+    "highcols": 3189,
+    "highrank": 3189,
+    "nullity": 2,
+    "lowcols": 618,
+    "projected": 2,
+    "seconds": 17.018
+  },
+  {
+    "target": "Po",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "0",
+      "-3"
+    ],
+    "rows": 810,
+    "cols": 616,
+    "rank": 616,
+    "highcols": 554,
+    "highrank": 554,
+    "nullity": 0,
+    "lowcols": 62,
+    "projected": 0,
+    "seconds": 0.516
+  },
+  {
+    "target": "Po",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "0",
+      "-3"
+    ],
+    "rows": 2926,
+    "cols": 2538,
+    "rank": 2536,
+    "highcols": 2126,
+    "highrank": 2126,
+    "nullity": 2,
+    "lowcols": 412,
+    "projected": 2,
+    "seconds": 6.502
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "0",
+      "-3"
+    ],
+    "rows": 405,
+    "cols": 308,
+    "rank": 307,
+    "highcols": 277,
+    "highrank": 277,
+    "nullity": 1,
+    "lowcols": 31,
+    "projected": 1,
+    "seconds": 0.206
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "0",
+      "-3"
+    ],
+    "rows": 1463,
+    "cols": 1269,
+    "rank": 1268,
+    "highcols": 1063,
+    "highrank": 1063,
+    "nullity": 1,
+    "lowcols": 206,
+    "projected": 1,
+    "seconds": 1.552
+  },
+  {
+    "target": "De",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "0",
+      "-3"
+    ],
+    "rows": 1215,
+    "cols": 924,
+    "rank": 924,
+    "highcols": 831,
+    "highrank": 831,
+    "nullity": 0,
+    "lowcols": 93,
+    "projected": 0,
+    "seconds": 0.897
+  },
+  {
+    "target": "De",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "0",
+      "-3"
+    ],
+    "rows": 4389,
+    "cols": 3807,
+    "rank": 3806,
+    "highcols": 3189,
+    "highrank": 3189,
+    "nullity": 1,
+    "lowcols": 618,
+    "projected": 1,
+    "seconds": 17.079
+  },
+  {
+    "target": "Po",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "0",
+      "0",
+      "1",
+      "-3"
+    ],
+    "rows": 810,
+    "cols": 616,
+    "rank": 615,
+    "highcols": 554,
+    "highrank": 554,
+    "nullity": 1,
+    "lowcols": 62,
+    "projected": 1,
+    "seconds": 0.506
+  },
+  {
+    "target": "Po",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "0",
+      "0",
+      "1",
+      "-3"
+    ],
+    "rows": 2926,
+    "cols": 2538,
+    "rank": 2535,
+    "highcols": 2126,
+    "highrank": 2126,
+    "nullity": 3,
+    "lowcols": 412,
+    "projected": 3,
+    "seconds": 6.526
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "0",
+      "0",
+      "1",
+      "-3"
+    ],
+    "rows": 405,
+    "cols": 308,
+    "rank": 307,
+    "highcols": 277,
+    "highrank": 277,
+    "nullity": 1,
+    "lowcols": 31,
+    "projected": 1,
+    "seconds": 0.208
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "0",
+      "0",
+      "1",
+      "-3"
+    ],
+    "rows": 1463,
+    "cols": 1269,
+    "rank": 1268,
+    "highcols": 1063,
+    "highrank": 1063,
+    "nullity": 1,
+    "lowcols": 206,
+    "projected": 1,
+    "seconds": 1.567
+  },
+  {
+    "target": "De",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "0",
+      "0",
+      "1",
+      "-3"
+    ],
+    "rows": 1215,
+    "cols": 924,
+    "rank": 924,
+    "highcols": 831,
+    "highrank": 831,
+    "nullity": 0,
+    "lowcols": 93,
+    "projected": 0,
+    "seconds": 0.836
+  },
+  {
+    "target": "De",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "0",
+      "0",
+      "1",
+      "-3"
+    ],
+    "rows": 4389,
+    "cols": 3807,
+    "rank": 3805,
+    "highcols": 3189,
+    "highrank": 3189,
+    "nullity": 2,
+    "lowcols": 618,
+    "projected": 2,
+    "seconds": 16.616
+  },
+  {
+    "target": "Po",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "-3"
+    ],
+    "rows": 810,
+    "cols": 616,
+    "rank": 616,
+    "highcols": 554,
+    "highrank": 554,
+    "nullity": 0,
+    "lowcols": 62,
+    "projected": 0,
+    "seconds": 0.525
+  },
+  {
+    "target": "Po",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "-3"
+    ],
+    "rows": 2926,
+    "cols": 2538,
+    "rank": 2538,
+    "highcols": 2126,
+    "highrank": 2126,
+    "nullity": 0,
+    "lowcols": 412,
+    "projected": 0,
+    "seconds": 6.645
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "-3"
+    ],
+    "rows": 405,
+    "cols": 308,
+    "rank": 308,
+    "highcols": 277,
+    "highrank": 277,
+    "nullity": 0,
+    "lowcols": 31,
+    "projected": 0,
+    "seconds": 0.217
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "-3"
+    ],
+    "rows": 1463,
+    "cols": 1269,
+    "rank": 1269,
+    "highcols": 1063,
+    "highrank": 1063,
+    "nullity": 0,
+    "lowcols": 206,
+    "projected": 0,
+    "seconds": 1.6
+  },
+  {
+    "target": "De",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "-3"
+    ],
+    "rows": 1215,
+    "cols": 924,
+    "rank": 924,
+    "highcols": 831,
+    "highrank": 831,
+    "nullity": 0,
+    "lowcols": 93,
+    "projected": 0,
+    "seconds": 0.889
+  },
+  {
+    "target": "De",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "-3"
+    ],
+    "rows": 4389,
+    "cols": 3807,
+    "rank": 3807,
+    "highcols": 3189,
+    "highrank": 3189,
+    "nullity": 0,
+    "lowcols": 618,
+    "projected": 0,
+    "seconds": 17.274
+  },
+  {
+    "target": "Po",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "-7"
+    ],
+    "rows": 810,
+    "cols": 616,
+    "rank": 616,
+    "highcols": 554,
+    "highrank": 554,
+    "nullity": 0,
+    "lowcols": 62,
+    "projected": 0,
+    "seconds": 0.534
+  },
+  {
+    "target": "Po",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "-7"
+    ],
+    "rows": 2926,
+    "cols": 2538,
+    "rank": 2538,
+    "highcols": 2126,
+    "highrank": 2126,
+    "nullity": 0,
+    "lowcols": 412,
+    "projected": 0,
+    "seconds": 6.841
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "-7"
+    ],
+    "rows": 405,
+    "cols": 308,
+    "rank": 308,
+    "highcols": 277,
+    "highrank": 277,
+    "nullity": 0,
+    "lowcols": 31,
+    "projected": 0,
+    "seconds": 0.239
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "-7"
+    ],
+    "rows": 1463,
+    "cols": 1269,
+    "rank": 1269,
+    "highcols": 1063,
+    "highrank": 1063,
+    "nullity": 0,
+    "lowcols": 206,
+    "projected": 0,
+    "seconds": 1.844
+  },
+  {
+    "target": "De",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "-7"
+    ],
+    "rows": 1215,
+    "cols": 924,
+    "rank": 924,
+    "highcols": 831,
+    "highrank": 831,
+    "nullity": 0,
+    "lowcols": 93,
+    "projected": 0,
+    "seconds": 0.966
+  },
+  {
+    "target": "De",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "-7"
+    ],
+    "rows": 4389,
+    "cols": 3807,
+    "rank": 3807,
+    "highcols": 3189,
+    "highrank": 3189,
+    "nullity": 0,
+    "lowcols": 618,
+    "projected": 0,
+    "seconds": 17.602
+  },
+  {
+    "target": "Po",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "0"
+    ],
+    "rows": 810,
+    "cols": 616,
+    "rank": 616,
+    "highcols": 554,
+    "highrank": 554,
+    "nullity": 0,
+    "lowcols": 62,
+    "projected": 0,
+    "seconds": 0.513
+  },
+  {
+    "target": "Po",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "0"
+    ],
+    "rows": 2926,
+    "cols": 2538,
+    "rank": 2538,
+    "highcols": 2126,
+    "highrank": 2126,
+    "nullity": 0,
+    "lowcols": 412,
+    "projected": 0,
+    "seconds": 6.513
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "0"
+    ],
+    "rows": 405,
+    "cols": 308,
+    "rank": 308,
+    "highcols": 277,
+    "highrank": 277,
+    "nullity": 0,
+    "lowcols": 31,
+    "projected": 0,
+    "seconds": 0.242
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "0"
+    ],
+    "rows": 1463,
+    "cols": 1269,
+    "rank": 1269,
+    "highcols": 1063,
+    "highrank": 1063,
+    "nullity": 0,
+    "lowcols": 206,
+    "projected": 0,
+    "seconds": 1.662
+  },
+  {
+    "target": "De",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "0"
+    ],
+    "rows": 1215,
+    "cols": 924,
+    "rank": 924,
+    "highcols": 831,
+    "highrank": 831,
+    "nullity": 0,
+    "lowcols": 93,
+    "projected": 0,
+    "seconds": 0.896
+  },
+  {
+    "target": "De",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "0"
+    ],
+    "rows": 4389,
+    "cols": 3807,
+    "rank": 3807,
+    "highcols": 3189,
+    "highrank": 3189,
+    "nullity": 0,
+    "lowcols": 618,
+    "projected": 0,
+    "seconds": 17.137
+  },
+  {
+    "target": "Po",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "0"
+    ],
+    "rows": 810,
+    "cols": 616,
+    "rank": 616,
+    "highcols": 554,
+    "highrank": 554,
+    "nullity": 0,
+    "lowcols": 62,
+    "projected": 0,
+    "seconds": 0.528
+  },
+  {
+    "target": "Po",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "0"
+    ],
+    "rows": 2926,
+    "cols": 2538,
+    "rank": 2538,
+    "highcols": 2126,
+    "highrank": 2126,
+    "nullity": 0,
+    "lowcols": 412,
+    "projected": 0,
+    "seconds": 6.693
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "0"
+    ],
+    "rows": 405,
+    "cols": 308,
+    "rank": 308,
+    "highcols": 277,
+    "highrank": 277,
+    "nullity": 0,
+    "lowcols": 31,
+    "projected": 0,
+    "seconds": 0.231
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "0"
+    ],
+    "rows": 1463,
+    "cols": 1269,
+    "rank": 1269,
+    "highcols": 1063,
+    "highrank": 1063,
+    "nullity": 0,
+    "lowcols": 206,
+    "projected": 0,
+    "seconds": 1.758
+  },
+  {
+    "target": "De",
+    "source": "S",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "0"
+    ],
+    "rows": 1215,
+    "cols": 924,
+    "rank": 924,
+    "highcols": 831,
+    "highrank": 831,
+    "nullity": 0,
+    "lowcols": 93,
+    "projected": 0,
+    "seconds": 0.92
+  },
+  {
+    "target": "De",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "0"
+    ],
+    "rows": 4389,
+    "cols": 3807,
+    "rank": 3807,
+    "highcols": 3189,
+    "highrank": 3189,
+    "nullity": 0,
+    "lowcols": 618,
+    "projected": 0,
+    "seconds": 17.232
+  },
+  {
+    "target": "Po",
+    "source": "Po",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "0",
+      "0",
+      "-3"
+    ],
+    "rows": 1620,
+    "cols": 1232,
+    "rank": 1230,
+    "highcols": 1108,
+    "highrank": 1108,
+    "nullity": 2,
+    "lowcols": 124,
+    "projected": 2,
+    "seconds": 1.732
+  },
+  {
+    "target": "Po",
+    "source": "Po",
+    "n": 2,
+    "D": 7,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "0",
+      "0",
+      "-3"
+    ],
+    "rows": 3972,
+    "cols": 3632,
+    "rank": 3627,
+    "highcols": 2808,
+    "highrank": 2808,
+    "nullity": 5,
+    "lowcols": 824,
+    "projected": 5,
+    "seconds": 14.602
+  },
+  {
+    "target": "Pe",
+    "source": "Pe",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "0",
+      "0",
+      "-3"
+    ],
+    "rows": 405,
+    "cols": 308,
+    "rank": 307,
+    "highcols": 277,
+    "highrank": 277,
+    "nullity": 1,
+    "lowcols": 31,
+    "projected": 1,
+    "seconds": 0.215
+  },
+  {
+    "target": "Pe",
+    "source": "Pe",
+    "n": 2,
+    "D": 7,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "0",
+      "0",
+      "-3"
+    ],
+    "rows": 993,
+    "cols": 908,
+    "rank": 905,
+    "highcols": 702,
+    "highrank": 702,
+    "nullity": 3,
+    "lowcols": 206,
+    "projected": 3,
+    "seconds": 1.035
+  },
+  {
+    "target": "Po",
+    "source": "Po",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "0",
+      "-3"
+    ],
+    "rows": 1620,
+    "cols": 1232,
+    "rank": 1230,
+    "highcols": 1108,
+    "highrank": 1108,
+    "nullity": 2,
+    "lowcols": 124,
+    "projected": 2,
+    "seconds": 1.71
+  },
+  {
+    "target": "Po",
+    "source": "Po",
+    "n": 2,
+    "D": 7,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "0",
+      "-3"
+    ],
+    "rows": 3972,
+    "cols": 3632,
+    "rank": 3628,
+    "highcols": 2808,
+    "highrank": 2808,
+    "nullity": 4,
+    "lowcols": 824,
+    "projected": 4,
+    "seconds": 14.185
+  },
+  {
+    "target": "Pe",
+    "source": "Pe",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "0",
+      "-3"
+    ],
+    "rows": 405,
+    "cols": 308,
+    "rank": 307,
+    "highcols": 277,
+    "highrank": 277,
+    "nullity": 1,
+    "lowcols": 31,
+    "projected": 1,
+    "seconds": 0.241
+  },
+  {
+    "target": "Pe",
+    "source": "Pe",
+    "n": 2,
+    "D": 7,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "0",
+      "-3"
+    ],
+    "rows": 993,
+    "cols": 908,
+    "rank": 905,
+    "highcols": 702,
+    "highrank": 702,
+    "nullity": 3,
+    "lowcols": 206,
+    "projected": 3,
+    "seconds": 1.088
+  },
+  {
+    "target": "Po",
+    "source": "Po",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "0",
+      "0",
+      "1",
+      "-3"
+    ],
+    "rows": 1620,
+    "cols": 1232,
+    "rank": 1230,
+    "highcols": 1108,
+    "highrank": 1108,
+    "nullity": 2,
+    "lowcols": 124,
+    "projected": 2,
+    "seconds": 1.641
+  },
+  {
+    "target": "Po",
+    "source": "Po",
+    "n": 2,
+    "D": 7,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "0",
+      "0",
+      "1",
+      "-3"
+    ],
+    "rows": 3972,
+    "cols": 3632,
+    "rank": 3627,
+    "highcols": 2808,
+    "highrank": 2808,
+    "nullity": 5,
+    "lowcols": 824,
+    "projected": 5,
+    "seconds": 14.128
+  },
+  {
+    "target": "Pe",
+    "source": "Pe",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "0",
+      "0",
+      "1",
+      "-3"
+    ],
+    "rows": 405,
+    "cols": 308,
+    "rank": 307,
+    "highcols": 277,
+    "highrank": 277,
+    "nullity": 1,
+    "lowcols": 31,
+    "projected": 1,
+    "seconds": 0.199
+  },
+  {
+    "target": "Pe",
+    "source": "Pe",
+    "n": 2,
+    "D": 7,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "0",
+      "0",
+      "1",
+      "-3"
+    ],
+    "rows": 993,
+    "cols": 908,
+    "rank": 905,
+    "highcols": 702,
+    "highrank": 702,
+    "nullity": 3,
+    "lowcols": 206,
+    "projected": 3,
+    "seconds": 1.081
+  },
+  {
+    "target": "Po",
+    "source": "Po",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "-3"
+    ],
+    "rows": 1620,
+    "cols": 1232,
+    "rank": 1231,
+    "highcols": 1108,
+    "highrank": 1108,
+    "nullity": 1,
+    "lowcols": 124,
+    "projected": 1,
+    "seconds": 1.823
+  },
+  {
+    "target": "Po",
+    "source": "Po",
+    "n": 2,
+    "D": 7,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "-3"
+    ],
+    "rows": 3972,
+    "cols": 3632,
+    "rank": 3631,
+    "highcols": 2808,
+    "highrank": 2808,
+    "nullity": 1,
+    "lowcols": 824,
+    "projected": 1,
+    "seconds": 14.676
+  },
+  {
+    "target": "Pe",
+    "source": "Pe",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "-3"
+    ],
+    "rows": 405,
+    "cols": 308,
+    "rank": 307,
+    "highcols": 277,
+    "highrank": 277,
+    "nullity": 1,
+    "lowcols": 31,
+    "projected": 1,
+    "seconds": 0.238
+  },
+  {
+    "target": "Pe",
+    "source": "Pe",
+    "n": 2,
+    "D": 7,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "-3"
+    ],
+    "rows": 993,
+    "cols": 908,
+    "rank": 907,
+    "highcols": 702,
+    "highrank": 702,
+    "nullity": 1,
+    "lowcols": 206,
+    "projected": 1,
+    "seconds": 1.21
+  },
+  {
+    "target": "Po",
+    "source": "Po",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "-7"
+    ],
+    "rows": 1620,
+    "cols": 1232,
+    "rank": 1231,
+    "highcols": 1108,
+    "highrank": 1108,
+    "nullity": 1,
+    "lowcols": 124,
+    "projected": 1,
+    "seconds": 1.839
+  },
+  {
+    "target": "Po",
+    "source": "Po",
+    "n": 2,
+    "D": 7,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "-7"
+    ],
+    "rows": 3972,
+    "cols": 3632,
+    "rank": 3631,
+    "highcols": 2808,
+    "highrank": 2808,
+    "nullity": 1,
+    "lowcols": 824,
+    "projected": 1,
+    "seconds": 15.186
+  },
+  {
+    "target": "Pe",
+    "source": "Pe",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "-7"
+    ],
+    "rows": 405,
+    "cols": 308,
+    "rank": 307,
+    "highcols": 277,
+    "highrank": 277,
+    "nullity": 1,
+    "lowcols": 31,
+    "projected": 1,
+    "seconds": 0.241
+  },
+  {
+    "target": "Pe",
+    "source": "Pe",
+    "n": 2,
+    "D": 7,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "-7"
+    ],
+    "rows": 993,
+    "cols": 908,
+    "rank": 907,
+    "highcols": 702,
+    "highrank": 702,
+    "nullity": 1,
+    "lowcols": 206,
+    "projected": 1,
+    "seconds": 1.203
+  },
+  {
+    "target": "Po",
+    "source": "Po",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "0"
+    ],
+    "rows": 1620,
+    "cols": 1232,
+    "rank": 1231,
+    "highcols": 1108,
+    "highrank": 1108,
+    "nullity": 1,
+    "lowcols": 124,
+    "projected": 1,
+    "seconds": 1.741
+  },
+  {
+    "target": "Po",
+    "source": "Po",
+    "n": 2,
+    "D": 7,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "0"
+    ],
+    "rows": 3972,
+    "cols": 3632,
+    "rank": 3631,
+    "highcols": 2808,
+    "highrank": 2808,
+    "nullity": 1,
+    "lowcols": 824,
+    "projected": 1,
+    "seconds": 14.766
+  },
+  {
+    "target": "Pe",
+    "source": "Pe",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "0"
+    ],
+    "rows": 405,
+    "cols": 308,
+    "rank": 307,
+    "highcols": 277,
+    "highrank": 277,
+    "nullity": 1,
+    "lowcols": 31,
+    "projected": 1,
+    "seconds": 0.233
+  },
+  {
+    "target": "Pe",
+    "source": "Pe",
+    "n": 2,
+    "D": 7,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "0"
+    ],
+    "rows": 993,
+    "cols": 908,
+    "rank": 907,
+    "highcols": 702,
+    "highrank": 702,
+    "nullity": 1,
+    "lowcols": 206,
+    "projected": 1,
+    "seconds": 1.155
+  },
+  {
+    "target": "Po",
+    "source": "Po",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "0"
+    ],
+    "rows": 1620,
+    "cols": 1232,
+    "rank": 1231,
+    "highcols": 1108,
+    "highrank": 1108,
+    "nullity": 1,
+    "lowcols": 124,
+    "projected": 1,
+    "seconds": 1.743
+  },
+  {
+    "target": "Po",
+    "source": "Po",
+    "n": 2,
+    "D": 7,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "0"
+    ],
+    "rows": 3972,
+    "cols": 3632,
+    "rank": 3631,
+    "highcols": 2808,
+    "highrank": 2808,
+    "nullity": 1,
+    "lowcols": 824,
+    "projected": 1,
+    "seconds": 14.805
+  },
+  {
+    "target": "Pe",
+    "source": "Pe",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "0"
+    ],
+    "rows": 405,
+    "cols": 308,
+    "rank": 307,
+    "highcols": 277,
+    "highrank": 277,
+    "nullity": 1,
+    "lowcols": 31,
+    "projected": 1,
+    "seconds": 0.237
+  },
+  {
+    "target": "Pe",
+    "source": "Pe",
+    "n": 2,
+    "D": 7,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "0"
+    ],
+    "rows": 993,
+    "cols": 908,
+    "rank": 907,
+    "highcols": 702,
+    "highrank": 702,
+    "nullity": 1,
+    "lowcols": 206,
+    "projected": 1,
+    "seconds": 1.168
+  },
+  {
+    "target": "Po",
+    "source": "Pe",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "-3"
+    ],
+    "rows": 810,
+    "cols": 616,
+    "rank": 616,
+    "highcols": 554,
+    "highrank": 554,
+    "nullity": 0,
+    "lowcols": 62,
+    "projected": 0,
+    "seconds": 0.547
+  },
+  {
+    "target": "Po",
+    "source": "Pe",
+    "n": 2,
+    "D": 7,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "-3"
+    ],
+    "rows": 1986,
+    "cols": 1816,
+    "rank": 1816,
+    "highcols": 1404,
+    "highrank": 1404,
+    "nullity": 0,
+    "lowcols": 412,
+    "projected": 0,
+    "seconds": 3.329
+  },
+  {
+    "target": "Pe",
+    "source": "Po",
+    "n": 1,
+    "D": 6,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "-3"
+    ],
+    "rows": 810,
+    "cols": 616,
+    "rank": 616,
+    "highcols": 554,
+    "highrank": 554,
+    "nullity": 0,
+    "lowcols": 62,
+    "projected": 0,
+    "seconds": 0.671
+  },
+  {
+    "target": "Pe",
+    "source": "Po",
+    "n": 2,
+    "D": 7,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "-3"
+    ],
+    "rows": 1986,
+    "cols": 1816,
+    "rank": 1816,
+    "highcols": 1404,
+    "highrank": 1404,
+    "nullity": 0,
+    "lowcols": 412,
+    "projected": 0,
+    "seconds": 3.863
+  },
+  {
+    "target": "Po",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65519,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "-3"
+    ],
+    "rows": 2926,
+    "cols": 2538,
+    "rank": 2538,
+    "highcols": 2126,
+    "highrank": 2126,
+    "nullity": 0,
+    "lowcols": 412,
+    "projected": 0,
+    "seconds": 7.054
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65519,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "-3"
+    ],
+    "rows": 1463,
+    "cols": 1269,
+    "rank": 1269,
+    "highcols": 1063,
+    "highrank": 1063,
+    "nullity": 0,
+    "lowcols": 206,
+    "projected": 0,
+    "seconds": 1.812
+  },
+  {
+    "target": "De",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65519,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "-3"
+    ],
+    "rows": 4389,
+    "cols": 3807,
+    "rank": 3807,
+    "highcols": 3189,
+    "highrank": 3189,
+    "nullity": 0,
+    "lowcols": 618,
+    "projected": 0,
+    "seconds": 17.719
+  },
+  {
+    "target": "Po",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65519,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "-7"
+    ],
+    "rows": 2926,
+    "cols": 2538,
+    "rank": 2538,
+    "highcols": 2126,
+    "highrank": 2126,
+    "nullity": 0,
+    "lowcols": 412,
+    "projected": 0,
+    "seconds": 7.171
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65519,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "-7"
+    ],
+    "rows": 1463,
+    "cols": 1269,
+    "rank": 1269,
+    "highcols": 1063,
+    "highrank": 1063,
+    "nullity": 0,
+    "lowcols": 206,
+    "projected": 0,
+    "seconds": 1.766
+  },
+  {
+    "target": "De",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65519,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "-7"
+    ],
+    "rows": 4389,
+    "cols": 3807,
+    "rank": 3807,
+    "highcols": 3189,
+    "highrank": 3189,
+    "nullity": 0,
+    "lowcols": 618,
+    "projected": 0,
+    "seconds": 17.781
+  },
+  {
+    "target": "Po",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65519,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "0"
+    ],
+    "rows": 2926,
+    "cols": 2538,
+    "rank": 2538,
+    "highcols": 2126,
+    "highrank": 2126,
+    "nullity": 0,
+    "lowcols": 412,
+    "projected": 0,
+    "seconds": 6.784
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65519,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "0"
+    ],
+    "rows": 1463,
+    "cols": 1269,
+    "rank": 1269,
+    "highcols": 1063,
+    "highrank": 1063,
+    "nullity": 0,
+    "lowcols": 206,
+    "projected": 0,
+    "seconds": 1.732
+  },
+  {
+    "target": "De",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65519,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "0"
+    ],
+    "rows": 4389,
+    "cols": 3807,
+    "rank": 3807,
+    "highcols": 3189,
+    "highrank": 3189,
+    "nullity": 0,
+    "lowcols": 618,
+    "projected": 0,
+    "seconds": 17.455
+  },
+  {
+    "target": "Po",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65519,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "0"
+    ],
+    "rows": 2926,
+    "cols": 2538,
+    "rank": 2538,
+    "highcols": 2126,
+    "highrank": 2126,
+    "nullity": 0,
+    "lowcols": 412,
+    "projected": 0,
+    "seconds": 6.807
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65519,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "0"
+    ],
+    "rows": 1463,
+    "cols": 1269,
+    "rank": 1269,
+    "highcols": 1063,
+    "highrank": 1063,
+    "nullity": 0,
+    "lowcols": 206,
+    "projected": 0,
+    "seconds": 1.735
+  },
+  {
+    "target": "De",
+    "source": "S",
+    "n": 2,
+    "D": 8,
+    "p": 65519,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "0"
+    ],
+    "rows": 4389,
+    "cols": 3807,
+    "rank": 3807,
+    "highcols": 3189,
+    "highrank": 3189,
+    "nullity": 0,
+    "lowcols": 618,
+    "projected": 0,
+    "seconds": 17.077
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 3,
+    "D": 9,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "0",
+      "0",
+      "-3"
+    ],
+    "rows": 2948,
+    "cols": 2809,
+    "rank": 2805,
+    "highcols": 2015,
+    "highrank": 2015,
+    "nullity": 4,
+    "lowcols": 794,
+    "projected": 4,
+    "seconds": 8.37
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 3,
+    "D": 9,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "0",
+      "-3"
+    ],
+    "rows": 2948,
+    "cols": 2809,
+    "rank": 2806,
+    "highcols": 2015,
+    "highrank": 2015,
+    "nullity": 3,
+    "lowcols": 794,
+    "projected": 3,
+    "seconds": 8.095
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 3,
+    "D": 9,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "0",
+      "0",
+      "1",
+      "-3"
+    ],
+    "rows": 2948,
+    "cols": 2809,
+    "rank": 2805,
+    "highcols": 2015,
+    "highrank": 2015,
+    "nullity": 4,
+    "lowcols": 794,
+    "projected": 4,
+    "seconds": 7.915
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 3,
+    "D": 9,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "-3"
+    ],
+    "rows": 2948,
+    "cols": 2809,
+    "rank": 2809,
+    "highcols": 2015,
+    "highrank": 2015,
+    "nullity": 0,
+    "lowcols": 794,
+    "projected": 0,
+    "seconds": 8.363
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 3,
+    "D": 9,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "-7"
+    ],
+    "rows": 2948,
+    "cols": 2809,
+    "rank": 2809,
+    "highcols": 2015,
+    "highrank": 2015,
+    "nullity": 0,
+    "lowcols": 794,
+    "projected": 0,
+    "seconds": 8.457
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 3,
+    "D": 9,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "2",
+      "1",
+      "0"
+    ],
+    "rows": 2948,
+    "cols": 2809,
+    "rank": 2809,
+    "highcols": 2015,
+    "highrank": 2015,
+    "nullity": 0,
+    "lowcols": 794,
+    "projected": 0,
+    "seconds": 8.183
+  },
+  {
+    "target": "Pe",
+    "source": "S",
+    "n": 3,
+    "D": 9,
+    "p": 65521,
+    "base": [
+      2,
+      3,
+      4
+    ],
+    "couplings": [
+      "2",
+      "3",
+      "5",
+      "0"
+    ],
+    "rows": 2948,
+    "cols": 2809,
+    "rank": 2809,
+    "highcols": 2015,
+    "highrank": 2015,
+    "nullity": 0,
+    "lowcols": 794,
+    "projected": 0,
+    "seconds": 8.294
+  }
+]

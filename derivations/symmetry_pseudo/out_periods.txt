@@ -1,0 +1,49 @@
+== 1. identity  oint_c omega[f] dt = u.dI/dq1 + w2.dI/dq2  and which f survive (vanishing cycle c_v) ==
+  f = p1_x                                   |Pi|=1.151e+01 |Pi-pred|=4.0e-15; |Pi|=2.246e-01 |Pi-pred|=3.5e-15; |Pi|=6.884e+00 |Pi-pred|=2.7e-12;
+  f = p2_y                                   |Pi|=7.318e+00 |Pi-pred|=2.8e-15; |Pi|=1.545e-02 |Pi-pred|=3.0e-17; |Pi|=8.304e+00 |Pi-pred|=1.2e-14;
+  f = p1^2/2                                 |Pi|=8.367e+00 |Pi-pred|=1.4e-14; |Pi|=2.420e-01 |Pi-pred|=4.5e-15; |Pi|=6.051e+00 |Pi-pred|=2.2e-12;
+  f = p1.p2                                  |Pi|=1.248e+01 |Pi-pred|=1.5e-14; |Pi|=1.502e-01 |Pi-pred|=4.6e-15; |Pi|=1.539e+01 |Pi-pred|=1.6e-12;
+  f = (p1xp2)_z                              |Pi|=2.358e+01 |Pi-pred|=1.6e-14; |Pi|=3.108e-01 |Pi-pred|=4.5e-15; |Pi|=5.318e+00 |Pi-pred|=6.2e-12;
+  f = (p1xp2)_z/|p1xp2|                      |Pi|=2.084e+01 |Pi-pred|=8.7e-15; |Pi|=1.036e-01 |Pi-pred|=1.2e-16; |Pi|=1.374e+00 |Pi-pred|=1.7e-12;
+  f = 1/|p1|                                 |Pi|=1.017e+01 |Pi-pred|=1.1e-14; |Pi|=6.365e-02 |Pi-pred|=1.3e-15; |Pi|=9.074e+00 |Pi-pred|=3.3e-12;
+  f = L_z p1_x                               |Pi|=1.738e+01 |Pi-pred|=2.7e-15; |Pi|=8.401e-01 |Pi-pred|=1.3e-14; |Pi|=2.989e+01 |Pi-pred|=1.2e-11;
+  f = (p1 x L)_x                             |Pi|=6.116e+00 |Pi-pred|=2.3e-14; |Pi|=5.139e-01 |Pi-pred|=4.5e-15; |Pi|=3.472e+01 |Pi-pred|=1.2e-11;
+  f = L.p1                                   |Pi|=1.730e+01 |Pi-pred|=3.3e-14; |Pi|=7.920e-01 |Pi-pred|=1.4e-15; |Pi|=1.491e+01 |Pi-pred|=1.1e-11;
+  f = |L|                                    |Pi|=0.000e+00 |Pi-pred|=0.0e+00; |Pi|=0.000e+00 |Pi-pred|=0.0e+00; |Pi|=0.000e+00 |Pi-pred|=0.0e+00;
+  f = L_z                                    |Pi|=0.000e+00 |Pi-pred|=0.0e+00; |Pi|=0.000e+00 |Pi-pred|=0.0e+00; |Pi|=0.000e+00 |Pi-pred|=0.0e+00;
+  f = L_x^2 L_y                              |Pi|=0.000e+00 |Pi-pred|=0.0e+00; |Pi|=0.000e+00 |Pi-pred|=0.0e+00; |Pi|=0.000e+00 |Pi-pred|=0.0e+00;
+  f = T                                      |Pi|=0.000e+00 |Pi-pred|=1.7e-14; |Pi|=0.000e+00 |Pi-pred|=4.6e-15; |Pi|=0.000e+00 |Pi-pred|=2.2e-12;
+  f = (T-E0) p1_x L_y [in the ideal on T=E0] |Pi|=4.636e-15 |Pi-pred|=1.8e-15; |Pi|=3.097e-15 |Pi-pred|=1.7e-14; |Pi|=3.468e-14 |Pi-pred|=5.5e-13;
+
+== 2. second cycle c_b (through one root of Q1 and one of Q12): same f, |period| ==
+  f = p1_x                 1.744e+01 2.327e-01 5.330e+00
+  f = p1^2/2               7.443e+00 6.339e-02 6.739e+00
+  f = (p1xp2)_z/|p1xp2|    1.473e+01 6.358e-02 2.480e+00
+  f = (p1 x L)_x           1.939e+01 6.979e-01 3.578e+01
+  f = |L|                  0.000e+00 0.000e+00 0.000e+00
+  f = L_z                  0.000e+00 0.000e+00 0.000e+00
+  f = T                    0.000e+00 0.000e+00 0.000e+00
+
+== 3. rank of the kicks K = d_q I_v over orbits of one leaf {p, L fixed}; K.p = 0 always ==
+  [E != 0, real p]  max |K.p| / |K| |p| = 6.8e-13
+  12 orbits x 6: singular values / largest = 1.00e+00 1.43e-01 4.20e-02 3.04e-02 1.34e-02 3.83e-13
+  [E != 0, complex p]  max |K.p| / |K| |p| = 2.3e-10
+  12 orbits x 6: singular values / largest = 1.00e+00 3.23e-01 1.42e-01 5.91e-02 2.20e-02 1.70e-10
+  [E = 0 (null p)]  max |K.p| / |K| |p| = 5.9e-15
+  12 orbits x 6: singular values / largest = 1.00e+00 4.11e-02 1.26e-02 6.99e-03 1.64e-03 4.89e-15
+
+== 4. convergence of the quadrature (n = 300, 600, 1200) at the first point ==
+  n = 300  K = [ 11.2922108027892+2.2368468402397j  -5.8224818509058+6.0654954424172j
+   4.0932635550379-4.2779286975361j -10.2617999232136-3.6778406350547j
+   0.4621789637653-7.3036691053924j  -2.7710412454027+4.3216758298122j]
+  n = 600  K = [ 11.2922108027892+2.2368468402397j  -5.8224818509058+6.0654954424172j
+   4.0932635550379-4.2779286975361j -10.2617999232136-3.6778406350547j
+   0.4621789637653-7.3036691053924j  -2.7710412454027+4.3216758298122j]
+  n = 1200  K = [ 11.2922108027892+2.2368468402397j  -5.8224818509058+6.0654954424172j
+   4.0932635550379-4.2779286975361j -10.2617999232136-3.6778406350547j
+   0.4621789637653-7.3036691053924j  -2.7710412454027+4.3216758298122j]
+  two contours (mu and mu/2): |dK| = 6.224225154742277e-13
+
+== 5. I_v is D-invariant and K transforms as a gradient: |I(q+0.3p) - I(q)| ==
+  I_v = 1.786777706868-1.763858073968j, shifted: 1.786777706868-1.763858073968j
+  finite difference of I_v vs K.e: 1.7e-08

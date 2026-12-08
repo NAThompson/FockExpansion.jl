@@ -1,0 +1,27 @@
+coordinates x = r1^2, y = r2^2, z = q1.q2;  V = -Z1/sqrt(x) - Z2/sqrt(y) + lam/sqrt(x + y - 2z)
+H_S f = -1/2 [4x f_xx + 4y f_yy + (x+y) f_zz + 4z f_xz + 4z f_yz + 6 f_x + 6 f_y] + (V - E) f
+
+S:  psi = f
+    (H_S psi)_1 = H_S f
+    verified: -1/2 Delta_6 (T_k m) = sum_j T_j (H_S^kin)_jk m for all 20 (k, monomial of degree <= 3): OK
+
+Po:  psi = q1 f + q2 g
+    (H_Po psi)_1 = H_S f - 2 f_x - g_z
+    (H_Po psi)_2 = H_S g - f_z - 2 g_y
+    verified: -1/2 Delta_6 (T_k m) = sum_j T_j (H_Po^kin)_jk m for all 40 (k, monomial of degree <= 3): OK
+
+Pe:  psi = (q1 x q2) h
+    (H_Pe psi)_1 = H_S h - 2 h_x - 2 h_y
+    verified: -1/2 Delta_6 (T_k m) = sum_j T_j (H_Pe^kin)_jk m for all 20 (k, monomial of degree <= 3): OK
+
+De:  psi = {q1 q1} f1 + {q1 q2} f2 + {q2 q2} f3
+    (H_De psi)_1 = H_S f1 - 4 f1_x - f2_z
+    (H_De psi)_2 = H_S f2 - 2 f1_z - 2 f2_x - 2 f2_y - 2 f3_z
+    (H_De psi)_3 = H_S f3 - f2_z - 4 f3_y
+    verified: -1/2 Delta_6 (T_k m) = sum_j T_j (H_De^kin)_jk m for all 60 (k, monomial of degree <= 3): OK
+
+Do:  psi = {q1 N} g1 + {q2 N} g2, N = q1 x q2
+    (H_Do psi)_1 = H_S g1 - 4 g1_x - 2 g1_y - g2_z
+    (H_Do psi)_2 = H_S g2 - g1_z - 2 g2_x - 4 g2_y
+    verified: -1/2 Delta_6 (T_k m) = sum_j T_j (H_Do^kin)_jk m for all 40 (k, monomial of degree <= 3): OK
+

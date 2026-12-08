@@ -1,0 +1,19 @@
+Z1 Po p2 exact right-ideal identity PASS
+Z1 Po RL1 exact right-ideal identity PASS
+Z1 Po L1 cross p2 exact right-ideal identity PASS
+Z1 Po independent exact intertwiners: 3
+Z1 De STF L1 L1 exact right-ideal identity PASS
+Z1 De STF p2 p2 exact right-ideal identity PASS
+Z1 De independent exact intertwiners: 2
+Z1Z2 De STF L1 L1 exact right-ideal identity PASS
+Z1Z2 De independent exact intertwiners: 1
+lambda Po COM momentum exact right-ideal identity PASS
+lambda Po relative RL exact right-ideal identity PASS
+lambda Po Jrel cross Pcom exact right-ideal identity PASS
+lambda Po independent exact intertwiners: 3
+lambda Pe Jrel exact right-ideal identity PASS
+lambda Pe independent exact intertwiners: 1
+lambda De STF Jrel Jrel exact right-ideal identity PASS
+lambda De STF Pcom Pcom exact right-ideal identity PASS
+lambda De independent exact intertwiners: 2
+Complete matching exact control lower bounds PASS

@@ -1,0 +1,8 @@
+F = n_x n_y: independent normal-jet/divergence check
+ rational momentum sample 0 : all three H coefficients agree EXACTLY
+ rational momentum sample 1 : all three H coefficients agree EXACTLY
+Direct reduced mixed transport vs scalar-period Hessian:
+ orbit 0: first-transport residuals=[1.2894259225729269e-17, 3.878959614448864e-18]; period=0.00549512012318-0.0104334294395j; predicted=0.00549512012318-0.0104334294395j; error=9.541e-18; doubling=3.469e-18
+ orbit 1: first-transport residuals=[1.0251026904199821e-16, 5.204170427930421e-18]; period=0.00341378570055+0.00709576589875j; predicted=0.00341378570055+0.00709576589875j; error=2.797e-17; doubling=1.939e-18
+ orbit 2: first-transport residuals=[4.989622318521634e-16, 3.319854670510408e-17]; period=0.100340371693+0.064244911482j; predicted=0.100340371693+0.064244911482j; error=3.252e-16; doubling=7.076e-17
+PASS: quadratic harmonic, exact divergence coefficients and three direct transport periods

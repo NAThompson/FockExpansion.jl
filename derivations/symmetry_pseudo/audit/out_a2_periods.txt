@@ -1,0 +1,50 @@
+== 1. reproduce periods.py section 4 (their K = d_q I_c at their first rng point, numpy default_rng(7)) ==
+  my direct period functional (adaptive n, ellipse mu = 0.679):
+     (11.2922108027892 + 2.23684684023972j)
+     (-5.82248185090577 + 6.0654954424172j)
+     (4.09326355503793 - 4.27792869753604j)
+     (-10.2617999232136 - 3.67784063505474j)
+     (0.462178963765324 - 7.30366910539241j)
+     (-2.77104124540269 + 4.32167582981223j)
+  change with n=800 and another contour (mu/3): 2.14e-29
+  max |mine - out_periods.txt K| = 6.5e-14   (their print: 13 digits)
+
+== 2. certify.py sample points: my direct kicks, 5x5 determinants ==
+  [E != 0, 2T = (3.0836 + 0.0j), ellipse mu in [0.119, 0.403]] max|K| = 4.8129, max|K.p| = 1.55e-29
+     singular values / largest: 1.0 0.763 0.106 0.00389 0.0011
+     det (coordinate 5 dropped) = (-0.0383547887314 - 0.00716353718618j);  certify.py: (0.038354788731 + 0.007163537186j);  rel.diff = 2.0
+     det (coordinate 0 dropped) = (0.0511397183085 + 0.0095513829149j);  certify.py: (-0.051139718308 - 0.009551382915j);  rel.diff = 2.0
+  [E = 0, 2T = (0.0 + 0.0j), ellipse mu in [0.0345, 0.625]] max|K| = 0.431, max|K.p| = 6.9e-29
+     singular values / largest: 1.0 0.217 0.0368 0.00266 0.000213
+     det (coordinate 5 dropped) = (6.93518145359e-10 + 4.64374240394e-10j);  certify.py: (-6.935181454e-10 - 4.643742404e-10j);  rel.diff = 2.0
+     det (coordinate 0 dropped) = (-2.78624544237e-10 + 4.16110887215e-10j);  certify.py: (2.7862454e-10 - 4.1611089e-10j);  rel.diff = 2.0
+
+== 3. my own sample points (not used anywhere in the parent folder) ==
+  [7 orbits; E != 0, real rational p, 2T = (1.4744 + 0.0j), mu in [0.134, 0.774]] max|K| = 29.166, max|K.p| = 5.33e-29
+     singular values / largest: 1.0 0.323 0.127 0.0525 0.0187 2.3e-31
+     scaling p -> mu p (mu = 1.5+0.5i): max|K(mu p) - mu^-3 K(p)| = 3.72e-29
+  [7 orbits; E != 0, complex p, 2T = (0.69709 - 0.24683j), mu in [0.0616, 0.365]] max|K| = 1801.6, max|K.p| = 8.53e-27
+     singular values / largest: 1.0 0.0221 0.00708 0.000808 0.000223 8.8e-32
+  [7 orbits; E = 0, null p, 2T = (0.0 + 0.0j), mu in [0.0907, 1.15]] max|K| = 2.9073, max|K.p| = 8.91e-29
+     singular values / largest: 1.0 0.0836 0.0166 0.00206 0.00108 3.24e-32
+
+== 4. step 2: Pi[f] = u.K_1 + w.K_2 for f with non-trivial Hessian and L-dependence (direct source from logs) ==
+  f = (p1.p2) p1x + Lz p2y         Pi = (4.37002067404 - 8.00264358847j),  |Pi - (u,w).K| = 1.63e-27
+  f = (p1 x L)_x + Ly^2/(p2.p2)    Pi = (7.23877907911 + 31.3355817553j),  |Pi - (u,w).K| = 1.25e-27
+  f = (p1 x p2)_z/|p1 x p2|        Pi = (-37.2934463506 + 3.50353641491j),  |Pi - (u,w).K| = 4.58e-28
+  f = T = (p1^2+p2^2)/2            Pi = (-3.53066671513e-29 + 5.27450542363e-29j),  |Pi - (u,w).K| = 1.39e-28
+  f = Lx^2 Ly + |L|                Pi = (3.61746062776e-28 + 7.10209128018e-28j),  |Pi - (u,w).K| = 7.97e-28
+
+== 5. controls ==
+  (a) two nuclei instead of the repulsion (lam -> Z2), f with mixed Hessian d^2f/dp1 dp2 != 0: source is non-zero, period must vanish
+      f = (p1.p2) p1x + Lz p2y     |source at a contour point| = 6.9983,  |period| = 3.12e-28   (ellipse mu = 0.102)
+      f = (p1 x p2)_z/|p1 x p2|    |source at a contour point| = 2.4222,  |period| = 1.61e-28   (ellipse mu = 0.102)
+  (b) relative Coulomb + centre-of-mass Coulomb (separable, both terms depend on q1 and q2): kicks must vanish
+      f = (p1.p2) p1x + Lz p2y     |source at a contour point| = 1.9471,  |period| = 3.14e-29   (ellipse mu = 0.105)
+      f = (p1 x p2)_z/|p1 x p2|    |source at a contour point| = 4.0214,  |period| = 1.09e-28   (ellipse mu = 0.105)
+  (c) deliberately wrong first-order solution (s1_12 -> -s1_12): K.p = 0 and rank 5 must FAIL
+  [mutated] max|K| = 1801.0, max|K.p| = 21.8
+     singular values / largest: 1.0 0.0266 0.00602 0.00125 0.000262 6.28e-32
+  (d) helium at the same point and orbits, for comparison
+  [helium] max|K| = 1801.6, max|K.p| = 8.53e-27
+     singular values / largest: 1.0 0.0221 0.00708 0.000808 0.000223 8.8e-32

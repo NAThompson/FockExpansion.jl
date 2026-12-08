@@ -1,0 +1,32 @@
+== D W_j = V_j (off the shell) ==
+  1: max|D W - V| = 2.3e-41
+  12: max|D W - V| = 1.15e-41
+
+== Theorem 1(b): {f, W_j} against the closed forms; D s1 = {f, V} + (i/2) Lap_q f off the shell ==
+  f = p1x
+     D f = 0;  log coefficient in {f,W1}, {f,W12}: 0, 0
+     |{f,W1} - closed form| = 7.17e-42;  |{f,W12} - closed form| = 3.83e-41
+     |D s1 - {f,V} - (i/2) Lap_q f| = 3.9e-41;  D(Lap_q f) = 0
+  f = Lz p1x + (p1.p2) p2y
+     D f = 0;  log coefficient in {f,W1}, {f,W12}: 0, 5.74e-42
+     |{f,W1} - closed form| = 6.98e-39;  |{f,W12} - closed form| = 5.65e-41
+     |D s1 - {f,V} - (i/2) Lap_q f| = 3.52e-40;  D(Lap_q f) = 0
+  f = Ly^2 p1z/(p2.p2) + sqrt(p1.p1 + Lx p2z)
+     D f = 7.35e-40;  log coefficient in {f,W1}, {f,W12}: 2.79e-40, 2.01e-41
+     |{f,W1} - closed form| = 4.11e-40;  |{f,W12} - closed form| = 1.06e-40
+     |D s1 - {f,V} - (i/2) Lap_q f| = 3.03e-39;  D(Lap_q f) = 4.59e-40
+  f = (p1 x p2).L / |p1 x p2|
+     D f = 4.14e-40;  log coefficient in {f,W1}, {f,W12}: 1.6e-42, 1.47e-42
+     |{f,W1} - closed form| = 1.66e-40;  |{f,W12} - closed form| = 1.34e-40
+     |D s1 - {f,V} - (i/2) Lap_q f| = 8.21e-40;  D(Lap_q f) = 0
+
+== Runge-Lenz: f = (p1 x l1)_k (Z1 only) gives -Z1 q1_k/r1 ==
+  k = 0: |{f,W1} + Z1 q1_k/r1| = 1.17e-40, log coeff 8.12e-42
+  k = 1: |{f,W1} + Z1 q1_k/r1| = 2.12e-39, log coeff 9.26e-41
+  k = 2: |{f,W1} + Z1 q1_k/r1| = 1.85e-40, log coeff 1.16e-41
+
+== Theorem 1(a): residue at t = infinity of {F, V1} dt for a free invariant F(p, M) ==
+  D F = 0
+  (1/2 pi i) oint_|t|=R {F,V1} dt = (-0.213104331077461 + 0.304491702353426j)
+  (Z1/2) {F,a}/a^(3/2)            = 0.002455435753717610209456314623238134333695*(-7.218516304475033337918742634357104813573 - 18.8454957691307320833948792849258371871*I)*(-4.2 - 6.214035087719298245614035087719298245614*I)    |diff| = 2.58e-41
+  D-invariance of {F,a} along the orbit: 0.0

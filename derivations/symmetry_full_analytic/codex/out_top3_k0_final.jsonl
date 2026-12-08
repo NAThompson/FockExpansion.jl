@@ -1,0 +1,5 @@
+{"source": "S", "target": "Po", "k": 0, "D": 4, "rows": 120, "cols": 70, "rank": 70, "highcols": 68, "highrank": 68, "nullity": 0, "projected": 0, "seconds": 0.023}
+{"source": "S", "target": "Pe", "k": 0, "D": 4, "rows": 60, "cols": 35, "rank": 34, "highcols": 34, "highrank": 34, "nullity": 1, "projected": 1, "seconds": 0.004}
+{"source": "Po", "target": "Po", "k": 0, "D": 4, "rows": 240, "cols": 140, "rank": 138, "highcols": 136, "highrank": 136, "nullity": 2, "projected": 2, "seconds": 0.025}
+{"source": "Pe", "target": "Pe", "k": 0, "D": 4, "rows": 60, "cols": 35, "rank": 34, "highcols": 34, "highrank": 34, "nullity": 1, "projected": 1, "seconds": 0.004}
+{"source": "S", "target": "De", "k": 0, "D": 4, "rows": 180, "cols": 105, "rank": 104, "highcols": 102, "highrank": 102, "nullity": 1, "projected": 1, "seconds": 0.016}

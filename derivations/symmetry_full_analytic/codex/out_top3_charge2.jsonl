@@ -1,0 +1,5 @@
+{"source": "S", "target": "De_weight_pm2", "k": 0, "D": 2, "rows": 36, "cols": 20, "rank": 20, "nullity": 0, "seconds": 0.033}
+{"source": "S", "target": "De_weight_pm2", "k": 1, "D": 6, "rows": 840, "cols": 504, "rank": 502, "nullity": 2, "seconds": 0.333}
+{"source": "S", "target": "De_weight_pm2", "k": 2, "D": 8, "rows": 2520, "cols": 1650, "rank": 1618, "nullity": 32, "seconds": 4.949}
+{"source": "S", "target": "De_weight_pm2", "k": 2, "D": 9, "rows": 3465, "cols": 2200, "rank": 2176, "nullity": 24, "seconds": 9.611}
+{"source": "S", "target": "De_weight_pm2", "k": 2, "D": 10, "rows": 4620, "cols": 2860, "rank": 2840, "nullity": 20, "seconds": 19.328}

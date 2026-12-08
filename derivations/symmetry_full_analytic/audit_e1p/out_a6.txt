@@ -1,0 +1,10 @@
+Lap a = [-8*b1, -8*b2, -8*b3, -8*b4, -8*b5, -8*b6]  (constant: a0 = -(1/2) Lap a . x + const = 4 b.x + const)
+ no coupling, E = 0: 28 vector fields (+1 for the constant) -> 29 first-order symmetries mod AH
+ no coupling, E != 0: 21 vector fields (+1 for the constant) -> 22 first-order symmetries mod AH
+ Z1 only, E = 0: 9 vector fields (+1 for the constant) -> 10 first-order symmetries mod AH
+ lam only, E = 0: 9 vector fields (+1 for the constant) -> 10 first-order symmetries mod AH
+ Z1, Z2, E = 0: 6 vector fields (+1 for the constant) -> 7 first-order symmetries mod AH
+ Z1, lam (Z2 = 0), E = 0: 3 vector fields (+1 for the constant) -> 4 first-order symmetries mod AH
+ Z1, lam, E != 0: 3 vector fields (+1 for the constant) -> 4 first-order symmetries mod AH
+ Z1, Z2, lam, E != 0: 3 vector fields (+1 for the constant) -> 4 first-order symmetries mod AH
+ Z1 lam != 0: surviving fields: [Matrix([[-x2, x1, 0, -x5, x4, 0]]), Matrix([[-x3, 0, x1, -x6, 0, x4]]), Matrix([[0, -x3, x2, 0, -x6, x5]])]

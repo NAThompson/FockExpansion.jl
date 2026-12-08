@@ -1,0 +1,1 @@
+{"target": "Po", "source": "Po", "n": 2, "D": 7, "p": 65521, "base": [2, 3, 4], "couplings": ["2", "2", "1", "-3"], "rows": 3972, "cols": 3632, "rank": 3631, "highcols": 2808, "highrank": 2808, "nullity": 1, "lowcols": 824, "projected": 1, "seconds": 15.346}

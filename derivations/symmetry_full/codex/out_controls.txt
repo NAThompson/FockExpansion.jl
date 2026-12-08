@@ -1,0 +1,9 @@
+Z1 RL1 : exact reduced H_target D=0 mod H_S; retained jet equations PASS
+Z1 L1 : exact reduced H_target D=0 mod H_S; retained jet equations PASS
+Z1 p2 : exact reduced H_target D=0 mod H_S; retained jet equations PASS
+Z1Z2 RL1 : exact reduced H_target D=0 mod H_S; retained jet equations PASS
+Z1Z2 L1 : exact reduced H_target D=0 mod H_S; retained jet equations PASS
+Z1Z2 RL2 : exact reduced H_target D=0 mod H_S; retained jet equations PASS
+lambda COM momentum : exact reduced H_target D=0 mod H_S; retained jet equations PASS
+lambda relative RL : exact reduced H_target D=0 mod H_S; retained jet equations PASS
+All mandatory named controls PASS

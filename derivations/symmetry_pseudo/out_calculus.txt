@@ -1,0 +1,19 @@
+== 1. first-order formulas ==
+  D s1_1 - (q1.u)/r1^3 = 0
+  D s1_12 - (-(q.w)/r12^3) = 0   [{f, 1/r12} = -(q.w)/r12^3]
+== 2. s1_1 = {f, W1} ==
+  D W1 + 1/r1 = 0
+  f = p_x:        {f, W1} - s1_1[u = e_x] = 0
+  f = (p x l)_x:  {f, W1} - (-x/r) = 0
+== 3. first-order residue at infinity ==
+  D F = 0 ;  F = x1 p2_y - y2 p1_x: lim t {F,V1}(q+tp) - (1/2){F,a}/a^(3/2) = 0 ;  (1/2){F,a}/a^(3/2) = 0.062222105226882755
+== 4. Weyl symbols G(L) and V ==
+  q_a.q_b at q + theta tau x q are even in theta: [0, 0, 0]
+  d^1/dtheta^1 V(q + theta tau x q) at 0 (V = 1/r12 - 2/r1): 0
+  d^3/dtheta^3 V(q + theta tau x q) at 0 (V = 1/r12 - 2/r1): 0
+  d^5/dtheta^5 V(q + theta tau x q) at 0 (V = 1/r12 - 2/r1): 0
+== 5. hydrogen control: asymptotic momentum ==
+  {h, p_inf} at a rational point (Z = 3/5): [0, 0, 0]
+  s0 - p: [True, True, True]
+  |s1 - (rational formula + invariant)| : ['0.0e+00', '0.0e+00', '0.0e+00']
+  |D s1 - {s0, V}|, |D s2 - {s1, V}| (V = -1/r): ['0.0e+00', '0.0e+00', '0.0e+00'] ['3.3e-142', '1.3e-141', '5.1e-144']

@@ -1,0 +1,5 @@
+seed 1    (S, n = 0): R2 h (Claude) == B_h (Codex), all coupling pairs, exact: True
+seed C    (S, n = 2): R2 h (Claude) == B_h (Codex), all coupling pairs, exact: True
+seed A-B  (S, n = 2): R2 h (Claude) == B_h (Codex), all coupling pairs, exact: True
+seed x    (P, n = 1): R2 h (Claude) == B_h (Codex), all coupling pairs, exact: True
+seed y    (P, n = 1): R2 h (Claude) == B_h (Codex), all coupling pairs, exact: True

@@ -1,0 +1,22 @@
+Full-space radical orbit E=14 degrees = [2, 2, 2, 2, 4] : simple, disjoint roots PASS
+Full-space radical orbit E=0 degrees = [2, 2, 2, 1, 4] : simple, disjoint roots PASS
+Shears have generic rank 3 and are exactly ker(q -> L) PASS
+so(3) on p1 and on p1-p2 generate dimension 15 PASS
+A generic fixed-(p,L) fibre reaches both independent null directions PASS
+GENERAL L=0 orbit through a nonisotropic collinearity:
+  N(t) = -t*z*(A**2 + A*t*u + B**2 + B*t*v)
+  Res_(t=0) [M(t)/N(t)^2 dt] = ZERO MATRIX (not a spanning family)
+  explicit orbit root -5/7 residue [[0, 0], [0, 0]]
+  explicit orbit root 0 residue [[0, 0], [0, 0]]
+  E=0 example, pi != 0: both residues zero PASS
+Conditional (3.1) weight block j = 0 dimension 1 PASS
+Conditional (3.1) weight block j = 1 dimension 2 PASS
+Conditional (3.1) weight block j = 2 dimension 2 PASS
+Conditional (3.1) weight block j = 3 dimension 2 PASS
+Conditional (3.1) weight block j = 4 dimension 2 PASS
+Conditional (3.1) weight block j = 5 dimension 2 PASS
+Conditional (3.1) weight block j = 6 dimension 2 PASS
+Conditional (3.1) weight block j = 7 dimension 2 PASS
+Conditional (3.1) weight block j = 8 dimension 2 PASS
+Full-space Coulomb primitive and Runge-Lenz cancellation PASS
+ALL SPECIFIED CHECKS PASSED; the sector residue claim is disproved.

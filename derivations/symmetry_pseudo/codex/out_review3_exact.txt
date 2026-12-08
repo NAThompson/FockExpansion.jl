@@ -1,0 +1,12 @@
+symbolic identity 0 PASS
+symbolic identity 1 PASS
+symbolic identity 2 PASS
+nonzero orbit 0 numerator degree 5 constraint rank 3
+nonzero orbit 1 numerator degree 5 constraint rank 3
+nonzero orbit 2 numerator degree 5 constraint rank 3
+nonzero COMBINED RANK 3; minor = 583873013570893345289768988672/350500777905143112593593
+null orbit 0 numerator degree 5 constraint rank 3
+null orbit 1 numerator degree 5 constraint rank 3
+null orbit 2 numerator degree 5 constraint rank 3
+null COMBINED RANK 3; minor = 4892672277375328125/113300437938688 + 1903273894985315625*I/113300437938688
+PASS: exactness on all tested orbits forces the arbitrary symbolic Hessian to vanish.

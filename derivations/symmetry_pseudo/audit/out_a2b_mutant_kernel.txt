@@ -1,0 +1,4 @@
+K_a                    sing. values/largest: 1.0 0.247 0.115 0.0 0.0 0.0;  max|K.(p1,0)| = 5.33, max|K.(0,p2)| = 0.0
+K_b                    sing. values/largest: 1.0 0.288 0.126 7.2e-32 4.85e-32 2.36e-32;  max|K.(p1,0)| = 3.42, max|K.(0,p2)| = 5.41
+K_a + K_b (helium)     sing. values/largest: 1.0 0.371 0.159 0.0427 0.0181 9.75e-32;  max|K.(p1,0)| = 5.41, max|K.(0,p2)| = 5.41
+K_a - K_b (mutant)     sing. values/largest: 1.0 0.359 0.112 0.0535 0.0201 7.22e-32;  max|K.(p1,0)| = 6.43, max|K.(0,p2)| = 5.41

@@ -1,0 +1,20 @@
+(i) injectivity of P(k)
+ d=3 n=0 dim R_n=1 dim R_n+1=3: generic: rank 1; isotropic (1,i,0..): rank 1; isotropic (3,4,5i,0..): rank 1 OK
+ d=3 n=1 dim R_n=3 dim R_n+1=5: generic: rank 3; isotropic (1,i,0..): rank 3; isotropic (3,4,5i,0..): rank 3 OK
+ d=3 n=2 dim R_n=5 dim R_n+1=7: generic: rank 5; isotropic (1,i,0..): rank 5; isotropic (3,4,5i,0..): rank 5 OK
+ d=3 n=3 dim R_n=7 dim R_n+1=9: generic: rank 7; isotropic (1,i,0..): rank 7; isotropic (3,4,5i,0..): rank 7 OK
+ d=3 n=4 dim R_n=9 dim R_n+1=11: generic: rank 9; isotropic (1,i,0..): rank 9; isotropic (3,4,5i,0..): rank 9 OK
+ d=4 n=2 dim R_n=9 dim R_n+1=16: generic: rank 9; isotropic (1,i,0..): rank 9; isotropic (3,4,5i,0..): rank 9 OK
+ d=6 n=0 dim R_n=1 dim R_n+1=6: generic: rank 1; isotropic (1,i,0..): rank 1; isotropic (3,4,5i,0..): rank 1; isotropic (1,i,2,2i,3,3i): rank 1 OK
+ d=6 n=1 dim R_n=6 dim R_n+1=20: generic: rank 6; isotropic (1,i,0..): rank 6; isotropic (3,4,5i,0..): rank 6; isotropic (1,i,2,2i,3,3i): rank 6 OK
+ d=6 n=2 dim R_n=20 dim R_n+1=50: generic: rank 20; isotropic (1,i,0..): rank 20; isotropic (3,4,5i,0..): rank 20; isotropic (1,i,2,2i,3,3i): rank 20 OK
+ d=6 n=3 dim R_n=50 dim R_n+1=105: generic: rank 50; isotropic (1,i,0..): rank 50; isotropic (3,4,5i,0..): rank 50; isotropic (1,i,2,2i,3,3i): rank 50 OK
+ exhaustive F_13^3 minus 0 (of which 168 isotropic), n=1,2,3: rank-deficient cases = 0
+(ii) homogeneous polynomial solutions of x-degree M (nullity)
+ d=3 n=1 [Q]: M=2: 3 (15x18); M=3: 0 (30x30); M=4: 0 (50x45)
+ d=3 n=2 [Q]: M=4: 5 (70x75); M=5: 0 (105x105); M=6: 0 (147x140)
+ d=3 n=3 [Q]: M=6: 7 (189x196); M=7: 0 (252x252); M=8: 0 (324x315)
+ d=4 n=1 [Q]: M=2: 4 (36x40); M=3: 0 (90x80); M=4: 0 (180x140)
+ d=4 n=2 [Q]: M=4: 9 (320x315); M=5: 0 (560x504); M=6: 0 (896x756)
+ d=6 n=1 [Q]: M=2: 6 (120x126); M=3: 0 (420x336); M=4: 0 (1120x756)
+ d=6 n=2 [mod p: nullity is an upper bound]: M=4: 20 (2800x2520); M=5: 0 (6300x5040)

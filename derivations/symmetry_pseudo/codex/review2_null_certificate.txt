@@ -1,0 +1,7 @@
+S sector E=0: p=(1,0,0;5i/3,4/3,0); 2T= [+/- 1.25e-59]
+K.p= [+/- 3.85e-15] + [+/- 3.85e-15]j K normal= 0 0
+K.p= [+/- 3.03e-16] + [+/- 3.03e-16]j K normal= 0 0
+K.p= [+/- 1.22e-14] + [+/- 1.22e-14]j K normal= 0 0
+kicks det= [-97.8830037078 +/- 1.88e-11] + [-7.22241163934 +/- 4.54e-12]j contains zero: False
+normal Hessians det= [528.201614286 +/- 2.92e-10] + [105.484539561 +/- 4.27e-10]j contains zero: False
+PASS: E=0 planar kick rank 3 and normal-Hessian rank 3

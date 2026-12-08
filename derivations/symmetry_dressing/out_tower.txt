@@ -1,0 +1,20 @@
+1. logs lift B1
+   D W1 = V1 at a rational point: residual 1.4e-166
+   F = q1_x p2_y - q2_y p1_x (violates B1): D{F,W1} - {F,V1} = 5.4e-166;  log coefficient - (Z1/4){F,a}/a^(3/2) = 0.0e+00;  log coefficient = 0.309708487179
+   F = p1_x p2_y (satisfies B1): D{F,W1} - {F,V1} = 1.4e-166;  log coefficient - (Z1/4){F,a}/a^(3/2) = 0.0e+00;  log coefficient = 0
+   F = (q1_x p2_y - q2_y p1_x)^2 p1_z: D{F,W1} - {F,V1} = 1.4e-166;  log coefficient - (Z1/4){F,a}/a^(3/2) = 0.0e+00;  log coefficient = 0.234493568864
+
+2. hydrogen, H = p^2/2 - Z/r:  p_inf = p + Z s1 + Z^2 s2 + ...
+   true flow to t = 50: |p_inf(q(t), p(t)) - p_inf(q, p)| = 7.71e-22;  |p(t) - p_inf| = 0.0652
+   true flow to t = 400: |p_inf(q(t), p(t)) - p_inf(q, p)| = 5.7e-22;  |p(t) - p_inf| = 0.0122
+   s1 = dp_inf/dZ at Z = 0: ['-2.14984908468', '0.455651657901', '0.066654781125']
+   |s1 - (-int_0^+inf (q+tp)/|q+tp|^3 dt)| = 8.2e-22;   control, base point -inf: 2.94
+   s2 = (1/2) d^2 p_inf/dZ^2: ['-1.858601364', '-0.6969755114', '1.672741227']
+   |s2 - second-order Dyson integral from t = +inf| = 6.33e-17  (nested quadrature; integrand ~ ln t / t^2)
+   t = 100.0: |s1(q+tp)| = 0.0115, |s2(q+tp)| = 7.16e-5;  control |s1(q-tp)| = 2.94
+   t = 1.0e+4: |s1(q+tp)| = 0.000115, |s2(q+tp)| = 7.14e-9;  control |s1(q-tp)| = 2.94
+   t = 1.0e+6: |s1(q+tp)| = 1.15e-6, |s2(q+tp)| = 7.14e-13;  control |s1(q-tp)| = 2.94
+
+3. Riemann-Hurwitz for C(t)(sqrt Q1, sqrt Q2, sqrt Q12) (three quadratics, 6 distinct roots; (Z_2)^3 cover of P^1):
+   2g - 2 = 8(-2) + 6*4  =>  g = 5;  quotients: three elliptic curves y^2 = Q_i Q_j, one genus-2 curve y^2 = Q1 Q2 Q12, 1+1+1+2 = 5
+   two radicals: 2g - 2 = 4(-2) + 4*2  =>  g = 1 (the curve of ../symmetry_pseudo)

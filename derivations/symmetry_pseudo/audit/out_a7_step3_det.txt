@@ -1,0 +1,13 @@
+== 1. quadrature, 30 digits ==
+  [README witness E != 0] 2T = (2.25694 + 0.0j), ellipse mu = ['0.78', '0.573', '0.237']
+     det = (26.66953159022 + 213.8148040158j)   |det|/prod(row max) = 0.0132   README: -26.6695315902 - 213.814804016i
+  [README witness E = 0] 2T = (-1.97215e-31 + 0.0j), ellipse mu = ['0.331', '0.732', '0.28']
+     det = (11.12532253178 - 55.7087640067j)   |det|/prod(row max) = 0.000291   README: 11.1253225318 - 55.7087640067i
+  [my point E != 0] 2T = (1.34382 + 0.0j), ellipse mu = ['0.466', '0.461', '0.207']
+     det = (-6304.355313216 + 1122.245751655j)   |det|/prod(row max) = 0.00371
+  [my point E = 0 (p1 = (3,4), p2 = i(25/13, 60/13))] 2T = (0.0 + 0.0j), ellipse mu = ['0.734', '0.725', '1.18']
+     det = (-1.73106192306e-9 + 5.903889362854e-10j)   |det|/prod(row max) = 0.000156
+
+== 2. ball enclosures at my points ==
+  [my point E != 0] det = [-6304.355313 +/- 3.64e-7] + [1122.245752 +/- 4.93e-7]j;  contains 0: False
+  [my point E = 0] det = [1.731062e-9 +/- 1.53e-16] + [-5.90389e-10 +/- 1.40e-16]j;  contains 0: False

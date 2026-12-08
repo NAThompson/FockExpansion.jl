@@ -1,0 +1,235 @@
+Sector intertwiners  H_B D = R H_A  of order <= n, reduced modulo H_A   (intertwiners.py; controls: out_controls.txt)
+Entry = plateau of J(D0) = number of independent D0-jets of the unknown reduced D (N_B x N_A matrix) that extend to
+a solution of all kept equations (Taylor degree <= D-2), modular ranks.  J(D0) is constant from a small D0 up to
+D0 = D-n-1 in every run (the top n+1 degrees are not yet constrained at truncation degree D).
+  '*' : in some run the plateau reaches the finite-type threshold D0 = 4n+1 (needs D >= 5n+2)
+EVIDENCE, not a certificate: modular ranks, and J is a difference of two modular ranks (see report).
+  '!' : runs disagree (none occurred if no '!' below)
+couplings: generic (Z1,Z2,lam,E) = (1.7,0.9,0.61,-1.37); the single-coupling columns use the same values; helium Z1=Z2=2,
+lam=1, E0=-2.903724377034120.  base points (r1,r2,r12): pt0 = (1.3,1.4,1.5), pt1 = (15/8,13/8,1/2).
+primes: [2147483629, 2147483587, 65521].  Prediction for Z1*lam != 0 (last five columns): 1 if A = B, else 0.
+
+== order n <= 1 ==
+A->B           kin    kin,E       Z1     Z1,E     Z1Z2   Z1Z2,E      lam    lam,E    Z1lam  Z1lam,E  generic    He E0   He E=0
+S->S            7*       2*       1*       1*       1*       1*       1*       1*       1*       1*       1*       1*       1*
+S->Po           4*       2*       1*       1*       0*       0*       1*       1*       0*       0*       0*       0*       0*
+S->Pe           4*       2*       1*       1*       1*       1*       1*       1*       0*       0*       0*       0*       0*
+S->De           1*       1*       0*       0*       0*       0*       0*       0*       0*       0*       0*       0*       0*
+S->Do           0*       0*       0*       0*       0*       0*       0*       0*       0*       0*       0*       0*       0*
+Po->Po          6*       5*       2*       2*       2*       2*       2*       2*       1*       1*       1*       1*       1*
+Pe->Pe          7*       2*       1*       1*       1*       1*       1*       1*       1*       1*       1*       1*       1*
+Po->Pe          4*       2*       1*       1*       0*       0*       1*       1*       0*       0*       0*       0*       0*
+Pe->Po          4*       2*       1*       1*       0*       0*       1*       1*       0*       0*       0*       0*       0*
+Po->S           4*       2*       1*       1*       0*       0*       1*       1*       0*       0*       0*       0*       0*
+Pe->S           4*       2*       1*       1*       1*       1*       1*       1*       0*       0*       0*       0*       0*
+De->De          6*       5*       2*       2*       2*       2*       2*       2*       1*       1*       1*       1*       1*
+Do->Do          6*       5*       2*       2*       2*       2*       2*       2*       1*       1*       1*       1*       1*
+
+== order n <= 2 ==
+A->B           kin    kin,E       Z1     Z1,E     Z1Z2   Z1Z2,E      lam    lam,E    Z1lam  Z1lam,E  generic    He E0   He E=0
+S->S           26*       8*       3*       3*       3*       3*       3*       3*       1*       1*       1*       1*       1*
+S->Po          24*       8*       3*       3*       2*       2*       3*       3*       0*       0*       0*       0*       0*
+S->Pe          20*       5*       1*       1*       1*       1*       1*       1*       0*       0*       0*       0*       0*
+S->De          18*      10*       2*       2*       1*       1*       2*       2*       0*       0*       0*       0*       0*
+S->Do          12*       4*       1*       1*       0*       0*       1*       1*       0*       0*       0*       0*       0*
+Po->Po         31*      20*       5*       5*       4*       4*       5*       5*       1*       1*       1*       1*       1*
+Pe->Pe         26*       8*       3*       3*       3*       3*       3*       3*       1*       1*       1*       1*       1*
+Po->Pe         24*       8*       3*       3*       2*       2*       3*       3*       0*       0*       0*       0*       0*
+Pe->Po         24*       8*       3*       3*       2*       2*       3*       3*       0*       0*       0*       0*       0*
+Po->S          24*       8*       3*       3*       2*       2*       3*       3*       0*       0*       0*       0*       0*
+Pe->S          20*       5*       1*       1*       1*       1*       1*       1*       0*       0*       0*       0*       0*
+De->De          37       26        6        6        5        5        6        6        1        1       1*       1*        1
+Do->Do         31*      20*       5*       5*       4*       4*       5*       5*       1*       1*       1*       1*       1*
+
+== order n <= 3 ==
+A->B           kin    kin,E       Z1     Z1,E     Z1Z2   Z1Z2,E      lam    lam,E    Z1lam  Z1lam,E  generic    He E0   He E=0
+S->S            70       16        4        4        3        3        4        4        1        1       1*       1*        1
+S->Po           80       24        6        6        4        4        6        6        0        0        0       0*        0
+S->Pe           60       15        4        4        3        3        4        4        0        0       0*       0*        0
+S->De           79       29        4        4        1        1        4        4        0        0        0        0        0
+S->Do           56       16        3        3        2        2        3        3        0        0        0       0*        0
+Po->Po         108       52       11       11        6        6       11       11        1        1        1        1        1
+Pe->Pe          70       16        4        4        3        3        4        4        1        1       1*       1*        1
+Po->Pe          80       24        6        6        4        4        6        6        0        0        0       0*        0
+Pe->Po          80       24        6        6        4        4        6        6        0        0        0       0*        0
+Po->S           80       24        6        6        4        4        6        6        0        0        0       0*        0
+Pe->S           60       15        4        4        3        3        4        4        0        0       0*       0*        0
+
+== order n <= 4 ==
+A->B           kin    kin,E       Z1     Z1,E     Z1Z2   Z1Z2,E      lam    lam,E    Z1lam  Z1lam,E  generic    He E0   He E=0
+S->S             -       36        -        8        -        7        -        8        -        1        1        1        -
+S->Po            -       54        -       11        -        8        -       11        -        0        0        0        -
+S->Pe            -       30        -        5        -        4        -        5        -        0        0        0        -
+S->Do            -       42        -        7        -        4        -        7        -        0        0        0        -
+Pe->Pe           -       36        -        8        -        7        -        8        -        1        1        1        -
+Po->Pe           -       54        -       11        -        8        -       11        -        0        0        0        -
+Pe->Po           -       54        -       11        -        8        -       11        -        0        0        0        -
+Po->S            -       54        -       11        -        8        -       11        -        0        0        0        -
+Pe->S            -       30        -        5        -        4        -        5        -        0        0        0        -
+
+Prediction check (columns Z1lam .. He E=0): ALL entries agree with (1 if A = B else 0)
+
+== runs ==   A->B n D pt p : per case 'value[D0 first..last of plateau]'
+S->S n<=1 D=8 pt0 p=2147483587 rank(M)=576 of 756 x 660: generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+S->S n<=1 D=8 pt0 p=2147483629 rank(M)=570 of 756 x 660: kin: 7[1..6]; kin,E: 2[0..6]; Z1: 1[0..6]; Z1,E: 1[0..6]; Z1Z2: 1[0..6]; Z1Z2,E: 1[0..6]; lam: 1[0..6]; lam,E: 1[0..6]; Z1lam: 1[0..6]; Z1lam,E: 1[0..6]; generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+S->S n<=1 D=8 pt1 p=2147483587 rank(M)=576 of 756 x 660: generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+S->S n<=1 D=8 pt1 p=2147483629 rank(M)=576 of 756 x 660: generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+S->Po n<=1 D=8 pt0 p=2147483587 rank(M)=1154 of 1512 x 1320: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+S->Po n<=1 D=8 pt0 p=2147483629 rank(M)=1150 of 1512 x 1320: kin: 4[0..6]; kin,E: 2[0..6]; Z1: 1[0..6]; Z1,E: 1[0..6]; Z1Z2: 0[0..6]; Z1Z2,E: 0[0..6]; lam: 1[0..6]; lam,E: 1[0..6]; Z1lam: 0[0..6]; Z1lam,E: 0[0..6]; generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+S->Po n<=1 D=8 pt1 p=2147483587 rank(M)=1154 of 1512 x 1320: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+S->Po n<=1 D=8 pt1 p=2147483629 rank(M)=1154 of 1512 x 1320: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+S->Pe n<=1 D=8 pt0 p=2147483587 rank(M)=577 of 756 x 660: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+S->Pe n<=1 D=8 pt0 p=2147483629 rank(M)=573 of 756 x 660: kin: 4[0..6]; kin,E: 2[0..6]; Z1: 1[0..6]; Z1,E: 1[0..6]; Z1Z2: 1[0..6]; Z1Z2,E: 1[0..6]; lam: 1[0..6]; lam,E: 1[0..6]; Z1lam: 0[0..6]; Z1lam,E: 0[0..6]; generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+S->Pe n<=1 D=8 pt1 p=2147483587 rank(M)=577 of 756 x 660: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+S->Pe n<=1 D=8 pt1 p=2147483629 rank(M)=577 of 756 x 660: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+S->De n<=1 D=8 pt0 p=2147483587 rank(M)=1731 of 2268 x 1980: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+S->De n<=1 D=8 pt0 p=2147483629 rank(M)=1730 of 2268 x 1980: kin: 1[0..6]; kin,E: 1[0..6]; Z1: 0[0..6]; Z1,E: 0[0..6]; Z1Z2: 0[0..6]; Z1Z2,E: 0[0..6]; lam: 0[0..6]; lam,E: 0[0..6]; Z1lam: 0[0..6]; Z1lam,E: 0[0..6]; generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+S->De n<=1 D=8 pt1 p=2147483587 rank(M)=1731 of 2268 x 1980: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+S->De n<=1 D=8 pt1 p=2147483629 rank(M)=1731 of 2268 x 1980: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+S->Do n<=1 D=8 pt0 p=2147483587 rank(M)=1154 of 1512 x 1320: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+S->Do n<=1 D=8 pt0 p=2147483629 rank(M)=1154 of 1512 x 1320: kin: 0[0..6]; kin,E: 0[0..6]; Z1: 0[0..6]; Z1,E: 0[0..6]; Z1Z2: 0[0..6]; Z1Z2,E: 0[0..6]; lam: 0[0..6]; lam,E: 0[0..6]; Z1lam: 0[0..6]; Z1lam,E: 0[0..6]; generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+S->Do n<=1 D=8 pt1 p=2147483587 rank(M)=1154 of 1512 x 1320: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+S->Do n<=1 D=8 pt1 p=2147483629 rank(M)=1154 of 1512 x 1320: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+Po->Po n<=1 D=8 pt0 p=2147483587 rank(M)=2307 of 3024 x 2640: generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+Po->Po n<=1 D=8 pt0 p=2147483629 rank(M)=2302 of 3024 x 2640: kin: 6[0..6]; kin,E: 5[0..6]; Z1: 2[0..6]; Z1,E: 2[0..6]; Z1Z2: 2[0..6]; Z1Z2,E: 2[0..6]; lam: 2[0..6]; lam,E: 2[0..6]; Z1lam: 1[0..6]; Z1lam,E: 1[0..6]; generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+Po->Po n<=1 D=8 pt1 p=2147483587 rank(M)=2307 of 3024 x 2640: generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+Po->Po n<=1 D=8 pt1 p=2147483629 rank(M)=2307 of 3024 x 2640: generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+Pe->Pe n<=1 D=8 pt0 p=2147483587 rank(M)=576 of 756 x 660: generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+Pe->Pe n<=1 D=8 pt0 p=2147483629 rank(M)=570 of 756 x 660: kin: 7[1..6]; kin,E: 2[0..6]; Z1: 1[0..6]; Z1,E: 1[0..6]; Z1Z2: 1[0..6]; Z1Z2,E: 1[0..6]; lam: 1[0..6]; lam,E: 1[0..6]; Z1lam: 1[0..6]; Z1lam,E: 1[0..6]; generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+Pe->Pe n<=1 D=8 pt1 p=2147483587 rank(M)=576 of 756 x 660: generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+Pe->Pe n<=1 D=8 pt1 p=2147483629 rank(M)=576 of 756 x 660: generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+Po->Pe n<=1 D=8 pt0 p=2147483587 rank(M)=1154 of 1512 x 1320: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+Po->Pe n<=1 D=8 pt0 p=2147483629 rank(M)=1150 of 1512 x 1320: kin: 4[0..6]; kin,E: 2[0..6]; Z1: 1[0..6]; Z1,E: 1[0..6]; Z1Z2: 0[0..6]; Z1Z2,E: 0[0..6]; lam: 1[0..6]; lam,E: 1[0..6]; Z1lam: 0[0..6]; Z1lam,E: 0[0..6]; generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+Po->Pe n<=1 D=8 pt1 p=2147483587 rank(M)=1154 of 1512 x 1320: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+Po->Pe n<=1 D=8 pt1 p=2147483629 rank(M)=1154 of 1512 x 1320: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+Pe->Po n<=1 D=8 pt0 p=2147483587 rank(M)=1154 of 1512 x 1320: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+Pe->Po n<=1 D=8 pt0 p=2147483629 rank(M)=1150 of 1512 x 1320: kin: 4[0..6]; kin,E: 2[0..6]; Z1: 1[0..6]; Z1,E: 1[0..6]; Z1Z2: 0[0..6]; Z1Z2,E: 0[0..6]; lam: 1[0..6]; lam,E: 1[0..6]; Z1lam: 0[0..6]; Z1lam,E: 0[0..6]; generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+Pe->Po n<=1 D=8 pt1 p=2147483587 rank(M)=1154 of 1512 x 1320: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+Pe->Po n<=1 D=8 pt1 p=2147483629 rank(M)=1154 of 1512 x 1320: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+Po->S n<=1 D=8 pt0 p=2147483587 rank(M)=1154 of 1512 x 1320: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+Po->S n<=1 D=8 pt0 p=2147483629 rank(M)=1150 of 1512 x 1320: kin: 4[0..6]; kin,E: 2[0..6]; Z1: 1[0..6]; Z1,E: 1[0..6]; Z1Z2: 0[0..6]; Z1Z2,E: 0[0..6]; lam: 1[0..6]; lam,E: 1[0..6]; Z1lam: 0[0..6]; Z1lam,E: 0[0..6]; generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+Po->S n<=1 D=8 pt1 p=2147483587 rank(M)=1154 of 1512 x 1320: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+Po->S n<=1 D=8 pt1 p=2147483629 rank(M)=1154 of 1512 x 1320: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+Pe->S n<=1 D=8 pt0 p=2147483587 rank(M)=577 of 756 x 660: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+Pe->S n<=1 D=8 pt0 p=2147483629 rank(M)=573 of 756 x 660: kin: 4[1..6]; kin,E: 2[0..6]; Z1: 1[0..6]; Z1,E: 1[0..6]; Z1Z2: 1[0..6]; Z1Z2,E: 1[0..6]; lam: 1[0..6]; lam,E: 1[0..6]; Z1lam: 0[0..6]; Z1lam,E: 0[0..6]; generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+Pe->S n<=1 D=8 pt1 p=2147483587 rank(M)=577 of 756 x 660: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+Pe->S n<=1 D=8 pt1 p=2147483629 rank(M)=577 of 756 x 660: generic: 0[0..6]; He E0: 0[0..6]; He E=0: 0[0..6]
+De->De n<=1 D=8 pt0 p=2147483587 rank(M)=5192 of 6804 x 5940: generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+De->De n<=1 D=8 pt0 p=2147483629 rank(M)=5187 of 6804 x 5940: kin: 6[0..6]; kin,E: 5[0..6]; Z1: 2[0..6]; Z1,E: 2[0..6]; Z1Z2: 2[0..6]; Z1Z2,E: 2[0..6]; lam: 2[0..6]; lam,E: 2[0..6]; Z1lam: 1[0..6]; Z1lam,E: 1[0..6]; generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+De->De n<=1 D=8 pt1 p=2147483587 rank(M)=5192 of 6804 x 5940: generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+De->De n<=1 D=8 pt1 p=2147483629 rank(M)=5192 of 6804 x 5940: generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+Do->Do n<=1 D=8 pt0 p=2147483587 rank(M)=2307 of 3024 x 2640: generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+Do->Do n<=1 D=8 pt0 p=2147483629 rank(M)=2302 of 3024 x 2640: kin: 6[0..6]; kin,E: 5[0..6]; Z1: 2[0..6]; Z1,E: 2[0..6]; Z1Z2: 2[0..6]; Z1Z2,E: 2[0..6]; lam: 2[0..6]; lam,E: 2[0..6]; Z1lam: 1[0..6]; Z1lam,E: 1[0..6]; generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+Do->Do n<=1 D=8 pt1 p=2147483587 rank(M)=2307 of 3024 x 2640: generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+Do->Do n<=1 D=8 pt1 p=2147483629 rank(M)=2307 of 3024 x 2640: generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+S->S n<=2 D=12 pt0 p=2147483587 rank(M)=3756 of 4576 x 4095: generic: 1[0..9]; He E0: 1[0..9]; He E=0: 1[0..9]
+S->S n<=2 D=12 pt0 p=2147483629 rank(M)=3731 of 4576 x 4095: kin: 26[1..9]; kin,E: 8[0..9]; Z1: 3[0..9]; Z1,E: 3[0..9]; Z1Z2: 3[0..9]; Z1Z2,E: 3[0..9]; lam: 3[0..9]; lam,E: 3[0..9]; Z1lam: 1[0..9]; Z1lam,E: 1[0..9]; generic: 1[0..9]; He E0: 1[0..9]; He E=0: 1[0..9]
+S->S n<=2 D=12 pt1 p=2147483587 rank(M)=3756 of 4576 x 4095: generic: 1[0..9]; He E0: 1[0..9]; He E=0: 1[0..9]
+S->S n<=2 D=12 pt1 p=2147483629 rank(M)=3756 of 4576 x 4095: generic: 1[0..9]; He E0: 1[0..9]; He E=0: 1[0..9]
+S->Po n<=2 D=12 pt0 p=2147483587 rank(M)=7514 of 9152 x 8190: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+S->Po n<=2 D=12 pt0 p=2147483629 rank(M)=7490 of 9152 x 8190: kin: 24[1..9]; kin,E: 8[0..9]; Z1: 3[0..9]; Z1,E: 3[0..9]; Z1Z2: 2[0..9]; Z1Z2,E: 2[0..9]; lam: 3[0..9]; lam,E: 3[0..9]; Z1lam: 0[0..9]; Z1lam,E: 0[0..9]; generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+S->Po n<=2 D=12 pt1 p=2147483587 rank(M)=7514 of 9152 x 8190: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+S->Po n<=2 D=12 pt1 p=2147483629 rank(M)=7514 of 9152 x 8190: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+S->Pe n<=2 D=12 pt0 p=2147483587 rank(M)=3757 of 4576 x 4095: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+S->Pe n<=2 D=12 pt0 p=2147483629 rank(M)=3737 of 4576 x 4095: kin: 20[1..9]; kin,E: 5[0..9]; Z1: 1[0..9]; Z1,E: 1[0..9]; Z1Z2: 1[0..9]; Z1Z2,E: 1[0..9]; lam: 1[0..9]; lam,E: 1[0..9]; Z1lam: 0[0..9]; Z1lam,E: 0[0..9]; generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+S->Pe n<=2 D=12 pt1 p=2147483587 rank(M)=3757 of 4576 x 4095: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+S->Pe n<=2 D=12 pt1 p=2147483629 rank(M)=3757 of 4576 x 4095: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+S->De n<=2 D=12 pt0 p=2147483587 rank(M)=11271 of 13728 x 12285: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+S->De n<=2 D=12 pt0 p=2147483629 rank(M)=11253 of 13728 x 12285: kin: 18[0..9]; kin,E: 10[0..9]; Z1: 2[0..9]; Z1,E: 2[0..9]; Z1Z2: 1[0..9]; Z1Z2,E: 1[0..9]; lam: 2[0..9]; lam,E: 2[0..9]; Z1lam: 0[0..9]; Z1lam,E: 0[0..9]; generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+S->De n<=2 D=12 pt1 p=2147483587 rank(M)=11271 of 13728 x 12285: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+S->De n<=2 D=12 pt1 p=2147483629 rank(M)=11271 of 13728 x 12285: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+S->Do n<=2 D=12 pt0 p=2147483587 rank(M)=7514 of 9152 x 8190: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+S->Do n<=2 D=12 pt0 p=2147483629 rank(M)=7502 of 9152 x 8190: kin: 12[0..9]; kin,E: 4[0..9]; Z1: 1[0..9]; Z1,E: 1[0..9]; Z1Z2: 0[0..9]; Z1Z2,E: 0[0..9]; lam: 1[0..9]; lam,E: 1[0..9]; Z1lam: 0[0..9]; Z1lam,E: 0[0..9]; generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+S->Do n<=2 D=12 pt1 p=2147483587 rank(M)=7514 of 9152 x 8190: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+S->Do n<=2 D=12 pt1 p=2147483629 rank(M)=7514 of 9152 x 8190: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+Po->Po n<=2 D=12 pt0 p=2147483587 rank(M)=15027 of 18304 x 16380: generic: 1[0..9]; He E0: 1[0..9]; He E=0: 1[0..9]
+Po->Po n<=2 D=12 pt0 p=2147483629 rank(M)=14997 of 18304 x 16380: kin: 31[1..9]; kin,E: 20[0..9]; Z1: 5[0..9]; Z1,E: 5[0..9]; Z1Z2: 4[0..9]; Z1Z2,E: 4[0..9]; lam: 5[0..9]; lam,E: 5[0..9]; Z1lam: 1[0..9]; Z1lam,E: 1[0..9]; generic: 1[0..9]; He E0: 1[0..9]; He E=0: 1[0..9]
+Po->Po n<=2 D=12 pt1 p=2147483587 rank(M)=15027 of 18304 x 16380: generic: 1[0..9]; He E0: 1[0..9]; He E=0: 1[0..9]
+Po->Po n<=2 D=12 pt1 p=2147483629 rank(M)=15027 of 18304 x 16380: generic: 1[0..9]; He E0: 1[0..9]; He E=0: 1[0..9]
+Pe->Pe n<=2 D=12 pt0 p=2147483587 rank(M)=3756 of 4576 x 4095: generic: 1[0..9]; He E0: 1[0..9]; He E=0: 1[0..9]
+Pe->Pe n<=2 D=12 pt0 p=2147483629 rank(M)=3731 of 4576 x 4095: kin: 26[1..9]; kin,E: 8[0..9]; Z1: 3[0..9]; Z1,E: 3[0..9]; Z1Z2: 3[0..9]; Z1Z2,E: 3[0..9]; lam: 3[0..9]; lam,E: 3[0..9]; Z1lam: 1[0..9]; Z1lam,E: 1[0..9]; generic: 1[0..9]; He E0: 1[0..9]; He E=0: 1[0..9]
+Pe->Pe n<=2 D=12 pt1 p=2147483587 rank(M)=3756 of 4576 x 4095: generic: 1[0..9]; He E0: 1[0..9]; He E=0: 1[0..9]
+Pe->Pe n<=2 D=12 pt1 p=2147483629 rank(M)=3756 of 4576 x 4095: generic: 1[0..9]; He E0: 1[0..9]; He E=0: 1[0..9]
+Po->Pe n<=2 D=12 pt0 p=2147483587 rank(M)=7514 of 9152 x 8190: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+Po->Pe n<=2 D=12 pt0 p=2147483629 rank(M)=7490 of 9152 x 8190: kin: 24[1..9]; kin,E: 8[0..9]; Z1: 3[0..9]; Z1,E: 3[0..9]; Z1Z2: 2[0..9]; Z1Z2,E: 2[0..9]; lam: 3[0..9]; lam,E: 3[0..9]; Z1lam: 0[0..9]; Z1lam,E: 0[0..9]; generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+Po->Pe n<=2 D=12 pt1 p=2147483587 rank(M)=7514 of 9152 x 8190: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+Po->Pe n<=2 D=12 pt1 p=2147483629 rank(M)=7514 of 9152 x 8190: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+Pe->Po n<=2 D=12 pt0 p=2147483587 rank(M)=7514 of 9152 x 8190: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+Pe->Po n<=2 D=12 pt0 p=2147483629 rank(M)=7490 of 9152 x 8190: kin: 24[1..9]; kin,E: 8[0..9]; Z1: 3[0..9]; Z1,E: 3[0..9]; Z1Z2: 2[0..9]; Z1Z2,E: 2[0..9]; lam: 3[0..9]; lam,E: 3[0..9]; Z1lam: 0[0..9]; Z1lam,E: 0[0..9]; generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+Pe->Po n<=2 D=12 pt1 p=2147483587 rank(M)=7514 of 9152 x 8190: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+Pe->Po n<=2 D=12 pt1 p=2147483629 rank(M)=7514 of 9152 x 8190: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+Po->S n<=2 D=12 pt0 p=2147483587 rank(M)=7514 of 9152 x 8190: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+Po->S n<=2 D=12 pt0 p=2147483629 rank(M)=7490 of 9152 x 8190: kin: 24[1..9]; kin,E: 8[0..9]; Z1: 3[0..9]; Z1,E: 3[0..9]; Z1Z2: 2[0..9]; Z1Z2,E: 2[0..9]; lam: 3[0..9]; lam,E: 3[0..9]; Z1lam: 0[0..9]; Z1lam,E: 0[0..9]; generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+Po->S n<=2 D=12 pt1 p=2147483587 rank(M)=7514 of 9152 x 8190: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+Po->S n<=2 D=12 pt1 p=2147483629 rank(M)=7514 of 9152 x 8190: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+Pe->S n<=2 D=12 pt0 p=2147483587 rank(M)=3757 of 4576 x 4095: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+Pe->S n<=2 D=12 pt0 p=2147483629 rank(M)=3737 of 4576 x 4095: kin: 20[1..9]; kin,E: 5[0..9]; Z1: 1[0..9]; Z1,E: 1[0..9]; Z1Z2: 1[0..9]; Z1Z2,E: 1[0..9]; lam: 1[0..9]; lam,E: 1[0..9]; Z1lam: 0[0..9]; Z1lam,E: 0[0..9]; generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+Pe->S n<=2 D=12 pt1 p=2147483587 rank(M)=3757 of 4576 x 4095: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+Pe->S n<=2 D=12 pt1 p=2147483629 rank(M)=3757 of 4576 x 4095: generic: 0[0..9]; He E0: 0[0..9]; He E=0: 0[0..9]
+De->De n<=2 D=9 pt0 p=2147483629 rank(M)=15497 of 17280 x 17820: kin: 37[1..6]; kin,E: 26[0..6]; Z1: 6[0..6]; Z1,E: 6[0..6]; Z1Z2: 5[0..6]; Z1Z2,E: 5[0..6]; lam: 6[0..6]; lam,E: 6[0..6]; Z1lam: 1[0..6]; Z1lam,E: 1[0..6]; generic: 1[0..6]; He E0: 1[0..6]; He E=0: 1[0..6]
+De->De n<=2 D=12 pt0 p=65521 rank(M)=33812 of 41184 x 36855: generic: 1[0..9]; He E0: 1[0..9]
+De->De n<=2 D=12 pt1 p=65521 rank(M)=33812 of 41184 x 36855: He E0: 1[0..9]
+Do->Do n<=2 D=12 pt0 p=2147483587 rank(M)=15027 of 18304 x 16380: generic: 1[0..9]; He E0: 1[0..9]; He E=0: 1[0..9]
+Do->Do n<=2 D=12 pt0 p=2147483629 rank(M)=14997 of 18304 x 16380: kin: 31[1..9]; kin,E: 20[0..9]; Z1: 5[0..9]; Z1,E: 5[0..9]; Z1Z2: 4[0..9]; Z1Z2,E: 4[0..9]; lam: 5[0..9]; lam,E: 5[0..9]; Z1lam: 1[0..9]; Z1lam,E: 1[0..9]; generic: 1[0..9]; He E0: 1[0..9]; He E=0: 1[0..9]
+Do->Do n<=2 D=12 pt1 p=2147483587 rank(M)=15027 of 18304 x 16380: generic: 1[0..9]; He E0: 1[0..9]; He E=0: 1[0..9]
+Do->Do n<=2 D=12 pt1 p=2147483629 rank(M)=15027 of 18304 x 16380: generic: 1[0..9]; He E0: 1[0..9]; He E=0: 1[0..9]
+S->S n<=3 D=11 pt0 p=2147483629 rank(M)=5104 of 5500 x 5824: kin: 70[2..7]; kin,E: 16[1..7]; Z1: 4[0..7]; Z1,E: 4[0..7]; Z1Z2: 3[0..7]; Z1Z2,E: 3[0..7]; lam: 4[0..7]; lam,E: 4[0..7]; Z1lam: 1[0..7]; Z1lam,E: 1[0..7]; generic: 1[0..7]; He E0: 1[0..7]; He E=0: 1[0..7]
+S->S n<=3 D=11 pt1 p=2147483587 rank(M)=5173 of 5500 x 5824: generic: 1[0..7]; He E0: 1[0..7]; He E=0: 1[0..7]
+S->S n<=3 D=16 pt0 p=2147483629 rank(M)=14553 of 17000 x 15504: generic: 1[0..12]; He E0: 1[0..12]
+S->S n<=3 D=16 pt1 p=2147483587 rank(M)=14553 of 17000 x 15504: He E0: 1[0..12]
+S->S n<=3 D=17 pt0 p=2147483629 rank(M)=17229 of 20400 x 18240: generic: 1[0..13]; He E0: 1[0..13]
+S->Po n<=3 D=11 pt0 p=2147483629 rank(M)=10268 of 11000 x 11648: kin: 80[1..7]; kin,E: 24[0..7]; Z1: 6[0..7]; Z1,E: 6[0..7]; Z1Z2: 4[0..7]; Z1Z2,E: 4[0..7]; lam: 6[0..7]; lam,E: 6[0..7]; Z1lam: 0[0..7]; Z1lam,E: 0[0..7]; generic: 0[0..7]; He E0: 0[0..7]; He E=0: 0[0..7]
+S->Po n<=3 D=11 pt1 p=2147483587 rank(M)=10348 of 11000 x 11648: generic: 0[0..7]; He E0: 0[0..7]; He E=0: 0[0..7]
+S->Po n<=3 D=16 pt0 p=2147483629 rank(M)=29108 of 34000 x 31008: generic: 0[0..12]; He E0: 0[0..12]
+S->Po n<=3 D=16 pt1 p=2147483587 rank(M)=29108 of 34000 x 31008: He E0: 0[0..12]
+S->Po n<=3 D=17 pt0 p=65521 rank(M)=34460 of 40800 x 36480: He E0: 0[0..13]
+S->Pe n<=3 D=11 pt0 p=2147483629 rank(M)=5114 of 5500 x 5824: kin: 60[2..7]; kin,E: 15[1..7]; Z1: 4[0..7]; Z1,E: 4[0..7]; Z1Z2: 3[0..7]; Z1Z2,E: 3[0..7]; lam: 4[0..7]; lam,E: 4[0..7]; Z1lam: 0[0..7]; Z1lam,E: 0[0..7]; generic: 0[0..7]; He E0: 0[0..7]; He E=0: 0[0..7]
+S->Pe n<=3 D=11 pt1 p=2147483587 rank(M)=5174 of 5500 x 5824: generic: 0[0..7]; He E0: 0[0..7]; He E=0: 0[0..7]
+S->Pe n<=3 D=16 pt0 p=2147483629 rank(M)=14554 of 17000 x 15504: generic: 0[0..12]; He E0: 0[0..12]
+S->Pe n<=3 D=16 pt1 p=2147483587 rank(M)=14554 of 17000 x 15504: He E0: 0[0..12]
+S->Pe n<=3 D=17 pt0 p=2147483629 rank(M)=17230 of 20400 x 18240: generic: 0[0..13]; He E0: 0[0..13]
+S->De n<=3 D=11 pt0 p=2147483629 rank(M)=15443 of 16500 x 17472: kin: 79[1..7]; kin,E: 29[0..7]; Z1: 4[0..7]; Z1,E: 4[0..7]; Z1Z2: 1[0..7]; Z1Z2,E: 1[0..7]; lam: 4[0..7]; lam,E: 4[0..7]; Z1lam: 0[0..7]; Z1lam,E: 0[0..7]; generic: 0[0..7]; He E0: 0[0..7]; He E=0: 0[0..7]
+S->De n<=3 D=11 pt1 p=2147483587 rank(M)=15522 of 16500 x 17472: generic: 0[0..7]; He E0: 0[0..7]; He E=0: 0[0..7]
+S->De n<=3 D=16 pt0 p=65521 rank(M)=43662 of 51000 x 46512: He E0: 0[0..12]
+S->Do n<=3 D=11 pt0 p=2147483629 rank(M)=10292 of 11000 x 11648: kin: 56[1..7]; kin,E: 16[0..7]; Z1: 3[0..7]; Z1,E: 3[0..7]; Z1Z2: 2[0..7]; Z1Z2,E: 2[0..7]; lam: 3[0..7]; lam,E: 3[0..7]; Z1lam: 0[0..7]; Z1lam,E: 0[0..7]; generic: 0[0..7]; He E0: 0[0..7]; He E=0: 0[0..7]
+S->Do n<=3 D=11 pt1 p=2147483587 rank(M)=10348 of 11000 x 11648: generic: 0[0..7]; He E0: 0[0..7]; He E=0: 0[0..7]
+S->Do n<=3 D=16 pt0 p=2147483629 rank(M)=29108 of 34000 x 31008: generic: 0[0..12]; He E0: 0[0..12]
+S->Do n<=3 D=16 pt1 p=2147483587 rank(M)=29108 of 34000 x 31008: He E0: 0[0..12]
+S->Do n<=3 D=17 pt0 p=65521 rank(M)=34460 of 40800 x 36480: He E0: 0[0..13]
+Po->Po n<=3 D=11 pt0 p=2147483629 rank(M)=20588 of 22000 x 23296: kin: 108[1..7]; kin,E: 52[1..7]; Z1: 11[0..7]; Z1,E: 11[0..7]; Z1Z2: 6[0..7]; Z1Z2,E: 6[0..7]; lam: 11[0..7]; lam,E: 11[0..7]; Z1lam: 1[0..7]; Z1lam,E: 1[0..7]; generic: 1[0..7]; He E0: 1[0..7]; He E=0: 1[0..7]
+Po->Po n<=3 D=11 pt1 p=2147483587 rank(M)=20695 of 22000 x 23296: generic: 1[0..7]; He E0: 1[0..7]; He E=0: 1[0..7]
+Po->Po n<=3 D=14 pt0 p=65521 rank(M)=40199 of 45500 x 43520: He E0: 1[0..10]
+Pe->Pe n<=3 D=11 pt0 p=2147483629 rank(M)=5104 of 5500 x 5824: kin: 70[2..7]; kin,E: 16[1..7]; Z1: 4[0..7]; Z1,E: 4[0..7]; Z1Z2: 3[0..7]; Z1Z2,E: 3[0..7]; lam: 4[0..7]; lam,E: 4[0..7]; Z1lam: 1[0..7]; Z1lam,E: 1[0..7]; generic: 1[0..7]; He E0: 1[0..7]; He E=0: 1[0..7]
+Pe->Pe n<=3 D=11 pt1 p=2147483587 rank(M)=5173 of 5500 x 5824: generic: 1[0..7]; He E0: 1[0..7]; He E=0: 1[0..7]
+Pe->Pe n<=3 D=16 pt0 p=2147483629 rank(M)=14553 of 17000 x 15504: generic: 1[0..12]; He E0: 1[0..12]
+Pe->Pe n<=3 D=16 pt1 p=2147483587 rank(M)=14553 of 17000 x 15504: He E0: 1[0..12]
+Pe->Pe n<=3 D=17 pt0 p=2147483629 rank(M)=17229 of 20400 x 18240: generic: 1[0..13]; He E0: 1[0..13]
+Po->Pe n<=3 D=11 pt0 p=2147483629 rank(M)=10268 of 11000 x 11648: kin: 80[1..7]; kin,E: 24[0..7]; Z1: 6[0..7]; Z1,E: 6[0..7]; Z1Z2: 4[0..7]; Z1Z2,E: 4[0..7]; lam: 6[0..7]; lam,E: 6[0..7]; Z1lam: 0[0..7]; Z1lam,E: 0[0..7]; generic: 0[0..7]; He E0: 0[0..7]; He E=0: 0[0..7]
+Po->Pe n<=3 D=11 pt1 p=2147483587 rank(M)=10348 of 11000 x 11648: generic: 0[0..7]; He E0: 0[0..7]; He E=0: 0[0..7]
+Po->Pe n<=3 D=16 pt0 p=2147483629 rank(M)=29108 of 34000 x 31008: generic: 0[0..12]; He E0: 0[0..12]
+Po->Pe n<=3 D=16 pt1 p=2147483587 rank(M)=29108 of 34000 x 31008: He E0: 0[0..12]
+Po->Pe n<=3 D=17 pt0 p=65521 rank(M)=34460 of 40800 x 36480: He E0: 0[0..13]
+Pe->Po n<=3 D=11 pt0 p=2147483629 rank(M)=10268 of 11000 x 11648: kin: 80[1..7]; kin,E: 24[0..7]; Z1: 6[0..7]; Z1,E: 6[0..7]; Z1Z2: 4[0..7]; Z1Z2,E: 4[0..7]; lam: 6[0..7]; lam,E: 6[0..7]; Z1lam: 0[0..7]; Z1lam,E: 0[0..7]; generic: 0[0..7]; He E0: 0[0..7]; He E=0: 0[0..7]
+Pe->Po n<=3 D=11 pt1 p=2147483587 rank(M)=10348 of 11000 x 11648: generic: 0[0..7]; He E0: 0[0..7]; He E=0: 0[0..7]
+Pe->Po n<=3 D=16 pt0 p=2147483629 rank(M)=29108 of 34000 x 31008: generic: 0[0..12]; He E0: 0[0..12]
+Pe->Po n<=3 D=16 pt1 p=2147483587 rank(M)=29108 of 34000 x 31008: He E0: 0[0..12]
+Pe->Po n<=3 D=17 pt0 p=65521 rank(M)=34460 of 40800 x 36480: He E0: 0[0..13]
+Po->S n<=3 D=11 pt0 p=2147483629 rank(M)=10268 of 11000 x 11648: kin: 80[1..7]; kin,E: 24[0..7]; Z1: 6[0..7]; Z1,E: 6[0..7]; Z1Z2: 4[0..7]; Z1Z2,E: 4[0..7]; lam: 6[0..7]; lam,E: 6[0..7]; Z1lam: 0[0..7]; Z1lam,E: 0[0..7]; generic: 0[0..7]; He E0: 0[0..7]; He E=0: 0[0..7]
+Po->S n<=3 D=11 pt1 p=2147483587 rank(M)=10348 of 11000 x 11648: generic: 0[0..7]; He E0: 0[0..7]; He E=0: 0[0..7]
+Po->S n<=3 D=16 pt0 p=2147483629 rank(M)=29108 of 34000 x 31008: generic: 0[0..12]; He E0: 0[0..12]
+Po->S n<=3 D=16 pt1 p=2147483587 rank(M)=29108 of 34000 x 31008: He E0: 0[0..12]
+Po->S n<=3 D=17 pt0 p=65521 rank(M)=34460 of 40800 x 36480: He E0: 0[0..13]
+Pe->S n<=3 D=11 pt0 p=2147483629 rank(M)=5114 of 5500 x 5824: kin: 60[2..7]; kin,E: 15[1..7]; Z1: 4[0..7]; Z1,E: 4[0..7]; Z1Z2: 3[0..7]; Z1Z2,E: 3[0..7]; lam: 4[0..7]; lam,E: 4[0..7]; Z1lam: 0[0..7]; Z1lam,E: 0[0..7]; generic: 0[0..7]; He E0: 0[0..7]; He E=0: 0[0..7]
+Pe->S n<=3 D=11 pt1 p=2147483587 rank(M)=5174 of 5500 x 5824: generic: 0[0..7]; He E0: 0[0..7]; He E=0: 0[0..7]
+Pe->S n<=3 D=16 pt0 p=2147483629 rank(M)=14554 of 17000 x 15504: generic: 0[0..12]; He E0: 0[0..12]
+Pe->S n<=3 D=16 pt1 p=2147483587 rank(M)=14554 of 17000 x 15504: He E0: 0[0..12]
+Pe->S n<=3 D=17 pt0 p=2147483629 rank(M)=17230 of 20400 x 18240: generic: 0[0..13]; He E0: 0[0..13]
+S->S n<=4 D=13 pt0 p=2147483629 rank(M)=12579 of 13104 x 14000: kin,E: 36[1..8]; Z1,E: 8[0..8]; Z1Z2,E: 7[0..8]; lam,E: 8[0..8]; Z1lam,E: 1[0..8]; generic: 1[0..8]; He E0: 1[0..8]
+S->Po n<=4 D=13 pt0 p=2147483629 rank(M)=25176 of 26208 x 28000: kin,E: 54[1..8]; Z1,E: 11[0..8]; Z1Z2,E: 8[0..8]; lam,E: 11[0..8]; Z1lam,E: 0[0..8]; generic: 0[0..8]; He E0: 0[0..8]
+S->Pe n<=4 D=13 pt0 p=2147483629 rank(M)=12585 of 13104 x 14000: kin,E: 30[1..8]; Z1,E: 5[0..8]; Z1Z2,E: 4[0..8]; lam,E: 5[0..8]; Z1lam,E: 0[0..8]; generic: 0[0..8]; He E0: 0[0..8]
+S->Do n<=4 D=13 pt0 p=2147483629 rank(M)=25188 of 26208 x 28000: kin,E: 42[0..8]; Z1,E: 7[0..8]; Z1Z2,E: 4[0..8]; lam,E: 7[0..8]; Z1lam,E: 0[0..8]; generic: 0[0..8]; He E0: 0[0..8]
+Pe->Pe n<=4 D=13 pt0 p=2147483629 rank(M)=12579 of 13104 x 14000: kin,E: 36[1..8]; Z1,E: 8[0..8]; Z1Z2,E: 7[0..8]; lam,E: 8[0..8]; Z1lam,E: 1[0..8]; generic: 1[0..8]; He E0: 1[0..8]
+Po->Pe n<=4 D=13 pt0 p=2147483629 rank(M)=25176 of 26208 x 28000: kin,E: 54[1..8]; Z1,E: 11[0..8]; Z1Z2,E: 8[0..8]; lam,E: 11[0..8]; Z1lam,E: 0[0..8]; generic: 0[0..8]; He E0: 0[0..8]
+Pe->Po n<=4 D=13 pt0 p=2147483629 rank(M)=25176 of 26208 x 28000: kin,E: 54[1..8]; Z1,E: 11[0..8]; Z1Z2,E: 8[0..8]; lam,E: 11[0..8]; Z1lam,E: 0[0..8]; generic: 0[0..8]; He E0: 0[0..8]
+Po->S n<=4 D=13 pt0 p=2147483629 rank(M)=25176 of 26208 x 28000: kin,E: 54[1..8]; Z1,E: 11[0..8]; Z1Z2,E: 8[0..8]; lam,E: 11[0..8]; Z1lam,E: 0[0..8]; generic: 0[0..8]; He E0: 0[0..8]
+Pe->S n<=4 D=13 pt0 p=2147483629 rank(M)=12585 of 13104 x 14000: kin,E: 30[1..8]; Z1,E: 5[0..8]; Z1Z2,E: 4[0..8]; lam,E: 5[0..8]; Z1lam,E: 0[0..8]; generic: 0[0..8]; He E0: 0[0..8]

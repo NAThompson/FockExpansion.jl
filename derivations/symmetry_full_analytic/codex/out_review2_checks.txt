@@ -1,0 +1,16 @@
+PASS central projection trace, k=0: 1
+PASS central projection trace, k=1: 2*C/3
+PASS central projection trace, k=2: 2*C*(4*C - 3)/15
+PASS central projection trace, k=3: 4*C*(C - 2)*(4*C - 3)/35
+PASS central projection trace, k=4: 8*C*(C - 2)*(4*C - 15)*(4*C - 3)/315
+PASS central projection trace, k=5: 16*C*(C - 6)*(C - 2)*(4*C - 15)*(4*C - 3)/693
+PASS central projection trace, k=6: 16*C*(C - 6)*(C - 2)*(4*C - 35)*(4*C - 15)*(4*C - 3)/3003
+PASS central projection trace, k=7: 32*C*(C - 12)*(C - 6)*(C - 2)*(4*C - 35)*(4*C - 15)*(4*C - 3)/6435
+PASS central projection trace, k=8: 128*C*(C - 12)*(C - 6)*(C - 2)*(4*C - 63)*(4*C - 35)*(4*C - 15)*(4*C - 3)/109395
+PASS central projection trace, k=9: 256*C*(C - 20)*(C - 12)*(C - 6)*(C - 2)*(4*C - 63)*(4*C - 35)*(4*C - 15)*(4*C - 3)/230945
+PASS central projection trace, k=10: 256*C*(C - 20)*(C - 12)*(C - 6)*(C - 2)*(4*C - 99)*(4*C - 63)*(4*C - 35)*(4*C - 15)*(4*C - 3)/969969
+PASS finite graded small-O example: every nonzero-weight term is algebraically exact
+PASS E=0 direction: (Q1,Q2,Q12)=[2, -2, -2], odd exact form residue 0, dlog(r1) coefficient 1
+PASS author odd logarithm has extra poles y^2+z^2=0; it is not a small-O example
+PASS field-control example: sigma=sqrt(z), sigma prime=sigma/(2z), algebraic but not rational
+ALL PASS (targeted checks only)

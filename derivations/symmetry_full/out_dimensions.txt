@@ -1,0 +1,32 @@
+Number of symmetry operators of order <= n modulo A H (constants included), full two-electron operator on R^6
+H = -1/2 Delta_6 - Z1/r1 - Z2/r2 + lam/r12 - E.   Sources: out_first_order_r6.txt (n <= 1, symbolic),
+out_r6_n1_D5.txt, out_r6_n2_D7.txt, out_r6_n3_D9.txt (upper bound = dim ker_p(M), rigorous over Q),
+out_known_symmetries_r6.txt (lower bound = independent principal symbols of known commuting operators).
+"certified" = upper bound equals lower bound.  Every entry below is certified in that sense, for the
+sampled couplings (generic: Z1 = 1.7, Z2 = 0.9, lam = 0.61, E = -1.37; helium: Z1 = Z2 = 2, lam = 1) and for
+operators analytic near the base point; n <= 1 is in addition proved for all couplings (symbolic).
+
+case                                   | n <= 1          | n <= 2          | n <= 3            | attained by
+---------------------------------------+-----------------+-----------------+-------------------+------------------------------------------
+kinetic only (E = 0)                   |  29  certified  | 329  certified  | 2254  certified   | conformal algebra so(7,1): 1+28+300+1925
+E only (E != 0)                        |  22  certified  | 217  certified  | 1372  certified   | Euclidean algebra e(6): 1+21+195+1155
+Z1 only (E = 0 and E != 0)             |  10  certified  |  57  certified  |  239  certified   | L1, L2, p2, Runge-Lenz A1: 1+9+47+182
+Z1, Z2 (lam = 0; E = 0 and E != 0)     |   7  certified  |  35  certified  |  131  certified   | L1, L2, A1, A2, h1: 1+6+28+96
+lam only (E = 0 and E != 0)            |  10  certified  |  57  certified  |  239  certified   | P, L_R, L_r, relative Runge-Lenz: 1+9+47+182
+Z1, lam (Z2 = 0; E = 0 and E != 0)     |   4  certified  |  10  certified  |   20  certified   | polynomials in L = L1 + L2: 1+3+6+10
+generic Z1, Z2, lam (E = 0 and E != 0) |   4  certified  |  10  certified  |   20  certified   | polynomials in L
+helium (E = 0 and E = -2.903724377034120) | 4  certified |  10  certified  |   20  certified   | polynomials in L
+
+machine-readable (case, n1, n2, n3):
+kinetic,29,329,2254
+E,22,217,1372
+Z1,10,57,239
+Z1Z2,7,35,131
+lam,10,57,239
+Z1lam,4,10,20
+generic,4,10,20
+helium,4,10,20
+
+Runs: p = 65521, base point 0 (q1 = (-14/5, -1, -2/5), q2 = (-12/5, 3/10, 6/5); r1 = 3, r2 = 27/10, r12 = 21/10);
+repeated with identical counts at p = 65519 and/or base point 1 (q1 = (-2, 1/9, -2/3), q2 = (-28/9, -10/9, -4/9);
+r1 = 19/9, r2 = 10/3, r12 = 5/3): see the out_r6_* files for which.

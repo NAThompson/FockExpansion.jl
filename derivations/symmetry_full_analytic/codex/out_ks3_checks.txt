@@ -1,0 +1,11 @@
+KS: |w|^2=r^2, Jac Jac^t=4r I, horizontal T=2r xi^2: PASS
+horizontal rank=3 on generic patch; null-quadric domain/injectivity: PASS
+flat1 evaluation rank over Q = 10 expected 10
+flat2 evaluation rank over Q = 35 expected 35
+charge1 evaluation rank over Q = 4 expected 4
+charge1_rank2 evaluation rank over Q = 20 expected 20
+charge2 evaluation rank over Q = 1 expected 1
+charge2_rank2 evaluation rank over Q = 10 expected 10
+P and special-conformal K: D(P)=0, D(K)=4q T: PASS
+All assertions PASS
+top-system trace reduction, parallel Pe/De/I/J, invariant charge-two split: PASS

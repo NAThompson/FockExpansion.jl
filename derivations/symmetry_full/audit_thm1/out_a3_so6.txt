@@ -1,0 +1,8 @@
+generators: 6, span dimension 6
+  closure step: dimension 15
+  closure step: dimension 15
+generated Lie algebra: dimension 15 ; all antisymmetric: True (so(6) has dimension 15)
+E != 0, p = (1,2,3,4,5,6): p.p = 91; rank of the generated fields at p = 5 (dim M_E = 5)
+E = 0 cone, p = (1,2,2, 3i,0,0): p.p = 0; rank of the generated fields at p = 5 (dim M_E = 5)
+E = 0 cone, p1 isotropic: p = (1,i,0, 0,0,0): p.p = 0; rank of the generated fields at p = 5 (dim M_E = 5)
+rank of the six generators alone at a generic p: 4

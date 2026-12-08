@@ -1,0 +1,208 @@
+== 1. planar / KS dictionary (all identities checked symbolically) ==
+(i)   w = (|z1|^2 - |z2|^2, 2 Re conj(z1) z2, 2 Im conj(z1) z2), |w| = |q|^2;  (dw/dq)(dw/dq)^T = 4|w| 1_3;
+      p = (dw/dq)^T xi_w + s (rotation vector), J = s|w|: on J = 0, xi_w = (dw/dq) p / (4|w|) is unique;  |p|^2 = 4 |w| |xi_w|^2   OK
+(ii)  on J = 0:  p.grad_q w_a = 4|w| xi_a,   p.grad_q xi_a = -2 |xi|^2 w_a/|w|;  hence for mu(w, xi_w):
+      p.grad_q mu = 4|w| xi.grad_w mu - 2|xi|^2 grad|w|.d_xi mu = {2|w||xi|^2, mu}_w   (1/2 |p|^2 = 2|w||xi_w|^2)   OK
+(iii) w = (x - y, 2z, w3), w3 = 2 Im conj(z1) z2 = +-2 sqrt(xy - z^2), |w| = x + y;  xi_(x,y,z) = (dw/d(x,y,z))^T xi_w:
+      xi_x = xi1 + (2y/w3) xi3, xi_y = -xi1 + (2x/w3) xi3, xi_z = 2 xi2 - (4z/w3) xi3;
+      g(xi, xi) = 4 (x + y) |xi_w|^2 = 4 |w| |xi_w|^2 = |p|^2   (constant 4)   OK
+(iv)  theta = conj(p_1c) = p1x - i p1y = 2 [xi1 conj(z1) + (xi2 + i xi3) conj(z2)] on J = 0 (weight -1, linear in xi_w).
+      On the null cone xi = (pi0^2 - pi1^2, i(pi0^2 + pi1^2), 2 pi0 pi1):
+          theta       = 2 (pi0 + pi1) * L,     L  = (pi0 - pi1) conj(z1) + i (pi0 + pi1) conj(z2)   (weight -1)
+          conj(p_2c)  = 2i (pi0 - pi1) * L,    p_1c = 2 (pi0 - pi1) * L',  L' = (pi0 + pi1) z1 + i (pi0 - pi1) z2
+          L * L' = xi_w . w = q.p/2  (the dilation)
+      theta is NOT a perfect square in (pi0 : pi1): discriminant = 16*(q1x - I*q1y)**2 != 0.  It is a product of a
+      CONSTANT spinor (pi0 + pi1) and the q-dependent spinor L; the weight -1 object on the cone is L alone.
+
+== 2. dim K_k(A -> B) from the twisted equation, no structure assumed ==
+equation (derived by composing symbols, ktop_eq.py):  -1/2 {g, sigma} + C_B(xi) sigma - sigma C_A(xi) == 0 mod g(xi, xi);
+reduced sigma (degree <= 1 in xi_x), power series at (x, y, z) = (2, 3, 1) to degree D, all Taylor equations of
+degree <= D - 1; integer matrix M.  'jets' = dimension of the 2k-jets that extend = #low - (rank M - rank M_high),
+high = unknowns of degree > 2k.  M_high has full column rank in every run (mod p, hence over Q), so
+dim K_k <= nullity_Q(M) <= nullity_p(M) = jets (finite type: a solution with zero 2k-jet is zero).
+p = 2147483629; 'exactQ' = the same two ranks over Q (fmpz_mat.rank) for the small systems.
+   S->S  k=0 D= 1      3 x     4  rank     3  high     3 (full)  nullity = jets =    1 exactQ  [0s]
+   S->S  k=0 D= 3     30 x    20  rank    19  high    19 (full)  nullity = jets =    1 exactQ  [0s]
+   S->Po k=0 D= 1      6 x     8  rank     6  high     6 (full)  nullity = jets =    2 exactQ  [0s]
+   S->Po k=0 D= 3     60 x    40  rank    40  high    38 (full)  nullity = jets =    0 exactQ  [0s]
+   S->Pe k=0 D= 1      3 x     4  rank     3  high     3 (full)  nullity = jets =    1 exactQ  [0s]
+   S->Pe k=0 D= 3     30 x    20  rank    19  high    19 (full)  nullity = jets =    1 exactQ  [0s]
+  Po->Po k=0 D= 1     12 x    16  rank    12  high    12 (full)  nullity = jets =    4 exactQ  [0s]
+  Po->Po k=0 D= 3    120 x    80  rank    78  high    76 (full)  nullity = jets =    2 exactQ  [0s]
+  Pe->Pe k=0 D= 1      3 x     4  rank     3  high     3 (full)  nullity = jets =    1 exactQ  [0s]
+  Pe->Pe k=0 D= 3     30 x    20  rank    19  high    19 (full)  nullity = jets =    1 exactQ  [0s]
+  Po->Pe k=0 D= 1      6 x     8  rank     6  high     6 (full)  nullity = jets =    2 exactQ  [0s]
+  Po->Pe k=0 D= 3     60 x    40  rank    40  high    38 (full)  nullity = jets =    0 exactQ  [0s]
+  Pe->Po k=0 D= 1      6 x     8  rank     6  high     6 (full)  nullity = jets =    2 exactQ  [0s]
+  Pe->Po k=0 D= 3     60 x    40  rank    40  high    38 (full)  nullity = jets =    0 exactQ  [0s]
+   S->De k=0 D= 1      9 x    12  rank     9  high     9 (full)  nullity = jets =    3 exactQ  [0s]
+   S->De k=0 D= 3     90 x    60  rank    59  high    57 (full)  nullity = jets =    1 exactQ  [0s]
+   S->Do k=0 D= 1      6 x     8  rank     6  high     6 (full)  nullity = jets =    2 exactQ  [0s]
+   S->Do k=0 D= 3     60 x    40  rank    40  high    38 (full)  nullity = jets =    0 exactQ  [0s]
+   S->S  k=1 D= 5    175 x   168  rank   158  high   138 (full)  nullity = jets =   10 exactQ  [0s]
+   S->S  k=1 D= 7    420 x   360  rank   350  high   330 (full)  nullity = jets =   10 exactQ  [0s]
+   S->Po k=1 D= 5    350 x   336  rank   326  high   276 (full)  nullity = jets =   10 exactQ  [0s]
+   S->Po k=1 D= 7    840 x   720  rank   712  high   660 (full)  nullity = jets =    8  [0s]
+   S->Pe k=1 D= 5    175 x   168  rank   158  high   138 (full)  nullity = jets =   10 exactQ  [0s]
+   S->Pe k=1 D= 7    420 x   360  rank   350  high   330 (full)  nullity = jets =   10 exactQ  [0s]
+  Po->Po k=1 D= 5    700 x   672  rank   646  high   552 (full)  nullity = jets =   26 exactQ  [1s]
+  Po->Po k=1 D= 7   1680 x  1440  rank  1418  high  1320 (full)  nullity = jets =   22  [1s]
+  Pe->Pe k=1 D= 5    175 x   168  rank   158  high   138 (full)  nullity = jets =   10 exactQ  [0s]
+  Pe->Pe k=1 D= 7    420 x   360  rank   350  high   330 (full)  nullity = jets =   10 exactQ  [0s]
+  Po->Pe k=1 D= 5    350 x   336  rank   326  high   276 (full)  nullity = jets =   10 exactQ  [0s]
+  Po->Pe k=1 D= 7    840 x   720  rank   712  high   660 (full)  nullity = jets =    8  [0s]
+  Pe->Po k=1 D= 5    350 x   336  rank   326  high   276 (full)  nullity = jets =   10 exactQ  [0s]
+  Pe->Po k=1 D= 7    840 x   720  rank   712  high   660 (full)  nullity = jets =    8  [0s]
+   S->De k=1 D= 5    525 x   504  rank   488  high   414 (full)  nullity = jets =   16 exactQ  [0s]
+   S->De k=1 D= 7   1260 x  1080  rank  1068  high   990 (full)  nullity = jets =   12  [1s]
+   S->Do k=1 D= 5    350 x   336  rank   326  high   276 (full)  nullity = jets =   10 exactQ  [0s]
+   S->Do k=1 D= 7    840 x   720  rank   712  high   660 (full)  nullity = jets =    8  [0s]
+   S->S  k=2 D= 9   1155 x  1100  rank  1065  high   925 (full)  nullity = jets =   35  [1s]
+   S->S  k=2 D=10   1540 x  1430  rank  1395  high  1255 (full)  nullity = jets =   35  [1s]
+   S->Po k=2 D= 9   2310 x  2200  rank  2158  high  1850 (full)  nullity = jets =   42  [4s]
+   S->Po k=2 D=10   3080 x  2860  rank  2820  high  2510 (full)  nullity = jets =   40  [8s]
+   S->Pe k=2 D= 9   1155 x  1100  rank  1065  high   925 (full)  nullity = jets =   35  [1s]
+   S->Pe k=2 D=10   1540 x  1430  rank  1395  high  1255 (full)  nullity = jets =   35  [1s]
+  Po->Po k=2 D= 9   4620 x  4400  rank  4306  high  3700 (full)  nullity = jets =   94  [24s]
+  Po->Po k=2 D=10   6160 x  5720  rank  5630  high  5020 (full)  nullity = jets =   90  [54s]
+  Pe->Pe k=2 D= 9   1155 x  1100  rank  1065  high   925 (full)  nullity = jets =   35  [1s]
+  Pe->Pe k=2 D=10   1540 x  1430  rank  1395  high  1255 (full)  nullity = jets =   35  [1s]
+  Po->Pe k=2 D= 9   2310 x  2200  rank  2158  high  1850 (full)  nullity = jets =   42  [3s]
+  Po->Pe k=2 D=10   3080 x  2860  rank  2820  high  2510 (full)  nullity = jets =   40  [8s]
+  Pe->Po k=2 D= 9   2310 x  2200  rank  2158  high  1850 (full)  nullity = jets =   42  [3s]
+  Pe->Po k=2 D=10   3080 x  2860  rank  2820  high  2510 (full)  nullity = jets =   40  [8s]
+   S->De k=2 D= 9   3465 x  3300  rank  3241  high  2775 (full)  nullity = jets =   59  [10s]
+   S->De k=2 D=10   4620 x  4290  rank  4235  high  3765 (full)  nullity = jets =   55  [23s]
+   S->Do k=2 D= 9   2310 x  2200  rank  2158  high  1850 (full)  nullity = jets =   42  [3s]
+   S->Do k=2 D=10   3080 x  2860  rank  2820  high  2510 (full)  nullity = jets =   40  [8s]
+   S->S  k=3 D= 8   1080 x  1155  rank  1071  high   567 (full)  nullity = jets =   84  [0s]
+   S->S  k=3 D= 9   1485 x  1540  rank  1456  high   952 (full)  nullity = jets =   84  [1s]
+   S->Pe k=3 D= 8   1080 x  1155  rank  1071  high   567 (full)  nullity = jets =   84  [0s]
+   S->Pe k=3 D= 9   1485 x  1540  rank  1456  high   952 (full)  nullity = jets =   84  [1s]
+  Pe->Pe k=3 D= 8   1080 x  1155  rank  1071  high   567 (full)  nullity = jets =   84  [0s]
+  Pe->Pe k=3 D= 9   1485 x  1540  rank  1456  high   952 (full)  nullity = jets =   84  [1s]
+
+== 3. the predicted count ==
+Rational conventions (ktop_planar.py): a_i = z_i, b_i = conj z_i independent; xi.dw = c1 dw1 + cp d(w2 + i w3) + cm d(w2 - i w3);
+cone c1 = A B, cp = A^2/2, cm = -B^2/2;  theta/2 = B L, L = A b1 - B b2;  p_1c/2 = A L', L' = B a1 + A a2;  L L' = xi.w;
+flat CKTs of rank n on the cone = Sym^{2n} of the twistor coordinates (A, B, Om1 = B w1 + A w+, Om2 = A w1 - B w-).
+   identities for theta, p_1c, L L' = xi.w, A Om1 + B Om2 = 2 xi.w, transport of Om1, Om2: OK
+
+d_k(m) := dim {flat polynomial CKTs of rank k + m divisible by theta^m on the cone}:
+   upper bound: exact rank (over Q) of the vanishing conditions (order m at B = 0 and at L = 0) at random integer points;
+   lower bound: the family mu = B^m (A Om1 + B Om2)^m nu = (theta/2)^m L'^m 2^m nu, nu in Sym^{2k-m}: C(2k - m + 3, 3).
+   k  m  brute  C(2k-m+3,3)
+   0  0      1      1  OK
+   0  1      0      0  OK
+   0  2      0      0  OK
+   0  3      0      0  OK
+   0  4      0      0  OK
+   1  0     10     10  OK
+   1  1      4      4  OK
+   1  2      1      1  OK
+   1  3      0      0  OK
+   1  4      0      0  OK
+   2  0     35     35  OK
+   2  1     20     20  OK
+   2  2     10     10  OK
+   2  3      4      4  OK
+   3  0     84     84  OK
+   3  1     56     56  OK
+   3  2     35     35  OK
+   => divisibility by theta^m forces divisibility by B^m (constant spinor) and by (xi.w)^m = (L L')^m (the quadric
+      A Om1 + B Om2 = 0 is irreducible and contains the zeros of L and of L'); hence
+      K_k^planar(weight m > 0) = L'^m * Sym^{2k-m}(A, B, Om1, Om2),  weight -m: L^m * Sym^{2k-m};  zero for m > 2k.
+
+Assembly.  Weights about the normal: S {0}, Po {+1, -1}, Pe {0}, De {+2, 0, -2}, Do {+1, -1}; frames (rows = weights):
+   Po: [[z1, z2], [conj z1, conj z2]];  Pe: [i w3];  De: [[z1^2, z1 z2, z2^2], [x, z, y], [conj...]];  Do: i w3 * (Po frame).
+   K_k(A -> B) = sum over ALL pairs (m', m) of K_k^planar(weight m' - m):  dim = sum_{m', m} C(2k - |m' - m| + 3, 3).
+   NO reflection constraint for local solutions: the in-plane flip maps w3 -> -w3, i.e. the germ at a generic point to a
+   germ at another point (it relates the (m', m) and (-m', -m) entries of a GLOBAL solution, it does not cut the local space).
+
+Predicted solutions converted to sigma(x, y, z, om = i w3; xi) and tested in the equation of part 2:
+   sigma = Y_B^{-1} lambda Y_A in the section z1 = 1 (weight 0: independent of the section), lambda lifted from the cone.
+   'symbolic': E[sigma] == 0 mod g and mod om^2 = 4(z^2 - xy), exactly; 'points': E = 0 exactly at 3 rational points x
+   (2k+4) rational null covectors each; rank = exact rank of the values of the family at random rational points (a lower bound
+   for the dimension of its span).
+   S->S  k=0  predicted    1  solve the equation:    1  rank    1  (symbolic)  [0s]
+   S->Po k=0  predicted    0  solve the equation:    0  rank    0  (-)  [0s]
+   S->Pe k=0  predicted    1  solve the equation:    1  rank    1  (symbolic)  [0s]
+        sigma = [[1/om]]
+  Po->Po k=0  predicted    2  solve the equation:    2  rank    2  (symbolic)  [0s]
+        sigma = [[-(-om + 2*z)/(2*om), -(-om + 2*z)*(om + 2*z)/(4*om*x)], [x/om, (om + 2*z)/(2*om)]]
+        sigma = [[(om + 2*z)/(2*om), (-om + 2*z)*(om + 2*z)/(4*om*x)], [-x/om, -(-om + 2*z)/(2*om)]]
+  Pe->Pe k=0  predicted    1  solve the equation:    1  rank    1  (symbolic)  [0s]
+  Po->Pe k=0  predicted    0  solve the equation:    0  rank    0  (-)  [0s]
+  Pe->Po k=0  predicted    0  solve the equation:    0  rank    0  (-)  [0s]
+   S->De k=0  predicted    1  solve the equation:    1  rank    1  (symbolic)  [0s]
+        sigma = [[-(-om + 2*z)*(om + 2*z)/(2*om**2*x)], [4*z/om**2], [-2*x/om**2]]
+   S->Do k=0  predicted    0  solve the equation:    0  rank    0  (-)  [0s]
+   S->S  k=1  predicted   10  solve the equation:   10  rank   10  (symbolic)  [2s]
+   S->Po k=1  predicted    8  solve the equation:    8  rank    8  (symbolic)  [3s]
+        sigma = [[(-om + 2*z)*(om*xi_y + x*xi_z + 2*xi_y*z)/(4*om*x)], [-(om*xi_y + x*xi_z + 2*xi_y*z)/(2*om)]]
+        sigma = [[(om + 2*z)*(-om*xi_y + x*xi_z + 2*xi_y*z)/(4*om*x)], [-(-om*xi_y + x*xi_z + 2*xi_y*z)/(2*om)]]
+   S->Pe k=1  predicted   10  solve the equation:   10  rank   10  (symbolic)  [2s]
+  Po->Po k=1  predicted   22  solve the equation:   22  rank   22  (symbolic)  [19s]
+  Pe->Pe k=1  predicted   10  solve the equation:   10  rank   10  (symbolic)  [1s]
+  Po->Pe k=1  predicted    8  solve the equation:    8  rank    8  (symbolic)  [3s]
+  Pe->Po k=1  predicted    8  solve the equation:    8  rank    8  (symbolic)  [2s]
+   S->De k=1  predicted   12  solve the equation:   12  rank   12  (symbolic)  [8s]
+   S->Do k=1  predicted    8  solve the equation:    8  rank    8  (symbolic)  [3s]
+   S->S  k=2  predicted   35  solve the equation:   35  rank   35  (points)  [3s]
+   S->Po k=2  predicted   40  solve the equation:   40  rank   40  (points)  [5s]
+   S->Pe k=2  predicted   35  solve the equation:   35  rank   35  (points)  [2s]
+  Po->Po k=2  predicted   90  solve the equation:   90  rank   90  (points)  [17s]
+  Pe->Pe k=2  predicted   35  solve the equation:   35  rank   35  (points)  [2s]
+  Po->Pe k=2  predicted   40  solve the equation:   40  rank   40  (points)  [4s]
+  Pe->Po k=2  predicted   40  solve the equation:   40  rank   40  (points)  [5s]
+   S->De k=2  predicted   55  solve the equation:   55  rank   55  (points)  [8s]
+   S->Do k=2  predicted   40  solve the equation:   40  rank   40  (points)  [4s]
+
+== 4. table: dim K_k(A -> B), equation (part 2) vs prediction (part 3) ==
+   eq = upper bound over Q from the equation (truncation degree D in brackets; * = also exact ranks over Q);
+   pred = sum_{m',m} C(2k-|m'-m|+3, 3);  fam = verified explicit solutions, rank (lower bound; s = symbolic, p = points).
+   pair    | k=0: eq      pred  fam    | k=1: eq      pred  fam    | k=2: eq      pred  fam    | k=3: eq      pred  fam    
+    S->S   |       1[ 3]*    1    1s   |      10[ 7]*   10   10s   |      35[10]    35   35p   |      84[ 9]    84    -    
+    S->Po  |       0[ 3]*    0    0-   |       8[ 7]     8    8s   |      40[10]    40   40p   |       -       112    -    
+    S->Pe  |       1[ 3]*    1    1s   |      10[ 7]*   10   10s   |      35[10]    35   35p   |      84[ 9]    84    -    
+   Po->Po  |       2[ 3]*    2    2s   |      22[ 7]    22   22s   |      90[10]    90   90p   |       -       238    -    
+   Pe->Pe  |       1[ 3]*    1    1s   |      10[ 7]*   10   10s   |      35[10]    35   35p   |      84[ 9]    84    -    
+   Po->Pe  |       0[ 3]*    0    0-   |       8[ 7]     8    8s   |      40[10]    40   40p   |       -       112    -    
+   Pe->Po  |       0[ 3]*    0    0-   |       8[ 7]     8    8s   |      40[10]    40   40p   |       -       112    -    
+    S->De  |       1[ 3]*    1    1s   |      12[ 7]    12   12s   |      55[10]    55   55p   |       -       154    -    
+    S->Do  |       0[ 3]*    0    0-   |       8[ 7]     8    8s   |      40[10]    40   40p   |       -       112    -    
+   mismatches (eq != pred): none
+
+== 5. the 1-form (degree-parity) test ==
+F = C(r1, r2, r12, rho, w3) over K0 = C(r1^2, r2^2, r12^2): Galois group (Z_2)^5 (x, y, x+y-2z, x+y, xy-z^2: no product
+of a nonempty subset is a square).  A homogeneous element of the character odd in the set S is (prod_S s) * h, h in K0
+homogeneous, deg h even; deg(prod_S s) = #(S & {r1, r2, r12, rho}) + 2 [w3 in S].  So deg == #(S & {r1,r2,r12,rho}) mod 2.
+   degree rule on the 32 character monomials: OK
+   c (degree 0 up to a log)                                         chi_{r1}  chi_{r1,w3}   [control: chi_{r1,rho}, chi_{r1,r2}]
+   log r1                                                             0         0             [0, 0]
+   log(r1 + r2)                                                       0         0             [0, nonzero]
+   log(rho + r1)                                                      0         0             [nonzero, 0]
+   log(r1 + r2 + r12)                                                 0         0             [0, nonzero]
+   r1/rho                                                             0         0             [nonzero, 0]
+   r1 r2/(rho r12)                                                    0         0             [0, 0]
+   log((r1^2+r2^2-r12^2 + i w3)/(2 r1 r2))  [i * angle]               0         0             [0, 0]
+   log(r1 w3 + r2 r12 rho)/... - 3 log r2                             0         0             [0, 0]
+   log(r1 + rho) log-free combination r1 w3/(rho^3 + r12^3)           0         0             [0, 0]
+   (r1 + 2 r2 - r12)/(rho + 3 r1)                                     0         0             [nonzero, nonzero]
+   log(r1^3 + r2 r12 rho + r2 w3)                                     0         0             [0, 0]
+   r1 r12/w3                                                          0         0             [0, 0]
+   random: ratio of homogeneous degree 1                              0         0             [nonzero, nonzero]
+   random: log of homogeneous degree 1                                0         0             [nonzero, nonzero]
+   random: ratio of homogeneous degree 3                              0         0             [nonzero, nonzero]
+   random: log of homogeneous degree 3                                0         0             [nonzero, nonzero]
+   random: ratio of homogeneous degree 2                              0         0             [0, 0]
+   random: log of homogeneous degree 2                                0         0             [0, 0]
+   attempted counterexamples (each violates a hypothesis):
+   c = r1 (degree 1, not 0)                                           chi_{r1} component NONZERO
+   c = log(1 + r1) (dc not homogeneous)                               chi_{r1} component NONZERO
+   c = r1/r2^2 (degree -1)                                            chi_{r1} component NONZERO
+   On R^6 with K0 replaced by C(q) the rule FAILS (C(q) has homogeneous elements of odd degree): c = q_1x/r1 has degree 0
+   and is odd in r1 only.  The test is valid for functions on triangle space (coefficients over C(r1^2, r2^2, r12^2)) only.
+   Result: no counterexample within the hypotheses; the parity argument is correct as stated (it is the observation that
+   an element odd in r1 only is r1 h or r1 w3 h with h in K0 of even degree, so its degree is odd, never -2).
+

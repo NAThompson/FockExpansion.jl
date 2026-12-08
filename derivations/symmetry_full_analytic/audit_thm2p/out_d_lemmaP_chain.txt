@@ -1,0 +1,28 @@
+2T on the parametrised cone (must be 0): 0
+=== S -> P^o, k = 1: sigma = Y'^{-1} (lambda_+, lambda_-)^T, lambda_+- of weight +-1 (4 + 4 solutions) ===
+  weight +1 solution: residual of the twisted equation mod T: [0, 0]
+  weight +1 solution: residual of the twisted equation mod T: [0, 0]
+  weight +1 solution: residual of the twisted equation mod T: [0, 0]
+  weight +1 solution: residual of the twisted equation mod T: [0, 0]
+  weight -1 solution: residual of the twisted equation mod T: [0, 0]
+  weight -1 solution: residual of the twisted equation mod T: [0, 0]
+  weight -1 solution: residual of the twisted equation mod T: [0, 0]
+  weight -1 solution: residual of the twisted equation mod T: [0, 0]
+  one solution written out in the free coordinates (x, z, w3) [y = (z^2 + w3^2/4)/x]:
+     sigma_1 = (xi_x*(-4*w3**3*x - 8*I*w3**2*x*z + 16*w3*x**3 - 16*w3*x*z**2 + 32*I*x**3*z - 32*I*x*z**3) + xi_y*(8*w3**3*x + 16*I*w3**2*x*z + 32*w3*x*z**2 + 64*I*x*z**3) + xi_z*(-I*w3**4 - 4*I*w3**2*x**2 - 8*I*w3**2*z**2 + 32*w3*x**2*z + 48*I*x**2*z**2 - 16*I*z**4))/(32*w3*x**2)
+     sigma_2 = (xi_x*(4*I*w3**2*x - 16*I*x**3 + 16*I*x*z**2) + xi_y*(-8*I*w3**2*x - 32*I*x*z**2) + xi_z*(-w3**3 + 2*I*w3**2*z - 4*w3*x**2 - 4*w3*z**2 - 24*I*x**2*z + 8*I*z**3))/(16*w3*x)
+  denominators of all 8 solutions in (x, z, w3): {16*w3*x**2, 16*w3*x, 32*w3*x**2, 4*w3, 8*w3, 8*w3*x}
+  (x^k is a unit of O: x = r1^2;  i.e. coefficients in Q(i)[x, y, z, w3, 1/(x w3)] inside C(x, y, z, w3))
+  rank of the 8 solutions (values of their coefficients at 6 random points): 8
+  solutions not even in w3 (so not in C(x, y, z)): 8 of 8
+
+=== P^o -> P^o, k = 1: the two weight +-2 entries (lambda = u^2 resp. v^2) and two weight-0 ones ===
+  lambda_{+-} of weight +2: residual mod T: [0, 0, 0, 0]
+     sigma (weight +2 solution) = [[(xi_x*(4*I*w3**2*x + 16*I*x*z**2) + xi_y*(-4*I*w3**2*x - 16*I*x*z**2) + xi_z*(-w3**3 + 2*I*w3**2*z - 4*w3*x**2 - 4*w3*z**2 - 8*I*x**2*z + 8*I*z**3))/(16*w3*x), (xi_x*(4*w3**3*x + 8*I*w3**2*x*z + 16*w3*x*z**2 + 32*I*x*z**3) + xi_y*(-4*w3**3*x - 8*I*w3**2*x*z - 16*w3*x*z**2 - 32*I*x*z**3) + xi_z*(I*w3**4 + 4*I*w3**2*x**2 + 8*I*w3**2*z**2 - 16*w3*x**2*z - 16*I*x**2*z**2 + 16*I*z**4))/(32*w3*x**2)], [(xi_x*(4*w3*x - 8*I*x*z) + xi_y*(-4*w3*x + 8*I*x*z) + xi_z*(I*w3**2 + 4*w3*z + 4*I*x**2 - 4*I*z**2))/(8*w3), (xi_x*(-4*I*w3**2*x - 16*I*x*z**2) + xi_y*(4*I*w3**2*x + 16*I*x*z**2) + xi_z*(w3**3 - 2*I*w3**2*z + 4*w3*x**2 + 4*w3*z**2 + 8*I*x**2*z - 8*I*z**3))/(16*w3*x)]]
+  lambda_{-+} of weight -2: residual mod T: [0, 0, 0, 0]
+  lambda_{++} of weight 0 (a CKV): residual mod T: [0, 0, 0, 0]
+  lambda_{--} of weight 0 (a CKV): residual mod T: [0, 0, 0, 0]
+
+=== control: a wrong weight must fail (lambda_+ := a weight -1 solution in the weight +1 slot) ===
+  (the resulting sigma is not rotation invariant; the gauge z1 = 1 just evaluates it on a slice)
+  residual: [True, True] (True = equation violated, as it must be)

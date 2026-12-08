@@ -1,0 +1,9 @@
+psi_(2, 1): ours - Liverts-Krivec = 0 exactly at 12/12 rational points
+psi_(4, 2): ours - Liverts-Krivec = 0 exactly at 12/12 rational points
+psi_(6, 3): ours - Liverts-Krivec = 0 exactly at 12/12 rational points
+psi_(8, 4): ours - Liverts-Krivec = 0 exactly at 12/12 rational points
+psi52 at (alpha, theta) = (0.7, 1.1): Z^3 part diff 0.0, Z^2 part diff 9.63e-35, f2(series) - f2(closed) = 2.77e-32
+psi52 at (alpha, theta) = (1.9, 2.3): Z^3 part diff 3.73e-34, Z^2 part diff 1.87e-34, f2(series) - f2(closed) = 1.05e-31
+psi52 at (alpha, theta) = (1.2, 0.4): Z^3 part diff 2.41e-34, Z^2 part diff 4.81e-35, f2(series) - f2(closed) = 1.23e-32
+psi52 at (alpha, theta) = (2.6, 2.9): Z^3 part diff 5.78e-34, Z^2 part diff 2.17e-34, f2(series) - f2(closed) = -7.4e-32
+psi52 at (alpha, theta) = (0.3, 1.7): Z^3 part diff -9.63e-35, Z^2 part diff -7.22e-35, f2(series) - f2(closed) = 3.7e-32

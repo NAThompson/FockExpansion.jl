@@ -1,0 +1,1 @@
+{"target": "Pe", "source": "S", "n": 3, "D": 9, "p": 65521, "base": [2, 3, 4], "couplings": ["2", "2", "1", "-3"], "rows": 2948, "cols": 2809, "rank": 2809, "highcols": 2015, "highrank": 2015, "nullity": 0, "lowcols": 794, "projected": 0, "seconds": 8.702}

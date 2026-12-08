@@ -1,0 +1,195 @@
+First-order symmetries S = xi.grad + c of H = -1/2 Delta_6 - Z1/r1 - Z2/r2 + lam/r12 - E on R^6
+notation: (x1,x2,x3) = q1, (x4,x5,x6) = q2, d_i = d/dx_i;  H S = (S + mu) H
+
+(1) determining equations (generic xi, c, mu, V; coefficients of H S - (S+mu) H):  verified
+      order 2: d_i xi_j + d_j xi_i = mu delta_ij;  order 1: grad c = -1/2 Delta xi;  order 0: -1/2 Delta c - xi.grad V = mu (V - E)
+(2) 28-parameter conformal Killing field, mu = 2s + 4 b.x, c = mu + c0, Delta c = 0:  verified
+(3) F = xi.grad V + mu(V-E) = -mu E + sum_i k_i P_i/rho_i^3,  P_i = mu rho_i^2 - xi.grad(rho_i^2)/2:  verified
+    r1^2, r2^2, r12^2 irreducible over Q(i), Hessian rank 3, pairwise distinct:  verified
+    => F = 0  <=>  mu E = 0 and P_i = 0 for each nonzero coupling (Kummer: 1, r1, r2, r12 are independent over C(x))
+
+== kinetic only, E = 0: 28 conformal Killing fields + constants = 29 first-order symmetries
+   direct check (H S - (S+mu) H) f = 0, f = 1, x_i, x_i x_j, for each basis operator, couplings {}: all pass
+   exact evaluation of F at 60 rational points with rational r1, r2, r12: rank 0 => at most 28 fields  (agrees)
+     [a1]  S = d1
+     [a2]  S = d2
+     [a3]  S = d3
+     [a4]  S = d4
+     [a5]  S = d5
+     [a6]  S = d6
+     [w12]  S = d1*x2 - d2*x1
+     [w13]  S = d1*x3 - d3*x1
+     [w14]  S = d1*x4 - d4*x1
+     [w15]  S = d1*x5 - d5*x1
+     [w16]  S = d1*x6 - d6*x1
+     [w23]  S = d2*x3 - d3*x2
+     [w24]  S = d2*x4 - d4*x2
+     [w25]  S = d2*x5 - d5*x2
+     [w26]  S = d2*x6 - d6*x2
+     [w34]  S = d3*x4 - d4*x3
+     [w35]  S = d3*x5 - d5*x3
+     [w36]  S = d3*x6 - d6*x3
+     [w45]  S = d4*x5 - d5*x4
+     [w46]  S = d4*x6 - d6*x4
+     [w56]  S = d5*x6 - d6*x5
+     [s]  S = d1*x1 + d2*x2 + d3*x3 + d4*x4 + d5*x5 + d6*x6 + 2      (mu = 2)
+     [b1]  S = d1*(x1**2 - x2**2 - x3**2 - x4**2 - x5**2 - x6**2) + 2*d2*x1*x2 + 2*d3*x1*x3 + 2*d4*x1*x4 + 2*d5*x1*x5 + 2*d6*x1*x6 + 4*x1      (mu = 4*x1)
+     [b2]  S = 2*d1*x1*x2 + d2*(-x1**2 + x2**2 - x3**2 - x4**2 - x5**2 - x6**2) + 2*d3*x2*x3 + 2*d4*x2*x4 + 2*d5*x2*x5 + 2*d6*x2*x6 + 4*x2      (mu = 4*x2)
+     [b3]  S = 2*d1*x1*x3 + 2*d2*x2*x3 + d3*(-x1**2 - x2**2 + x3**2 - x4**2 - x5**2 - x6**2) + 2*d4*x3*x4 + 2*d5*x3*x5 + 2*d6*x3*x6 + 4*x3      (mu = 4*x3)
+     [b4]  S = 2*d1*x1*x4 + 2*d2*x2*x4 + 2*d3*x3*x4 + d4*(-x1**2 - x2**2 - x3**2 + x4**2 - x5**2 - x6**2) + 2*d5*x4*x5 + 2*d6*x4*x6 + 4*x4      (mu = 4*x4)
+     [b5]  S = 2*d1*x1*x5 + 2*d2*x2*x5 + 2*d3*x3*x5 + 2*d4*x4*x5 + d5*(-x1**2 - x2**2 - x3**2 - x4**2 + x5**2 - x6**2) + 2*d6*x5*x6 + 4*x5      (mu = 4*x5)
+     [b6]  S = 2*d1*x1*x6 + 2*d2*x2*x6 + 2*d3*x3*x6 + 2*d4*x4*x6 + 2*d5*x5*x6 + d6*(-x1**2 - x2**2 - x3**2 - x4**2 - x5**2 + x6**2) + 4*x6      (mu = 4*x6)
+     [c0]  S = 1
+
+== kinetic only, E != 0: 21 conformal Killing fields + constants = 22 first-order symmetries
+   direct check (H S - (S+mu) H) f = 0, f = 1, x_i, x_i x_j, for each basis operator, couplings {'E': -137/100}: all pass
+   exact evaluation of F at 60 rational points with rational r1, r2, r12: rank 7 => at most 21 fields  (agrees)
+     [a1]  S = d1
+     [a2]  S = d2
+     [a3]  S = d3
+     [a4]  S = d4
+     [a5]  S = d5
+     [a6]  S = d6
+     [w12]  S = d1*x2 - d2*x1
+     [w13]  S = d1*x3 - d3*x1
+     [w14]  S = d1*x4 - d4*x1
+     [w15]  S = d1*x5 - d5*x1
+     [w16]  S = d1*x6 - d6*x1
+     [w23]  S = d2*x3 - d3*x2
+     [w24]  S = d2*x4 - d4*x2
+     [w25]  S = d2*x5 - d5*x2
+     [w26]  S = d2*x6 - d6*x2
+     [w34]  S = d3*x4 - d4*x3
+     [w35]  S = d3*x5 - d5*x3
+     [w36]  S = d3*x6 - d6*x3
+     [w45]  S = d4*x5 - d5*x4
+     [w46]  S = d4*x6 - d6*x4
+     [w56]  S = d5*x6 - d6*x5
+     [c0]  S = 1
+
+== Z1 only, E = 0: 9 conformal Killing fields + constants = 10 first-order symmetries
+   direct check (H S - (S+mu) H) f = 0, f = 1, x_i, x_i x_j, for each basis operator, couplings {'Z1': 17/10}: all pass
+   exact evaluation of F at 60 rational points with rational r1, r2, r12: rank 19 => at most 9 fields  (agrees)
+     [a4]  S = d4
+     [a5]  S = d5
+     [a6]  S = d6
+     [w12]  S = d1*x2 - d2*x1
+     [w13]  S = d1*x3 - d3*x1
+     [w23]  S = d2*x3 - d3*x2
+     [w45]  S = d4*x5 - d5*x4
+     [w46]  S = d4*x6 - d6*x4
+     [w56]  S = d5*x6 - d6*x5
+     [c0]  S = 1
+
+== Z1 only, E != 0: 9 conformal Killing fields + constants = 10 first-order symmetries
+   direct check (H S - (S+mu) H) f = 0, f = 1, x_i, x_i x_j, for each basis operator, couplings {'Z1': 17/10, 'E': -137/100}: all pass
+   exact evaluation of F at 60 rational points with rational r1, r2, r12: rank 19 => at most 9 fields  (agrees)
+     [a4]  S = d4
+     [a5]  S = d5
+     [a6]  S = d6
+     [w12]  S = d1*x2 - d2*x1
+     [w13]  S = d1*x3 - d3*x1
+     [w23]  S = d2*x3 - d3*x2
+     [w45]  S = d4*x5 - d5*x4
+     [w46]  S = d4*x6 - d6*x4
+     [w56]  S = d5*x6 - d6*x5
+     [c0]  S = 1
+
+== Z1, Z2 (lam = 0), E = 0: 6 conformal Killing fields + constants = 7 first-order symmetries
+   direct check (H S - (S+mu) H) f = 0, f = 1, x_i, x_i x_j, for each basis operator, couplings {'Z1': 17/10, 'Z2': 9/10}: all pass
+   exact evaluation of F at 60 rational points with rational r1, r2, r12: rank 22 => at most 6 fields  (agrees)
+     [w12]  S = d1*x2 - d2*x1
+     [w13]  S = d1*x3 - d3*x1
+     [w23]  S = d2*x3 - d3*x2
+     [w45]  S = d4*x5 - d5*x4
+     [w46]  S = d4*x6 - d6*x4
+     [w56]  S = d5*x6 - d6*x5
+     [c0]  S = 1
+
+== Z1, Z2 (lam = 0), E != 0: 6 conformal Killing fields + constants = 7 first-order symmetries
+   direct check (H S - (S+mu) H) f = 0, f = 1, x_i, x_i x_j, for each basis operator, couplings {'Z1': 17/10, 'Z2': 9/10, 'E': -137/100}: all pass
+   exact evaluation of F at 60 rational points with rational r1, r2, r12: rank 22 => at most 6 fields  (agrees)
+     [w12]  S = d1*x2 - d2*x1
+     [w13]  S = d1*x3 - d3*x1
+     [w23]  S = d2*x3 - d3*x2
+     [w45]  S = d4*x5 - d5*x4
+     [w46]  S = d4*x6 - d6*x4
+     [w56]  S = d5*x6 - d6*x5
+     [c0]  S = 1
+
+== lam only, E = 0: 9 conformal Killing fields + constants = 10 first-order symmetries
+   direct check (H S - (S+mu) H) f = 0, f = 1, x_i, x_i x_j, for each basis operator, couplings {'lam': 61/100}: all pass
+   exact evaluation of F at 60 rational points with rational r1, r2, r12: rank 19 => at most 9 fields  (agrees)
+     [a4]  S = d1 + d4
+     [a5]  S = d2 + d5
+     [a6]  S = d3 + d6
+     [w24]  S = -d1*x5 + d2*x4 - d4*x2 + d5*x1
+     [w34]  S = -d1*x6 + d3*x4 - d4*x3 + d6*x1
+     [w35]  S = -d2*x6 + d3*x5 - d5*x3 + d6*x2
+     [w45]  S = d1*x2 - d2*x1 + d4*x5 - d5*x4
+     [w46]  S = d1*x3 - d3*x1 + d4*x6 - d6*x4
+     [w56]  S = d2*x3 - d3*x2 + d5*x6 - d6*x5
+     [c0]  S = 1
+
+== lam only, E != 0: 9 conformal Killing fields + constants = 10 first-order symmetries
+   direct check (H S - (S+mu) H) f = 0, f = 1, x_i, x_i x_j, for each basis operator, couplings {'lam': 61/100, 'E': -137/100}: all pass
+   exact evaluation of F at 60 rational points with rational r1, r2, r12: rank 19 => at most 9 fields  (agrees)
+     [a4]  S = d1 + d4
+     [a5]  S = d2 + d5
+     [a6]  S = d3 + d6
+     [w24]  S = -d1*x5 + d2*x4 - d4*x2 + d5*x1
+     [w34]  S = -d1*x6 + d3*x4 - d4*x3 + d6*x1
+     [w35]  S = -d2*x6 + d3*x5 - d5*x3 + d6*x2
+     [w45]  S = d1*x2 - d2*x1 + d4*x5 - d5*x4
+     [w46]  S = d1*x3 - d3*x1 + d4*x6 - d6*x4
+     [w56]  S = d2*x3 - d3*x2 + d5*x6 - d6*x5
+     [c0]  S = 1
+
+== Z1, lam (Z2 = 0), E = 0: 3 conformal Killing fields + constants = 4 first-order symmetries
+   direct check (H S - (S+mu) H) f = 0, f = 1, x_i, x_i x_j, for each basis operator, couplings {'Z1': 17/10, 'lam': 61/100}: all pass
+   exact evaluation of F at 60 rational points with rational r1, r2, r12: rank 25 => at most 3 fields  (agrees)
+     [w45]  S = d1*x2 - d2*x1 + d4*x5 - d5*x4
+     [w46]  S = d1*x3 - d3*x1 + d4*x6 - d6*x4
+     [w56]  S = d2*x3 - d3*x2 + d5*x6 - d6*x5
+     [c0]  S = 1
+
+== Z1, lam (Z2 = 0), E != 0: 3 conformal Killing fields + constants = 4 first-order symmetries
+   direct check (H S - (S+mu) H) f = 0, f = 1, x_i, x_i x_j, for each basis operator, couplings {'Z1': 17/10, 'lam': 61/100, 'E': -137/100}: all pass
+   exact evaluation of F at 60 rational points with rational r1, r2, r12: rank 25 => at most 3 fields  (agrees)
+     [w45]  S = d1*x2 - d2*x1 + d4*x5 - d5*x4
+     [w46]  S = d1*x3 - d3*x1 + d4*x6 - d6*x4
+     [w56]  S = d2*x3 - d3*x2 + d5*x6 - d6*x5
+     [c0]  S = 1
+
+== Z1, Z2, lam, E = 0: 3 conformal Killing fields + constants = 4 first-order symmetries
+   direct check (H S - (S+mu) H) f = 0, f = 1, x_i, x_i x_j, for each basis operator, couplings {'Z1': 17/10, 'Z2': 9/10, 'lam': 61/100}: all pass
+   exact evaluation of F at 60 rational points with rational r1, r2, r12: rank 25 => at most 3 fields  (agrees)
+     [w45]  S = d1*x2 - d2*x1 + d4*x5 - d5*x4
+     [w46]  S = d1*x3 - d3*x1 + d4*x6 - d6*x4
+     [w56]  S = d2*x3 - d3*x2 + d5*x6 - d6*x5
+     [c0]  S = 1
+
+== Z1, Z2, lam, E != 0: 3 conformal Killing fields + constants = 4 first-order symmetries
+   direct check (H S - (S+mu) H) f = 0, f = 1, x_i, x_i x_j, for each basis operator, couplings {'Z1': 17/10, 'Z2': 9/10, 'lam': 61/100, 'E': -137/100}: all pass
+   exact evaluation of F at 60 rational points with rational r1, r2, r12: rank 25 => at most 3 fields  (agrees)
+     [w45]  S = d1*x2 - d2*x1 + d4*x5 - d5*x4
+     [w46]  S = d1*x3 - d3*x1 + d4*x6 - d6*x4
+     [w56]  S = d2*x3 - d3*x2 + d5*x6 - d6*x5
+     [c0]  S = 1
+
+helium (Z1 = Z2 = 2, lam = 1, E = -2.903724377034120): point rank 25 of 28 at 60 points => at most 3 fields + constants = 4
+helium at E = 0: point rank 25 of 28 at 60 points => at most 4 symmetries
+
+summary (number of first-order symmetries, constants included):
+   kinetic only, E = 0              29
+   kinetic only, E != 0             22
+   Z1 only, E = 0                   10
+   Z1 only, E != 0                  10
+   Z1, Z2 (lam = 0), E = 0          7
+   Z1, Z2 (lam = 0), E != 0         7
+   lam only, E = 0                  10
+   lam only, E != 0                 10
+   Z1, lam (Z2 = 0), E = 0          4
+   Z1, lam (Z2 = 0), E != 0         4
+   Z1, Z2, lam, E = 0               4
+   Z1, Z2, lam, E != 0              4

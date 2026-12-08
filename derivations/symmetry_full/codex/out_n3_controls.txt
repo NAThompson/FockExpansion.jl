@@ -1,0 +1,15 @@
+Z1 operator 0 exact identity PASS
+Z1 operator 1 exact identity PASS
+Z1 operator 2 exact identity PASS
+Z1 operator 3 exact identity PASS
+Z1 independent exact operators 4
+Z1Z2 operator 0 exact identity PASS
+Z1Z2 operator 1 exact identity PASS
+Z1Z2 operator 2 exact identity PASS
+Z1Z2 independent exact operators 3
+lambda operator 0 exact identity PASS
+lambda operator 1 exact identity PASS
+lambda operator 2 exact identity PASS
+lambda operator 3 exact identity PASS
+lambda independent exact operators 4
+Matching order-three control lower bounds PASS

@@ -1,0 +1,7 @@
+Review 4 targeted exact identities: PASS
+S->Po multiplier coefficient z1*theta_minus = (r+w1)*xi1 + (w2-i*w3)*(xi2+i*xi3): verified.
+It requires r=|w|, not merely C(w).
+det(g_xyz)=16*(x+y)*(xy-z^2): verified.
+Complex q=(1,0,0,i) has q!=0, r=0 and rank(dw/dq)=2: verified.
+Thus the planar dictionary requires r!=0; the local theorem may still cross r=0 by analytic right division in r1.
+The first ad hoc run used structural equality for a determinant identity and failed; its expanded residual is zero. This run uses expanded polynomial residuals.

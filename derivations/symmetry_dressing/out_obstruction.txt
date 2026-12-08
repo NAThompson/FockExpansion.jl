@@ -1,0 +1,39 @@
+A. dressed d/dq1 on psi_S = Phi(1 + c2 q1.q2 + c2' (r1^2 - r2^2) + O(4))
+  degree 1: (f, g) = (2*c2p, c2)        [psi = q1 f + q2 g]
+  degree 2: (-(8*Z1*c2p*r1 + 16*Z2*c2p*r2 - c2*lam*r12 - 6*c2p*lam*r12)/8, -(8*Z1*c2*r1 + 4*Z2*c2*r2 - 3*c2*lam*r12 - 2*c2p*lam*r12)/8)
+  equation at degree 0  (Delta u1 = 2 V u0), exact: True
+     control, u1 perturbed by Z1 r1 q2/7 (must be False): False
+  pair Z1 lam: not in the ring; rho^3 ln rho coefficient = (-(pi*c2*r1**2 - 7*pi*c2*r12**2 + 16*c2*r12**2 - 24*c2*r2**2 + 9*pi*c2*r2**2 - 4*pi*c2p*r12**2 + 8*c2p*r12**2 + 4*pi*c2p*r2**2)/(60*pi), (-8*c2*r1**2 + 3*pi*c2*r1**2 - 14*c2*r12**2 + 6*pi*c2*r12**2 - 10*pi*c2*r2**2 + 24*c2*r2**2 + 3*pi*c2p*r1**2 - 16*c2p*r12**2 + 5*pi*c2p*r12**2 - 9*pi*c2p*r2**2 + 24*c2p*r2**2)/(30*pi))
+     source - 10 Y/rho^2 orthogonal to the 4 harmonic cubics: exact [0, 0, 0, 0], quadrature ['5.36e-22', '-1.71e-22', '2.85e-22', '5.26e-22']
+     control, without the log term (must be non-zero): ['0.00140645', '-0.00519648', '0.00830634', '0.00596357']
+  pair Z2 lam: not in the ring; rho^3 ln rho coefficient = (-(-24*c2*r1**2 + 9*pi*c2*r1**2 - 5*pi*c2*r12**2 + 16*c2*r12**2 - 3*pi*c2*r2**2 - 96*c2p*r1**2 + 40*pi*c2p*r1**2 - 24*pi*c2p*r12**2 + 56*c2p*r12**2 - 12*pi*c2p*r2**2 + 32*c2p*r2**2)/(60*pi), -(pi*c2*r1**2 - pi*c2*r12**2 + 2*c2*r12**2 - 24*c2p*r1**2 + 9*pi*c2p*r1**2 - 7*pi*c2p*r12**2 + 16*c2p*r12**2 + pi*c2p*r2**2)/(30*pi))
+     source - 10 Y/rho^2 orthogonal to the 4 harmonic cubics: exact [0, 0, 0, 0], quadrature ['1.82e-21', '4.4e-22', '1.18e-19', '2.41e-22']
+     control, without the log term (must be non-zero): ['0.000670738', '0.00178264', '-0.0257131', '-0.0148895']
+  degree 3, pairs Z1^2, Z1 Z2, Z2^2, lam^2, E: closed form in the ring, equation exact: True
+     log-free ring part (one choice): ((-12*E*c2p*r1**2 - 12*E*c2p*r2**2 + 24*Z1**2*c2*r1**2 - 24*Z1**2*c2*r12**2 + 24*Z1**2*c2*r2**2 + 16*Z1**2*c2p*r2**2 + 48*Z1*Z2*c2p*r1*r2 + 12*Z2**2*c2*r1**2 - 12*Z2**2*c2*r12**2 + 12*Z2**2*c2*r2**2 + 32*Z2**2*c2p*r2**2 + 9*c2*lam**2*r1**2 - 9*c2*lam**2*r12**2 + 11*c2*lam**2*r2**2 + 6*c2p*lam**2*r1**2 - 6*c2p*lam**2*r12**2 + 18*c2p*lam**2*r2**2)/48, -c2*(E*r1**2 + E*r2**2 - 4*Z1*Z2*r1*r2)/8)
+  degree 3: rho^3 ln rho coefficient of the image = (-lam*(pi*Z1*c2*r1**2 - 7*pi*Z1*c2*r12**2 + 16*Z1*c2*r12**2 - 24*Z1*c2*r2**2 + 9*pi*Z1*c2*r2**2 - 4*pi*Z1*c2p*r12**2 + 8*Z1*c2p*r12**2 + 4*pi*Z1*c2p*r2**2 - 24*Z2*c2*r1**2 + 9*pi*Z2*c2*r1**2 - 5*pi*Z2*c2*r12**2 + 16*Z2*c2*r12**2 - 3*pi*Z2*c2*r2**2 - 96*Z2*c2p*r1**2 + 40*pi*Z2*c2p*r1**2 - 24*pi*Z2*c2p*r12**2 + 56*Z2*c2p*r12**2 - 12*pi*Z2*c2p*r2**2 + 32*Z2*c2p*r2**2)/(60*pi), lam*(-8*Z1*c2*r1**2 + 3*pi*Z1*c2*r1**2 - 14*Z1*c2*r12**2 + 6*pi*Z1*c2*r12**2 - 10*pi*Z1*c2*r2**2 + 24*Z1*c2*r2**2 + 3*pi*Z1*c2p*r1**2 - 16*Z1*c2p*r12**2 + 5*pi*Z1*c2p*r12**2 - 9*pi*Z1*c2p*r2**2 + 24*Z1*c2p*r2**2 - pi*Z2*c2*r1**2 - 2*Z2*c2*r12**2 + pi*Z2*c2*r12**2 - 9*pi*Z2*c2p*r1**2 + 24*Z2*c2p*r1**2 - 16*Z2*c2p*r12**2 + 7*pi*Z2*c2p*r12**2 - pi*Z2*c2p*r2**2)/(30*pi))
+     = c2 R2(q2) + 2 c2' R2(q1): True
+  (the log-free Z lam part of degree 3 is not in the ring and is not computed here; its existence is the
+   solvability statement above. The verification at degree 3 is therefore: exact for five coupling pairs,
+   and a Fredholm condition for Z1 lam, Z2 lam.)
+
+B. log ladder: psi_31[h=1] = Phi^1(R2 1) equals psi31 of src/FockExpansion.jl: True
+   control with 5 xi^2 - 7 (must be False): False
+
+C. R2 1 = alpha q1.q2 + beta (r1^2 - r2^2),  alpha = -lam*(-2 + pi)*(Z1 + Z2)/(3*pi),  beta = lam*(-2 + pi)*(Z1 - Z2)/(6*pi)
+   alpha^2 + 4 beta^2 = 2*lam**2*(-2 + pi)**2*(Z1**2 + Z2**2)/(9*pi**2)
+   translations: [a.d1 + b.d2, R2] 1 = (2 beta a + alpha b).q1 + (alpha a - 2 beta b).q2, zero only if alpha^2 + 4 beta^2 = 0
+     (checked: True)
+   dilation: [theta, R2] = 2 R2 != 0
+   control, total rotation L: L(R2 1) = 0,  [L_3, R2] q1_1 = 0
+   so(6) on n = 0: tensor generators T_ij (R2 1) = -2*lam*(P - 2)*(Z1*x1*x2 + Z1*x1*y2 + Z1*x2*y1 - Z1*y1*y2 + Z2*x1*x2 - Z2*x1*y2 - Z2*x2*y1 - Z2*y1*y2)/(3*P) (ij = 12), -2*lam*(P - 2)*(Z1*x1**2 + 2*Z1*x1*y1 - Z1*y1**2 + Z2*x1**2 - 2*Z2*x1*y1 - Z2*y1**2)/(3*P) (ij = 11)
+      vector generators W^(m)_3 (R2 1) = -lam*(P - 2)*(x1*y2 - x2*y1)*(Z1*m11 + 2*Z1*m12 - Z1*m22 + Z2*m11 - 2*Z2*m12 - Z2*m22)/(3*P)   => stabilizer: m in span(1, M), M = [[beta, alpha/2], [alpha/2, -beta]]
+      (W^(M)(R2 1) = 0)
+   so(6) on n = 1: [W^(M)_i, R2] q_j non-zero for 18 of 18 (i, j, q1|q2)
+      e.g. [W^(M)_1, R2] q1_1 = -lam**2*(-2 + pi)*(x2*y3 - x3*y2)*(-4*Z1**2*x1 + pi*Z1**2*x1 - 4*Z1**2*y1 - pi*Z1**2*y1 - 56*Z1*Z2*x1 + 22*pi*Z1*Z2*x1 - 4*Z2**2*x1 + pi*Z2**2*x1 - 3*pi*Z2**2*y1 + 4*Z2**2*y1)/(90*pi**2)
+      control lam = 0: 0;  Z1 = Z2 = Z, lam = 1: -2*Z**2*(-2 + pi)*(x2*y3 - x3*y2)*(-16*x1 + 6*pi*x1 - pi*y1)/(45*pi**2)
+   special conformal: rank of the six polynomials [K_mu, R2] 1 over Q(pi), Z1=Z2=2, lam=1: 6
+   special conformal: rank of the six polynomials [K_mu, R2] 1 over Q(pi), Z1=2, Z2=3/7, lam=5/3: 6
+   special conformal: rank of the six polynomials [K_mu, R2] 1 over Q(pi), Z1=2, Z2=0, lam=1: 6
+   special conformal: rank of the six polynomials [K_mu, R2] 1 over Q(pi), lam=0 (control: rank 0): 0
+      [K_(q1,1), R2] 1 at Z1 = Z2 = Z, lam = 1: 2*Z*(-8*x1**3 + 3*pi*x1**3 - 24*pi*x1**2*y1 + 42*x1**2*y1 - 8*x1*x2**2 + 3*pi*x1*x2**2 - 26*pi*x1*x2*y2 + 48*x1*x2*y2 - 8*x1*x3**2 + 3*pi*x1*x3**2 - 26*pi*x1*x3*y3 + 48*x1*x3*y3 - 8*x1*y1**2 + 3*pi*x1*y1**2 - 9*pi*x1*y2**2 + 24*x1*y2**2 - 9*pi*x1*y3**2 + 24*x1*y3**2 - 6*x2**2*y1 + 2*pi*x2**2*y1 - 32*x2*y1*y2 + 12*pi*x2*y1*y2 - 6*x3**2*y1 + 2*pi*x3**2*y1 - 32*x3*y1*y3 + 12*pi*x3*y1*y3 - 6*y1**3 + 4*pi*y1**3 - 6*y1*y2**2 + 4*pi*y1*y2**2 - 6*y1*y3**2 + 4*pi*y1*y3**2)/(15*pi)

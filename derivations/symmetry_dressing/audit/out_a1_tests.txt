@@ -1,0 +1,15 @@
+lapS vs Cartesian: r1**3*r12/r2 + r12**3*r2 True
+lapS vs Cartesian: r1*r12*r2 True
+lapS vs Cartesian: r12**5/r1 True
+lapS vs Cartesian: sqrt(r1 + r12*r2) True
+lapP vs Cartesian: (r1*r12, r2**2/r12) True
+lapP vs Cartesian: (r1*r12, r2**2/r12) True
+lapP vs Cartesian: (r12**3, r1*r2) True
+lapP vs Cartesian: (r12**3, r1*r2) True
+sphere: 1 = pi/8   quad diff 0
+sphere: r12/r1 = 1/4 + pi/8   quad diff 0
+sphere: r1*(r1**2/2 - r12**2/2 + r2**2/2)/r12 = pi/96   quad diff 1.62e-27
+sphere: r12**3*(r1**2/2 - r12**2/2 + r2**2/2)/r2 = -1/16 - pi/64   quad diff 1.62e-27
+sphere: r1**3*r2/r12 = 4/15 - 7*sqrt(2)/60   quad diff 0
+sphere: (r1**2/2 - r12**2/2 + r2**2/2)**2 = pi/128   quad diff 0
+sphere: r12*r2**3*(r1**2 - r2**2)/r1 = -142/315 + 64*sqrt(2)/315   quad diff 2.54e-24
